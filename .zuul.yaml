@@ -610,15 +610,6 @@
       configure_swap_size: 4096
 
 - job:
-    name: devstack-platform-debian-bullseye
-    parent: tempest-full-py3
-    description: Debian Bullseye platform test
-    nodeset: devstack-single-node-debian-bullseye
-    timeout: 9000
-    vars:
-      configure_swap_size: 4096
-
-- job:
     name: devstack-platform-rocky-blue-onyx
     parent: tempest-full-py3
     description: Rocky Linux 9 Blue Onyx platform test
@@ -764,7 +755,6 @@
         - devstack-enforce-scope
         - devstack-platform-centos-9-stream
         - devstack-platform-debian-bookworm
-        - devstack-platform-debian-bullseye
         - devstack-platform-rocky-blue-onyx:
             voting: false
         - devstack-platform-ubuntu-jammy-ovn-source
@@ -809,7 +799,6 @@
         - devstack
         - devstack-ipv6
         - devstack-platform-debian-bookworm
-        - devstack-platform-debian-bullseye
         - devstack-enforce-scope
         - devstack-multinode
         - devstack-unit-tests
