@@ -1,5 +1,14 @@
 #!/usr/bin/env bash
-
+# FIXME(sean-k-mooney): make this conditional in the next version once
+# we capture what the error is. Note ill factor this out into a function
+# guarded by a REMOVE_PIP_CONF variable that will default to false and
+# be overridden in the zuul job def.
+# an alternative might eb to set pypi_fqdn or pypi_mirror
+# https://opendev.org/zuul/zuul-jobs/src/branch/master/roles/configure-mirrors/defaults/main.yaml#L3-L11
+# so that we can still use the provider mirror for pip packages even if we are using the upstream
+# mirror for Debian packages. once we know why this is failing with the config in the image
+# we can choose the best path forward.
+#sudo rm /etc/pip.conf
 
 # ``stack.sh`` is an opinionated OpenStack developer installation.  It
 # installs and configures various combinations of **Cinder**, **Glance**,
@@ -230,7 +239,7 @@ write_devstack_version
 
 # Warn users who aren't on an explicitly supported distro, but allow them to
 # override check and attempt installation with ``FORCE=yes ./stack``
-SUPPORTED_DISTROS="bookworm|jammy|noble|rhel9|rhel10"
+SUPPORTED_DISTROS="trixie|bookworm|jammy|noble|rhel9|rhel10"
 
 if [[ ! ${DISTRO} =~ $SUPPORTED_DISTROS ]]; then
     echo "WARNING: this script has not been tested on $DISTRO"
