@@ -16,6 +16,23 @@
       "message": "check-rdo",
       "revId": "35ab16b9110e1f3967f337f64a860f27e0f30b7f",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3128423a_972bb5b0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 15
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13861
+      },
+      "writtenOn": "2025-08-08T03:31:48Z",
+      "side": 1,
+      "message": "Both opendev/RDO jobs green now",
+      "revId": "35ab16b9110e1f3967f337f64a860f27e0f30b7f",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
