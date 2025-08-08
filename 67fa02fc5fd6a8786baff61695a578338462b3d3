@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d93318e0_258507bb",
+        "filename": ".zuul.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 372,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2025-08-08T15:39:31Z",
+      "side": 0,
+      "message": "this is false by default so removing this override make novnc install from source by default - https://github.com/openstack/devstack/blob/5aa5d4d65213554998ada60cfdecee5f395e4e92/lib/nova#L946",
+      "range": {
+        "startLine": 372,
+        "startChar": 8,
+        "endLine": 372,
+        "endChar": 26
+      },
+      "revId": "67fa02fc5fd6a8786baff61695a578338462b3d3",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
