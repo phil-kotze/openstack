@@ -16,6 +16,24 @@
       "message": "Can you please add a test case in tests/test_ini_config.sh? \nI remember fixing another bug there and this was the way I did it: https://review.opendev.org/c/openstack/devstack/+/570000",
       "revId": "d2d78b7b45f935915a27f8b66da63c3e7edd7566",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c0d38db8_2edf7b70",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 7973
+      },
+      "writtenOn": "2025-08-12T19:11:33Z",
+      "side": 1,
+      "message": "Thank you for the review.  I\u0027ve added a test in Patchset 3.",
+      "parentUuid": "40e84639_b6ff873d",
+      "revId": "d2d78b7b45f935915a27f8b66da63c3e7edd7566",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
