@@ -16,6 +16,23 @@
       "message": "recheck Timeout during volume deletion on teardown",
       "revId": "bab34bbade0da8f6b7f3fd23628522ec24688807",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9adee74e_66234cf4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 10459
+      },
+      "writtenOn": "2025-08-12T17:25:46Z",
+      "side": 1,
+      "message": "recheck\n\nA single (possibly unrelated) error devstack-platform-debian-bookworm (tempest.api.volume.test_volumes_actions.VolumesActionsTest.test_volume_upload). That job has been mostly stable lately.",
+      "revId": "bab34bbade0da8f6b7f3fd23628522ec24688807",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
