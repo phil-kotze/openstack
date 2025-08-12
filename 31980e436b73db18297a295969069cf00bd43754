@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7b2fabcb_e9cb282c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 10459
+      },
+      "writtenOn": "2025-08-12T16:38:44Z",
+      "side": 1,
+      "message": "Late to the party but it looks like all the requested changes have been implemented. +2 and I will merge in a few days if no one objects.",
+      "revId": "31980e436b73db18297a295969069cf00bd43754",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
