@@ -33,6 +33,23 @@
       "message": "lgtm",
       "revId": "d2e309f0481f2e8577737bc2e5d6761a70b93dca",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "db493b21_af68a0b4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 10459
+      },
+      "writtenOn": "2025-08-12T16:33:48Z",
+      "side": 1,
+      "message": "Double checked the sha256sums, all URLs and checksums are valid.",
+      "revId": "d2e309f0481f2e8577737bc2e5d6761a70b93dca",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
