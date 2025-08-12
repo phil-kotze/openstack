@@ -1,6 +1,29 @@
 {
   "comments": [
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "4bd7ffb9_497f72db",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 9816
+      },
+      "writtenOn": "2025-08-12T17:32:53Z",
+      "side": 1,
+      "message": "I noticed I meant 3.5.x (and 3.4.0, 3.6.0) but this may be too trivial to purge +2+A. Leaving this note here for future reference ...",
+      "range": {
+        "startLine": 7,
+        "startChar": 13,
+        "endLine": 7,
+        "endChar": 19
+      },
+      "revId": "d2e309f0481f2e8577737bc2e5d6761a70b93dca",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "1e16c4ee_5c09434a",
