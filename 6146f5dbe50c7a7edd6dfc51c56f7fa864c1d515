@@ -16,6 +16,23 @@
       "message": "ping fellow reviewers",
       "revId": "6146f5dbe50c7a7edd6dfc51c56f7fa864c1d515",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "65766f8b_a3fd445e",
+        "filename": "lib/neutron_plugins/ovn_agent",
+        "patchSetId": 6
+      },
+      "lineNbr": 318,
+      "author": {
+        "id": 10459
+      },
+      "writtenOn": "2025-08-12T17:09:36Z",
+      "side": 1,
+      "message": "Shouldn\u0027t a function called \"is_*_enabled\" be a const function (read values without changing the state)?",
+      "revId": "6146f5dbe50c7a7edd6dfc51c56f7fa864c1d515",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
