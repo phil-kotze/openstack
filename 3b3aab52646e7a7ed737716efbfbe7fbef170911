@@ -16,6 +16,23 @@
       "message": "lgtm, job passing fine now.",
       "revId": "3b3aab52646e7a7ed737716efbfbe7fbef170911",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9adffeaa_3f219a2d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 16
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 10459
+      },
+      "writtenOn": "2025-08-12T17:13:30Z",
+      "side": 1,
+      "message": "Both el9 and el10 jobs passes and the diff looks fine (it looks like it is the minimal set of change required).",
+      "revId": "3b3aab52646e7a7ed737716efbfbe7fbef170911",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
