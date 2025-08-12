@@ -1,0 +1,14 @@
+Verified+2: Zuul
+Code-Review+2: Ghanshyam <gmaan@ghanshyammann.com>
+Code-Review+1: yatin <ykarel@redhat.com>
+Code-Review+1: Rodolfo Alonso <ralonsoh@redhat.com>
+Workflow+1: Luigi Toscano <ltoscano@redhat.com>
+Code-Review+2: Luigi Toscano <ltoscano@redhat.com>
+Code-Review+1: Software Factory CI <softwarefactory-operations-team@redhat.com>
+Submitted-by: Zuul
+Submitted-at: Tue, 12 Aug 2025 20:44:04 +0000
+Reviewed-on: https://review.opendev.org/c/openstack/devstack/+/937251
+Comments-Total: 52
+Comments-Unresolved: 3
+Project: openstack/devstack
+Branch: refs/heads/master
