@@ -1,0 +1,14 @@
+Review-Priority+2: Ivan Anfimov <lazekteam@gmail.com>
+Code-Review+1: Tatiana Ovchinnikova <t.v.ovtchinnikova@gmail.com>
+Code-Review+1: Software Factory CI <softwarefactory-operations-team@redhat.com>
+Code-Review+1: Dmitriy Chubinidze <dcu995@gmail.com>
+Workflow+1: Luigi Toscano <ltoscano@redhat.com>
+Code-Review+2: Luigi Toscano <ltoscano@redhat.com>
+Code-Review+2: Ghanshyam <gmaan@ghanshyammann.com>
+Verified+2: Zuul
+Submitted-by: Zuul
+Submitted-at: Tue, 12 Aug 2025 20:44:08 +0000
+Reviewed-on: https://review.opendev.org/c/openstack/devstack/+/949066
+Comments-Total: 3
+Project: openstack/devstack
+Branch: refs/heads/master
