@@ -3,6 +3,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "20e8a3e8_4d19c3ea",
+        "filename": ".zuul.yaml",
+        "patchSetId": 9
+      },
+      "lineNbr": 763,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-08-12T12:54:53Z",
+      "side": 1,
+      "message": "if i am following your comment correctly htis will go away once the providers have the mirrors aviable \n\nyou are definign this to make  https://opendev.org/zuul/zuul-jobs/src/branch/master/roles/configure-mirrors use the upstream mirros but \n\nhttps://opendev.org/opendev/zuul-providers/src/branch/master/zuul.d/image-build-jobs.yaml#L387-L392\n\nwill bake the mirror config into the provider images once they are set up correct?",
+      "revId": "fef44ab350d7fea4decb895879169d2b5439fb0b",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "7219b2cf_295c29ef",
         "filename": "stack.sh",
         "patchSetId": 9
