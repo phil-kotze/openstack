@@ -33,6 +33,23 @@
       "message": "lgtm, thanks",
       "revId": "46e14fb1f70e25aada290f6f5648800ec7a147b3",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cf7029ec_65b2be3c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 10459
+      },
+      "writtenOn": "2025-08-12T17:03:11Z",
+      "side": 1,
+      "message": "It makes sense for this error to be captured and passed to the caller.",
+      "revId": "46e14fb1f70e25aada290f6f5648800ec7a147b3",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
