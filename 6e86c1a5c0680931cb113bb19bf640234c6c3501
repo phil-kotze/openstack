@@ -67,6 +67,23 @@
       "message": "recheck another unrelated failure",
       "revId": "6e86c1a5c0680931cb113bb19bf640234c6c3501",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "42ef6903_1e129f7f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 10459
+      },
+      "writtenOn": "2025-08-12T17:32:03Z",
+      "side": 1,
+      "message": "recheck\n\nThe old failure (in tempest-full-py3) is not accessible anymore",
+      "revId": "6e86c1a5c0680931cb113bb19bf640234c6c3501",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
