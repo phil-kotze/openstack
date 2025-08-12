@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9c2a779f_f0ca56c0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 10459
+      },
+      "writtenOn": "2025-08-12T17:27:04Z",
+      "side": 1,
+      "message": "recheck\n\nTotally unrelated issue in swift-dsvm-functional",
+      "revId": "8b2eb171695dcd9f65abe3ffe1c1d1ca07a3a90a",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
