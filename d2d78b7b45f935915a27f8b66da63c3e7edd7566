@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "40e84639_b6ff873d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 10459
+      },
+      "writtenOn": "2025-08-12T16:19:57Z",
+      "side": 1,
+      "message": "Can you please add a test case in tests/test_ini_config.sh? \nI remember fixing another bug there and this was the way I did it: https://review.opendev.org/c/openstack/devstack/+/570000",
+      "revId": "d2d78b7b45f935915a27f8b66da63c3e7edd7566",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
