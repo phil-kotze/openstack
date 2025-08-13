@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0b6c59ec_92c6bb5b",
+        "filename": "lib/nova_plugins/functions-libvirt",
+        "patchSetId": 1
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-08-13T11:09:08Z",
+      "side": 0,
+      "message": "so on aarch64  qemu-efi really shoudl be a meta package that pulls in qemu-efi-aarch64\nbut being explcit is likely ok as well.\n\nah ok so this changed between 22.04 and 24.04\n\non 22.04 this is a dummy meta package that pulls in the correct firmware for the current host\n\nin 24.04 you have to pull in the ones you want by archatecutre in the name which makes sense because the vm does not need to match the host architecutre so it alway makes sense to name the ones you want to support anyway.",
+      "revId": "29cb510bd995f911a740935d097b0ddf98a8ad3d",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
