@@ -73,6 +73,23 @@
       "message": "Double checked the sha256sums, all URLs and checksums are valid.",
       "revId": "d2e309f0481f2e8577737bc2e5d6761a70b93dca",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "37aad4fc_3875e8db",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 9816
+      },
+      "writtenOn": "2025-08-13T01:10:53Z",
+      "side": 1,
+      "message": "recheck volume failed to reach available, but no error is found.",
+      "revId": "d2e309f0481f2e8577737bc2e5d6761a70b93dca",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
