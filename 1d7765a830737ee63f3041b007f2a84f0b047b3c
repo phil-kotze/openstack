@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "68ed5e1e_43399df5",
+        "filename": ".zuul.yaml",
+        "patchSetId": 10
+      },
+      "lineNbr": 361,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-08-13T18:22:46Z",
+      "side": 1,
+      "message": "why is this requried.\n\nwe new feature should not be enabled by default so you shoudl not need to modify the base job.",
+      "revId": "1d7765a830737ee63f3041b007f2a84f0b047b3c",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "190bb5b7_da6fb481",
+        "filename": "doc/source/index.rst",
+        "patchSetId": 10
+      },
+      "lineNbr": 96,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-08-13T18:22:46Z",
+      "side": 1,
+      "message": "-1\n\nif we are changing it we shoudl set it to `password` but i dont think we shoudl be chanign the devstack default password for this fucntionality.",
+      "revId": "1d7765a830737ee63f3041b007f2a84f0b047b3c",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9344039d_b0dc190a",
+        "filename": "lib/keystone",
+        "patchSetId": 10
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-08-13T18:22:46Z",
+      "side": 1,
+      "message": "please add a boolean flag to enable this and disable it by default.\n\nKEYSTONE_ENFORCE_PASSWORD_REGEX\u003d${KEYSTONE_ENFORCE_PASSWORD_REGEX:-False}",
+      "revId": "1d7765a830737ee63f3041b007f2a84f0b047b3c",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
