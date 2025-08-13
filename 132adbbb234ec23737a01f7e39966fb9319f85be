@@ -16,6 +16,23 @@
       "message": "Clean cherry-pick",
       "revId": "132adbbb234ec23737a01f7e39966fb9319f85be",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "750c9325_c859565e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-08-13T11:10:55Z",
+      "side": 1,
+      "message": "clean backport and this is a valid bug fix",
+      "revId": "132adbbb234ec23737a01f7e39966fb9319f85be",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
