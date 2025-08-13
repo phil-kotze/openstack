@@ -34,6 +34,24 @@
       "parentUuid": "e4ce2f45_8411dd91",
       "revId": "780ed6c826bbeca558511d4713cd7c3a598afa6b",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4d3b674c_da661d35",
+        "filename": "files/rpms/swift",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 15334
+      },
+      "writtenOn": "2025-08-13T12:37:42Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "dc8bd838_937135fe",
+      "revId": "780ed6c826bbeca558511d4713cd7c3a598afa6b",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
