@@ -20,6 +20,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "dd163248_313fc830",
+        "filename": ".zuul.yaml",
+        "patchSetId": 10
+      },
+      "lineNbr": 361,
+      "author": {
+        "id": 7973
+      },
+      "writtenOn": "2025-08-14T17:32:06Z",
+      "side": 1,
+      "message": "Thanks for the review, @smooney@redhat.com . Unfortunately, the answer to this is a bit complicated.  I am also unsure about what devstack considers a \"new feature\", so I\u0027ll explain my reasoning for this change from a Keystone point of view, and hope that we can arrive at a solution that works for both of us.\n\nFrom a Keystone perspective, the feature in question here is \"Security Compliance\" as documented in [1].  This feature encompasses several options in keystone.conf that are all grouped in the `[security_compliance]` section of the config file.\n\nDevstack already has a flag for this feature: `$KEYSTONE_SECURITY_COMPLIANCE_ENABLED` [2].  Tempest also has a matching flag that enables/disables the test suite for all Security Compliance tests: `[identity-feature-enabled]\\security_compliance` [3] This option in tempest is set by devstack in tempest.conf using the same existing flag. [4]\n\nGiven that devstack already has this flag that encompasses all currently supported options for [security_compliance], I would prefer not to add another sub-flag that only affects a single option in this group.  I want to find a path forward that does not require the addition of a `KEYSTONE_ENFORCE_PASSWORD_REGEX` flag because:\n\n* It splits the options in [security_compliance] into flags that affect some options but not others.\n* It forces us to also introduce additional feature flags in Tempest to reflect the values of the flags here\n* It would force us to split the Security Compliance test suite in tempest into separate chunks that would need to consider all relevant flags to determine whether they can be run or not.\n* We want to continue to improve Security Compliance testing to encompass all existing [security_compliance] options [5] and I don\u0027t want to have to add individual flags every time we add support for another option in the future.\n\nThere\u0027s two reasons why this change is made here for the devstack-base job:\n* `$KEYSTONE_SECURITY_COMPLIANCE_ENABLED` defaults to `True` [2].\n* The proposed default value for the regex (`\u0027^(?\u003d.*\\d)(?\u003d.*[a-zA-Z]).{7,}$\u0027`) requires one digit.\n\nBecause devstack-base does not disable the KEYSTONE_SECURITY_COMPLIANCE_ENABLED flag, all jobs that inherit from devstack-base are opting-in to running the security test suite in tempest.  When more test are added in tempest, they get executed by every job as well.\n\nWe chose this default regex because it\u0027s the value that is documented in the admin [linked in commit message], as well as the help string for the configuration option. [6]\n\nWe have been discussing this patch for the last few weeks during the weekly IRC meetings. [7][8] and we did talk about a few other options:\n\n* Use a simpler default regex that does not require this change to the default passwords.  The downside of this is that it limits what kinds of test you can write in tempest, but we could still use the existing feature flags in devstack and tempest.\n* Use a blank default regex - We tried this already, and it is how we found that all jobs are opting-in to using Security Compliance.  Making this work requires splitting up the security compliance test suite with an additional tempest flag to indicate which jobs require a regex to be set.\n* Changing the default value of `KEYSTONE_SECURITY_COMPLIANCE_ENABLED` from true to `false`.  -  I don\u0027t know the historical context for having this feature enabled in the devstack-base job, but we figured this was not likely to happen.\n\n\nWhen we discussed the current implementation, the Keystone team agreed that the options to fix any jobs we would potentially break would be fairly straightforward.  The job could either:\n\n* Update the passwords to conform to the default regex\n* Opt-out of Security Compliance by setting `KEYSTONE_SECURITY_COMPLIANCE_ENABLED\u003dfalse`\n\nI understand the concern about changing this default password though, as evidenced by the failures in the swift-dsvm-functional job, so please let me know your preference for iterating on this patch and continue to use the existing devstack flag for this feature.\n\nThank you.\n\n[1] https://docs.openstack.org/keystone/latest/admin/configuration.html#security-compliance-and-pci-dss\n\n[2] https://opendev.org/openstack/devstack/src/commit/3d013ef97f7b963a0ae2c2f0e713d5b476eee73d/lib/keystone#L100\n\n[3] https://opendev.org/openstack/tempest/src/commit/e7e3947694b4412a09c7d151c78a3fd47033adfc/tempest/config.py#L277-L280\n\n[4] https://opendev.org/openstack/devstack/src/commit/3d013ef97f7b963a0ae2c2f0e713d5b476eee73d/lib/tempest#L431-L433\n\n[5] https://opendev.org/openstack/keystone/src/commit/e066e18abf5dc9a061fe2fc479a851aa0b65c794/keystone/conf/security_compliance.py#L228-L242\n\n[6] https://opendev.org/openstack/keystone/src/commit/e066e18abf5dc9a061fe2fc479a851aa0b65c794/keystone/conf/security_compliance.py#L112-L121\n\n[7] https://meetings.opendev.org/meetings/keystone/2025/keystone.2025-07-30-15.20.log.html#l-66\n\n[8] https://meetings.opendev.org/meetings/keystone/2025/keystone.2025-08-06-15.04.log.html#l-48",
+      "parentUuid": "68ed5e1e_43399df5",
+      "revId": "1d7765a830737ee63f3041b007f2a84f0b047b3c",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "190bb5b7_da6fb481",
         "filename": "doc/source/index.rst",
         "patchSetId": 10
@@ -37,6 +55,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "bfecdf76_25f36443",
+        "filename": "doc/source/index.rst",
+        "patchSetId": 10
+      },
+      "lineNbr": 96,
+      "author": {
+        "id": 7973
+      },
+      "writtenOn": "2025-08-14T17:32:06Z",
+      "side": 1,
+      "message": "This is just documentation, so it doesn\u0027t really affect anything.  The reason I changed it is because I wanted to show a password that would be valid with the default regex in this Patchset.  I can revert the change if you\u0027d rather keep this simple example.",
+      "parentUuid": "190bb5b7_da6fb481",
+      "revId": "1d7765a830737ee63f3041b007f2a84f0b047b3c",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "9344039d_b0dc190a",
         "filename": "lib/keystone",
         "patchSetId": 10
@@ -48,6 +84,24 @@
       "writtenOn": "2025-08-13T18:22:46Z",
       "side": 1,
       "message": "please add a boolean flag to enable this and disable it by default.\n\nKEYSTONE_ENFORCE_PASSWORD_REGEX\u003d${KEYSTONE_ENFORCE_PASSWORD_REGEX:-False}",
+      "revId": "1d7765a830737ee63f3041b007f2a84f0b047b3c",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5d4cf438_17aa36f4",
+        "filename": "lib/keystone",
+        "patchSetId": 10
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 7973
+      },
+      "writtenOn": "2025-08-14T17:32:06Z",
+      "side": 1,
+      "message": "I\u0027m addressing this in the comment in .zuul.yaml",
+      "parentUuid": "9344039d_b0dc190a",
       "revId": "1d7765a830737ee63f3041b007f2a84f0b047b3c",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
