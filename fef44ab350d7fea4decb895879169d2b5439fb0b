@@ -18,6 +18,24 @@
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8c2ec16e_f0cd4f84",
+        "filename": ".zuul.yaml",
+        "patchSetId": 9
+      },
+      "lineNbr": 763,
+      "author": {
+        "id": 13252
+      },
+      "writtenOn": "2025-08-14T07:55:09Z",
+      "side": 1,
+      "message": "yes",
+      "parentUuid": "20e8a3e8_4d19c3ea",
+      "revId": "fef44ab350d7fea4decb895879169d2b5439fb0b",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "7219b2cf_295c29ef",
@@ -67,6 +85,24 @@
       "side": 1,
       "message": "ack\n\ni can confirm this does seam to work locally \n\n```\n\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d                                                                                                                                                                      DevStack Component Timing                                                                                                                                                                       (times are in seconds)                                                                                                                                                                        \u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d                                                                                                                                                                      wait_for_service      12\nasync_wait            50\nosc                  159\napt-get              166                                                                                                                                                                       test_with_retry        0                                                                                                                                                                       dbsync                 3                                                                                                                                                                       pip_install           99                                                                                                                                                                       apt-get-update         1                                                                                                                                                                       run_process           38                                                                                                                                                                       git_timed            234                                                                                                                                                                       -------------------------                                                                                                                                                                      Unaccounted time     168                                                                                                                                                                       \u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d                                                                                                                                                                      Total runtime        930\n                                                                                                                                                                                               \u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d                                                                                                                                                                               Async summary                                                                                                                                                                                 \u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d                                                                                                                                                                               Time spent in the background minus waits: 234 sec                                                                                                                                              Elapsed time: 930 sec                                                                                                                                                                          Time if we did everything serially: 1164 sec                                                                                                                                                   Speedup:  1.25161\n\n\nPost-stack database query stats:\n+------------+-----------+-------+\n| db         | op        | count |\n+------------+-----------+-------+\n| keystone   | SELECT    | 20121 |\n| keystone   | UPDATE    |     7 |\n| keystone   | INSERT    |    91 |\n| neutron    | DESCRIBE  |     2 |\n| neutron    | CREATE    |     1 |\n| neutron    | SHOW      |     4 |\n| neutron    | SELECT    |  6158 |\n| neutron    | INSERT    |   842 |\n| neutron    | DELETE    |    32 |                                                                                                                                                             | placement  | SELECT    |    19 |\n| placement  | INSERT    |    71 |\n| placement  | SET       |     1 |\n| neutron    | UPDATE    |   280 |\n| nova_api   | SELECT    |    50 |\n| nova_cell0 | SELECT    |    23 |\n| nova_cell1 | SELECT    |    48 |\n| nova_cell0 | INSERT    |     4 |\n| nova_cell0 | UPDATE    |     3 |\n| cinder     | SELECT    |    55 |\n| cinder     | INSERT    |     5 |\n| cinder     | UPDATE    |     3 |\n| nova_api   | INSERT    |    20 |\n| nova_api   | SAVEPOINT |    10 |\n| nova_api   | RELEASE   |    10 |\n| glance     | INSERT    |    14 |\n| glance     | SELECT    |    27 |\n| glance     | UPDATE    |     2 |\n| placement  | UPDATE    |     3 |\n| nova_cell1 | INSERT    |     4 |\n| nova_cell1 | UPDATE    |     6 |\n| cinder     | DELETE    |     1 |\n+------------+-----------+-------+\n\n\nThis is your host IP address: 192.168.50.222\nThis is your host IPv6 address: ::1\nHorizon is now available at http://192.168.50.222/dashboard\nKeystone is serving at http://192.168.50.222/identity/\nThe default users are: admin and demo\nThe password: password\n\nServices are running under systemd unit files.\nFor more information see:\nhttps://docs.openstack.org/devstack/latest/systemd.html\n\nDevStack Version: 2025.2\nChange: fef44ab350d7fea4decb895879169d2b5439fb0b Add support for trixie and platform job 2025-07-15 15:31:10 +0200\nOS Version: Debian 13 trixie\n```\n\nis there a planed timeline for the mirror config now that the release has happened.",
       "parentUuid": "79599766_f0718a20",
+      "revId": "fef44ab350d7fea4decb895879169d2b5439fb0b",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7b5acd12_8312ffe2",
+        "filename": "stack.sh",
+        "patchSetId": 9
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 13252
+      },
+      "writtenOn": "2025-08-14T07:55:09Z",
+      "side": 1,
+      "message": "no, it depends on someone submitting the necessary patches on the opendev side, not sure when I might have time for that myself",
+      "parentUuid": "276a030d_9b4f6e61",
       "revId": "fef44ab350d7fea4decb895879169d2b5439fb0b",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
