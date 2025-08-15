@@ -1,0 +1,12 @@
+Code-Review+2: sean mooney <smooney@redhat.com>
+Code-Review+1: Software Factory CI <softwarefactory-operations-team@redhat.com>
+Verified+2: Zuul
+Workflow+1: Luigi Toscano <ltoscano@redhat.com>
+Code-Review+1: Milana Levy <millevy@redhat.com>
+Code-Review+2: Luigi Toscano <ltoscano@redhat.com>
+Submitted-by: Zuul
+Submitted-at: Fri, 15 Aug 2025 11:55:28 +0000
+Reviewed-on: https://review.opendev.org/c/openstack/devstack/+/956914
+Comments-Total: 7
+Project: openstack/devstack
+Branch: refs/heads/master
