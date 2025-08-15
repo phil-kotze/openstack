@@ -16,6 +16,23 @@
       "message": "Thank you Doug",
       "revId": "1a74605eb4c30e28a99edd2e824c2ce38d6315ad",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "17c2f75f_1edb55cf",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 10459
+      },
+      "writtenOn": "2025-08-15T07:57:05Z",
+      "side": 1,
+      "message": "recheck\n\nUnexpected error when running tempest on the old environment: a test failed (tempest.api.identity.admin.v3.test_credentials.CredentialsTestJSON.test_credentials_create_get_update_delete). The grande job is otherwise stable.",
+      "revId": "1a74605eb4c30e28a99edd2e824c2ce38d6315ad",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
