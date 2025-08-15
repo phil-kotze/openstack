@@ -38,6 +38,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "103f2676_90c94f17",
+        "filename": ".zuul.yaml",
+        "patchSetId": 10
+      },
+      "lineNbr": 361,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-08-15T12:20:13Z",
+      "side": 1,
+      "message": "so the reaon i dont want to enable this by default is that like many other i have many exampel local.conf over the years wehre i set all password to `password`.\n\nif we start enforcing that regex by default it will break all of them and break every one else who has used devstack for years with the defautl that devstack uses.\n\nso the reaosn i wnat to keep this off by default is not about it beign a new feature or not\n\nits about not break everyone how uses devstack day to day by invlaidatin all there local.confs.\n\nin the ci jobs its totally ok ot enable this in the zuul.yaml if we really want to test with this by default but in devstack actually default when used locally i don\u0027t think we shoudl be changeling the default password or enabling this feature by default unless keystone is planning to change there default in a future release and eventully block simple password?\n\nif we want to have just one flag then i woudl suggest the follow.\nlet use a simple regex that does not require any default password changes to not break folks using this locally.\n\nthen in ci you can overried that with a more complex one and change the passwords there, that give you the ci coverage you want without impacting peopel day to day.\n\nthose that sound reaosnable?",
+      "parentUuid": "dd163248_313fc830",
+      "revId": "1d7765a830737ee63f3041b007f2a84f0b047b3c",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "190bb5b7_da6fb481",
         "filename": "doc/source/index.rst",
         "patchSetId": 10
