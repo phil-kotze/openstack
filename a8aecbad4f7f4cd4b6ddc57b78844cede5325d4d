@@ -50,6 +50,23 @@
       "message": "recheck the issue with etcd startup may be fixed by CI infra fix.",
       "revId": "a8aecbad4f7f4cd4b6ddc57b78844cede5325d4d",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "eed25fde_2cc2f2c0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 10459
+      },
+      "writtenOn": "2025-08-18T13:16:59Z",
+      "side": 1,
+      "message": "recheck\n\nfresh logs",
+      "revId": "a8aecbad4f7f4cd4b6ddc57b78844cede5325d4d",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
