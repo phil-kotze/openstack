@@ -16,6 +16,23 @@
       "message": "recheck https://review.opendev.org/c/openstack/tempest/+/954949 was merged",
       "revId": "732110b1b222683ca0b12e4ccbef2e21eb04f6bc",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1ccac277_0faebdf4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 9816
+      },
+      "writtenOn": "2025-08-18T14:05:28Z",
+      "side": 1,
+      "message": "recheck ... to get fresh logs",
+      "revId": "732110b1b222683ca0b12e4ccbef2e21eb04f6bc",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
