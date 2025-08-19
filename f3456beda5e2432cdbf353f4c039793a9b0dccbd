@@ -48,6 +48,30 @@
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     },
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "3aa3090f_98726908",
+        "filename": ".zuul.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 771,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2025-08-19T23:59:25Z",
+      "side": 1,
+      "message": "yeah, keystone job is even much better place to do that. ++",
+      "parentUuid": "85d06a2c_513b5135",
+      "range": {
+        "startLine": 760,
+        "startChar": 0,
+        "endLine": 771,
+        "endChar": 0
+      },
+      "revId": "f3456beda5e2432cdbf353f4c039793a9b0dccbd",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "9f82a42f_deef64f3",
