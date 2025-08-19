@@ -109,6 +109,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "bc1c0165_1df03c05",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 10
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-08-19T19:37:49Z",
+      "side": 1,
+      "message": "if that is soemthing other like i think that is a better approch as it will allow you to contineu to evolve it as need with a limited impact as you will have to opt into it via KEYSTONE_SECURITY_COMPLIANCE_ENABLED and fi you are setting that you should be aware fo the constraits it implies.",
+      "parentUuid": "7db343c5_9fc1e4dd",
+      "revId": "1d7765a830737ee63f3041b007f2a84f0b047b3c",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "190bb5b7_da6fb481",
         "filename": "doc/source/index.rst",
         "patchSetId": 10
