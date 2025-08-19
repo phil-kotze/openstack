@@ -758,6 +758,18 @@
         ENFORCE_SCOPE: true
 
 - job:
+    name: devstack-identity-security-compliance
+    parent: devstack
+    description: |
+      This job runs devstack with the security compliance feature enabled
+      in the Identity (Keystone) service.
+    vars:
+      devstack_localrc:
+        KEYSTONE_SECURITY_COMPLIANCE_ENABLED: true
+        ADMIN_PASSWORD: secretadmin1
+        SERVICE_PASSWORD: secretservice1
+
+- job:
     name: devstack-multinode
     parent: devstack
     nodeset: openstack-two-node-noble
@@ -959,6 +971,7 @@
         - devstack
         - devstack-ipv6
         - devstack-enforce-scope
+        - devstack-identity-security-compliance
         - devstack-platform-centos-10-stream
         - devstack-platform-centos-9-stream
         - devstack-platform-debian-bookworm
@@ -997,6 +1010,7 @@
         # definition above.
         # - devstack-platform-rocky-blue-onyx
         - devstack-enforce-scope
+        - devstack-identity-security-compliance
         - devstack-multinode
         - devstack-unit-tests
         - openstack-tox-bashate
