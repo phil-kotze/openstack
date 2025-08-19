@@ -24,6 +24,30 @@
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     },
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "85d06a2c_513b5135",
+        "filename": ".zuul.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 771,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-08-19T19:53:13Z",
+      "side": 1,
+      "message": "i assume you mean in https://review.opendev.org/c/openstack/tempest/+/954029\nor in a tempest job defined in the  keystone repo correct.\n\neventually defining this in keystone would likely be the best approach to allow them to evolve it directly without needing to modify devstack in general if they want to update the regex ectra.",
+      "parentUuid": "e6e86755_41632d23",
+      "range": {
+        "startLine": 760,
+        "startChar": 0,
+        "endLine": 771,
+        "endChar": 0
+      },
+      "revId": "f3456beda5e2432cdbf353f4c039793a9b0dccbd",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "9f82a42f_deef64f3",
@@ -101,6 +125,30 @@
       "side": 1,
       "message": "I realized that if job configure it to 7 digit min then we might need to change default password (like ADMIN_PASSWORD you are doing in  https://review.opendev.org/c/openstack/devstack/+/956111).\n\nMy question is, can we test it with 3 digit as min length and keep other regex same as it is working currently? That should be enough to test the new test right? -https://review.opendev.org/c/openstack/tempest/+/954029/11/tempest/api/identity/v3/test_users.py",
       "parentUuid": "e63db4b8_dd850df5",
+      "range": {
+        "startLine": 109,
+        "startChar": 77,
+        "endLine": 109,
+        "endChar": 78
+      },
+      "revId": "f3456beda5e2432cdbf353f4c039793a9b0dccbd",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5505ec05_e71d5928",
+        "filename": "lib/keystone",
+        "patchSetId": 1
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-08-19T19:53:13Z",
+      "side": 1,
+      "message": "the lenght is not the only problem the requiremetn for a number also breaks things.\n\nwe default to secret\n\nhttps://github.com/openstack/devstack/blob/a2df120ceac46b817d0d58cceb05a1d25a89f1f5/openrc#L39\n\nor nomoresecret \n\nhttps://github.com/openstack/devstack/blob/a2df120ceac46b817d0d58cceb05a1d25a89f1f5/samples/local.conf#L28\n\nor other values liek password in different docs.\n\nhttps://github.com/openstack/devstack/blob/a2df120ceac46b817d0d58cceb05a1d25a89f1f5/doc/source/guides/devstack-with-octavia.rst?plain\u003d1#L36\n\nhttps://github.com/openstack/devstack/blob/a2df120ceac46b817d0d58cceb05a1d25a89f1f5/doc/source/guides/single-vm.rst?plain\u003d1#L66\n\n\nbut we also default to secretadmin in ci.\n\nhttps://github.com/openstack/devstack/blob/a2df120ceac46b817d0d58cceb05a1d25a89f1f5/.zuul.yaml#L407\n\n\nwe have similer defaulting for SERVICE_PASSWORD ectra that is quially incosnitent but not definityly over 7 charaters but none of them contain a number.\n\nim in the \"set all password in devstack to `password`\" camp\n\nby following \nhttps://github.com/openstack/devstack/blob/a2df120ceac46b817d0d58cceb05a1d25a89f1f5/doc/source/index.rst?plain\u003d1#L95-L99\n\nand just updating ADMIN_PASSWORD to `password`\n\nso i woudl prefer to keep thsi as propsoed and set KEYSTONE_SECURITY_COMPLIANCE_ENABLED\u003dFalse\n\nbut allow the revich and min lenght exctra to be confiugred to follow best pratices or keystone docs recomentions.",
+      "parentUuid": "aabea822_01c9d64b",
       "range": {
         "startLine": 109,
         "startChar": 77,
