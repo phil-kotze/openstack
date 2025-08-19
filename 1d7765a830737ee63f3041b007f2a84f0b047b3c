@@ -91,6 +91,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "4132d65a_4e8d4693",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 10
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2025-08-19T19:28:00Z",
+      "side": 1,
+      "message": "I agree with Sean on not to change the existing passowrd/setup. I commented on another approach which is the right way to keep things same by default and let tempest job configure the way they want to test - https://review.opendev.org/c/openstack/devstack/+/957969",
+      "parentUuid": "7db343c5_9fc1e4dd",
+      "revId": "1d7765a830737ee63f3041b007f2a84f0b047b3c",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "190bb5b7_da6fb481",
         "filename": "doc/source/index.rst",
         "patchSetId": 10
