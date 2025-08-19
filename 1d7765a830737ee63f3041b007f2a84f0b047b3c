@@ -54,6 +54,23 @@
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9d7bd47d_657c821b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 10
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-08-19T13:53:31Z",
+      "side": 1,
+      "message": "@gmaan any guidance here?\n\nim not entirely against i just feel like it will annoy a lot of existing users if we change the default password or require them to disable the secuirty_complience checks to use them.",
+      "revId": "1d7765a830737ee63f3041b007f2a84f0b047b3c",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "190bb5b7_da6fb481",
