@@ -73,6 +73,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "7db343c5_9fc1e4dd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 10
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 7973
+      },
+      "writtenOn": "2025-08-19T18:39:36Z",
+      "side": 1,
+      "message": "@smooney@redhat.com @gmann, I\u0027ve submitted an alternative approach for your consideration: https://review.opendev.org/c/openstack/devstack/+/957969\n\nIn that patch, the `KEYSTONE_SECURITY_COMPLIANCE_ENABLED` is changed to default to False, which fixes the issue of having to consider every single devstack deployment every time we add/change security compliance options and tests.  It also adds a new job that sets this flag to True and sets the appropriate passwords for only that job.",
+      "parentUuid": "9d7bd47d_657c821b",
+      "revId": "1d7765a830737ee63f3041b007f2a84f0b047b3c",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "190bb5b7_da6fb481",
         "filename": "doc/source/index.rst",
         "patchSetId": 10
