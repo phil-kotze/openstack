@@ -1,0 +1,113 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e6e86755_41632d23",
+        "filename": ".zuul.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 771,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2025-08-19T19:27:02Z",
+      "side": 1,
+      "message": "we do not need this separate job instead (i commented in tempest change) you can enable the 7 digit regex in tempest job and run the new test. We do not need to change devstack setup or new job to test it.",
+      "range": {
+        "startLine": 760,
+        "startChar": 0,
+        "endLine": 771,
+        "endChar": 0
+      },
+      "revId": "f3456beda5e2432cdbf353f4c039793a9b0dccbd",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9f82a42f_deef64f3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2025-08-19T19:27:02Z",
+      "side": 1,
+      "message": "this direction lgtm, a few comment but overall this is better way to configure and test.",
+      "revId": "f3456beda5e2432cdbf353f4c039793a9b0dccbd",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "35a7564d_c0f75fed",
+        "filename": "lib/keystone",
+        "patchSetId": 1
+      },
+      "lineNbr": 100,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2025-08-19T19:27:02Z",
+      "side": 1,
+      "message": "this can stay as it is and let\u0027s not change the existing setup/configuration. instead we can make KEYSTONE_PASSWORD_REGEX_MIN_LENGTH as configurable and let job set this to test.",
+      "range": {
+        "startLine": 100,
+        "startChar": 0,
+        "endLine": 100,
+        "endChar": 83
+      },
+      "revId": "f3456beda5e2432cdbf353f4c039793a9b0dccbd",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e63db4b8_dd850df5",
+        "filename": "lib/keystone",
+        "patchSetId": 1
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2025-08-19T19:27:02Z",
+      "side": 1,
+      "message": "you can use KEYSTONE_PASSWORD_REGEX_MIN_LENGTH here so that jobs do not need to change two var.\n- KEYSTONE_PASSWORD_REGEX_MIN_LENGTH as configurable\n- default it to 3 digit so that it does not impact nay existing devstack setup/password\n- Job (I commented in tempest change), you can configure it to 7 digit in tempest-full-py3 or tempest-extra-test jobs.\n\nSomething like:\n\nKEYSTONE_PASSWORD_REGEX_MIN_LENGTH\u003d${KEYSTONE_PASSWORD_REGEX_MIN_LENGTH:-3}\nKEYSTONE_PASSWORD_REGEX\u003d${KEYSTONE_PASSWORD_REGEX:-\u0027^(?\u003d.*\\d)(?\u003d.*[a-zA-Z]).{$KEYSTONE_PASSWORD_REGEX_MIN_LENGTH,}$\u0027}",
+      "range": {
+        "startLine": 109,
+        "startChar": 77,
+        "endLine": 109,
+        "endChar": 78
+      },
+      "revId": "f3456beda5e2432cdbf353f4c039793a9b0dccbd",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7f886bcf_302b4852",
+        "filename": "lib/keystone",
+        "patchSetId": 1
+      },
+      "lineNbr": 254,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2025-08-19T19:27:02Z",
+      "side": 1,
+      "message": "++, if we keep length as 3 digit will not impact current setup and let tempest job change it to 7 to test it further",
+      "range": {
+        "startLine": 254,
+        "startChar": 66,
+        "endLine": 254,
+        "endChar": 89
+      },
+      "revId": "f3456beda5e2432cdbf353f4c039793a9b0dccbd",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
