@@ -1,0 +1,14 @@
+Review-Priority+1: David Wilde <dwilde@redhat.com>
+Code-Review+1: Software Factory CI <softwarefactory-operations-team@redhat.com>
+Code-Review+2: Ghanshyam <gmaan@ghanshyammann.com>
+Code-Review+1: David Wilde <dwilde@redhat.com>
+Verified+2: Zuul
+Review-Priority+2: Artem Goncharov <artem.goncharov@gmail.com>
+Workflow+1: Ghanshyam <gmaan@ghanshyammann.com>
+Code-Review+2: Luigi Toscano <ltoscano@redhat.com>
+Submitted-by: Zuul
+Submitted-at: Wed, 20 Aug 2025 21:08:27 +0000
+Reviewed-on: https://review.opendev.org/c/openstack/devstack/+/953569
+Comments-Total: 4
+Project: openstack/devstack
+Branch: refs/heads/master
