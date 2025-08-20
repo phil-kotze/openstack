@@ -33,6 +33,23 @@
       "message": "It looks fine as a workaround (which may stay forever but that\u0027s the usual story :)",
       "revId": "06633c6c3033cc92329e1849266f4f2ed33d2124",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b26ebf88_e824d03b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2025-08-20T18:11:16Z",
+      "side": 1,
+      "message": "lgtm, thanks",
+      "revId": "06633c6c3033cc92329e1849266f4f2ed33d2124",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
