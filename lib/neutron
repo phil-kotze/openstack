@@ -88,6 +88,10 @@ NEUTRON_UWSGI_CONF=$NEUTRON_CONF_DIR/neutron-api-uwsgi.ini
 # want to run Neutron with new RBAC.
 NEUTRON_ENFORCE_SCOPE=$(trueorfalse True NEUTRON_ENFORCE_SCOPE)
 
+# ``NEUTRON_USE_SERVICE_TOKEN`` is a mode where service token is passed along with
+# user token while communicating to external RESP API's like Nova.
+NEUTRON_USE_SERVICE_TOKEN=$(trueorfalse True NEUTRON_USE_SERVICE_TOKEN)
+
 # Agent binaries.  Note, binary paths for other agents are set in per-service
 # scripts in lib/neutron_plugins/services/
 AGENT_DHCP_BINARY="$NEUTRON_BIN_DIR/neutron-dhcp-agent"
@@ -992,6 +996,17 @@ function _configure_neutron_plugin_agent {
     neutron_plugin_configure_plugin_agent
 }
 
+function init_neutron_service_user_conf {
+    iniset $NEUTRON_CONF service_user send_service_user_token True
+    iniset $NEUTRON_CONF service_user auth_type password
+    iniset $NEUTRON_CONF service_user auth_url "$KEYSTONE_SERVICE_URI"
+    iniset $NEUTRON_CONF service_user username neutron
+    iniset $NEUTRON_CONF service_user password "$SERVICE_PASSWORD"
+    iniset $NEUTRON_CONF service_user user_domain_name "$SERVICE_DOMAIN_NAME"
+    iniset $NEUTRON_CONF service_user project_name "$SERVICE_PROJECT_NAME"
+    iniset $NEUTRON_CONF service_user project_domain_name "$SERVICE_DOMAIN_NAME"
+}
+
 # _configure_neutron_service() - Set config files for neutron service
 # It is called when q-svc is enabled.
 function _configure_neutron_service {
@@ -1006,6 +1021,10 @@ function _configure_neutron_service {
 
     iniset $NEUTRON_CONF DEFAULT auth_strategy $Q_AUTH_STRATEGY
     configure_keystone_authtoken_middleware $NEUTRON_CONF $Q_ADMIN_USERNAME
+
+    if [ "$NEUTRON_USE_SERVICE_TOKEN" == "True" ]; then
+        init_neutron_service_user_conf
+    fi
 
     # Configuration for neutron notifications to nova.
     iniset $NEUTRON_CONF DEFAULT notify_nova_on_port_status_changes $Q_NOTIFY_NOVA_PORT_STATUS_CHANGES
