@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f569f6b5_4352db93",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 17685
+      },
+      "writtenOn": "2025-08-27T13:24:09Z",
+      "side": 1,
+      "message": "as far as i understand this is mostly for the openstacksdk job to pass, but that was fixed already with this workaround: https://review.opendev.org/c/openstack/openstacksdk/+/955697",
+      "revId": "d41221aedcec9d266ada113d846d596aeded2b2e",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
