@@ -505,6 +505,13 @@ function create_glance_accounts {
 
         create_service_user "glance"
 
+        # When cinder talk to glance service APIs user needs service role for
+        # RBAC checks and admin role for cinder to access images.
+        if is_service_enabled s-proxy; then
+            create_service_user "glance-cinder" "admin"
+        fi
+
+
         # required for swift access
         if is_service_enabled s-proxy; then
             create_service_user "glance-swift" "ResellerAdmin"
