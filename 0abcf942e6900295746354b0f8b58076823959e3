@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "02352915_8f8d55bc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2025-08-28T04:11:57Z",
+      "side": 1,
+      "message": "testing it in https://review.opendev.org/c/openstack/cinder/+/958719",
+      "revId": "0abcf942e6900295746354b0f8b58076823959e3",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
