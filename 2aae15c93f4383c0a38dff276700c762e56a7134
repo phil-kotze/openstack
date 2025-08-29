@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cbf5f15f_943e66fb",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-08-29T10:05:06Z",
+      "side": 1,
+      "message": "profile rbd (Manager, Monitor, and OSD)\n\nDescription:\n\n    Gives a user permissions to manipulate RBD images. When used as a Monitor cap, it provides the user with the minimal privileges required by an RBD client application; such privileges include the ability to blocklist other client users. When used as an OSD cap, it provides an RBD client application with read-write access to the specified pool. The Manager cap supports optional pool and namespace keyword arguments.\n\n\ni agree that of the predefiend profiles documented here \nhttps://docs.ceph.com/en/reef/rados/operations/user-management/\nthat this is is the corerct one to use\n\nthese have also been around for a very long time",
+      "range": {
+        "startLine": 7,
+        "startChar": 3,
+        "endLine": 7,
+        "endChar": 14
+      },
+      "revId": "2aae15c93f4383c0a38dff276700c762e56a7134",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d86774b2_c31bc872",
+        "filename": "lib/cinder_backups/ceph",
+        "patchSetId": 2
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-08-29T10:05:06Z",
+      "side": 1,
+      "message": "this is fine for now but long term this logic and all the related ceph logic should like move out of devstack core and into the devstack-plugin-ceph repo so we  have all the ceph logic in one place.",
+      "revId": "2aae15c93f4383c0a38dff276700c762e56a7134",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
