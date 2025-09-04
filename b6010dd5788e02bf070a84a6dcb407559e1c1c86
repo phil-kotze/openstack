@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9a288863_3921e15a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-09-04T11:47:09Z",
+      "side": 1,
+      "message": "im pretty sure this cant work becasue we use tox to execute tempest not jsut to perpare the venv\n\nhttps://github.com/openstack/tempest/blob/master/roles/run-tempest/tasks/main.yaml#L122-L127\n\nso unless we can prepare the venv the way tox expects it will recreat it anyway.\n\none of the public interface into our tempest jobs is the \n\ntempest_tox_environment var.\n\nwhich is how we currently impelment multi stage tempest runs today\n\nhttps://github.com/openstack/tempest/blob/master/tox.ini#L189-L201\n\nso we cant just replace using tox entirly and run tempst via the cli directly\n\nthat menas the ven that tempst and all teh plugin are installed into needs to be create by tox to pass its enviornment check for when it would recreat the venv.\n\nso without disableing that (im not sure if we can) pre creatign it externally wont work.",
+      "revId": "b6010dd5788e02bf070a84a6dcb407559e1c1c86",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
