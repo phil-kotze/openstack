@@ -16,6 +16,46 @@
       "message": "LGTM, thank you",
       "revId": "f6d8dab0e885b8de8c0f44388d538da7d4f9b7ec",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "aca4c6ea_472918be",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2025-09-05T21:18:04Z",
+      "side": 1,
+      "message": "lgtm,\n\nthis is set here https://review.opendev.org/c/openstack/barbican/+/958845/3/devstack/lib/barbican#182\n\nand successfully set in barbican config\n- https://zuul.opendev.org/t/openstack/build/0b7ff652bb664e20aa1b2fc0ce1025a0/log/controller/logs/etc/barbican/barbican_conf.txt#17",
+      "revId": "f6d8dab0e885b8de8c0f44388d538da7d4f9b7ec",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f32f3006_0c0ab84c",
+        "filename": "lib/keystone",
+        "patchSetId": 3
+      },
+      "lineNbr": 449,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2025-09-05T21:18:04Z",
+      "side": 1,
+      "message": "++, this is registered here https://github.com/openstack/keystonemiddleware/blob/c893b626a252a6c3e18b51fa291bd54ffdb8c501/keystonemiddleware/auth_token/_opts.py#L206",
+      "range": {
+        "startLine": 449,
+        "startChar": 35,
+        "endLine": 449,
+        "endChar": 48
+      },
+      "revId": "f6d8dab0e885b8de8c0f44388d538da7d4f9b7ec",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
