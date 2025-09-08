@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6fab55fb_d65854b5",
+        "filename": ".zuul.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 87,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-09-08T22:51:50Z",
+      "side": 0,
+      "message": "if i recall correctly the zuul jobs on stable should use the stable branch definition\n\nlooking at \n\nhttps://codesearch.opendev.org/?q\u003ddevstack-single-node-debian-bullseye\u0026i\u003dnope\u0026literal\u003dnope\u0026files\u003d\u0026excludeFiles\u003d\u0026repos\u003d\n\nI don\u0027t see anhy uage on master so i believe this is OK to remove",
+      "revId": "34689f587966f9fd512a03c85762bd79dd4a4e9d",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
