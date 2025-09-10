@@ -84,6 +84,40 @@
       "message": "recheck\n\nThe old failure (in tempest-full-py3) is not accessible anymore",
       "revId": "6e86c1a5c0680931cb113bb19bf640234c6c3501",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "439dc983_129f31f9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4393
+      },
+      "writtenOn": "2025-09-10T20:22:21Z",
+      "side": 1,
+      "message": "TBH, I thought this had already merged. But, since it hasn\u0027t, please add this config, otherwise imports will always fail unless a job or user adds it.\n\nAlso, as I think we saw today, we should do a nova and glance run against this before we merge to make sure those jobs all work. The ceph-multistore job (defined by nova, used by both) would have been broken here.",
+      "revId": "6e86c1a5c0680931cb113bb19bf640234c6c3501",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "400ff742_16eeb5af",
+        "filename": "lib/glance",
+        "patchSetId": 3
+      },
+      "lineNbr": 459,
+      "author": {
+        "id": 4393
+      },
+      "writtenOn": "2025-09-10T20:22:21Z",
+      "side": 1,
+      "message": "Before when the default was nominally standlone, and where import wasn\u0027t always enabled, we set this per-job:\n\nhttps://github.com/openstack/glance/blob/master/.zuul.yaml#L235\n\nWith this move to all-wsgi, I think we should just add setting that all the time regardless. Without this, an attempt to run privsep things (only done during an import so easy to miss) will fail because privsep self-execs the \"current python\" which is uwsgi.",
+      "revId": "6e86c1a5c0680931cb113bb19bf640234c6c3501",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
