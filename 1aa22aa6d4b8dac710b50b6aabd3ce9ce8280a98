@@ -53,6 +53,23 @@
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "2b60a337_b6ba1b85",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4393
+      },
+      "writtenOn": "2025-09-11T17:49:33Z",
+      "side": 1,
+      "message": "Glance and Nova seem fine with this, and confirmed they\u0027re actually running uwsgi for g-api, so should be good.",
+      "revId": "1aa22aa6d4b8dac710b50b6aabd3ce9ce8280a98",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0adb1d0c_b2df57ff",
