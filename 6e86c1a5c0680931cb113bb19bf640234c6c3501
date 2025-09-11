@@ -118,6 +118,24 @@
       "message": "Before when the default was nominally standlone, and where import wasn\u0027t always enabled, we set this per-job:\n\nhttps://github.com/openstack/glance/blob/master/.zuul.yaml#L235\n\nWith this move to all-wsgi, I think we should just add setting that all the time regardless. Without this, an attempt to run privsep things (only done during an import so easy to miss) will fail because privsep self-execs the \"current python\" which is uwsgi.",
       "revId": "6e86c1a5c0680931cb113bb19bf640234c6c3501",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1a1c3546_f398374f",
+        "filename": "lib/glance",
+        "patchSetId": 3
+      },
+      "lineNbr": 459,
+      "author": {
+        "id": 15334
+      },
+      "writtenOn": "2025-09-11T09:30:02Z",
+      "side": 1,
+      "message": "Good catch. Done (I think)",
+      "parentUuid": "400ff742_16eeb5af",
+      "revId": "6e86c1a5c0680931cb113bb19bf640234c6c3501",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
