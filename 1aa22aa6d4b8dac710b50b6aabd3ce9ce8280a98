@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d5e04f0e_65b9182c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4393
+      },
+      "writtenOn": "2025-09-11T13:35:22Z",
+      "side": 1,
+      "message": "As noted, I think we need glance and nova test patches to depends-on this. We have one going already for nova to drop standalone from the ceph job, so it would be good to use that and/or something on top of it as that\u0027s where we\u0027ll end up, since not all of those jobs run against devstack.",
+      "revId": "1aa22aa6d4b8dac710b50b6aabd3ce9ce8280a98",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0adb1d0c_b2df57ff",
+        "filename": "lib/glance",
+        "patchSetId": 4
+      },
+      "lineNbr": 463,
+      "author": {
+        "id": 4393
+      },
+      "writtenOn": "2025-09-11T13:35:22Z",
+      "side": 1,
+      "message": "Assuming $PYTHON is our venv python, then this should be right.",
+      "revId": "1aa22aa6d4b8dac710b50b6aabd3ce9ce8280a98",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
