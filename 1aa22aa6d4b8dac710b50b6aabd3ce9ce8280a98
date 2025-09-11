@@ -36,6 +36,23 @@
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c283891f_8cc16dc4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4393
+      },
+      "writtenOn": "2025-09-11T15:30:57Z",
+      "side": 1,
+      "message": "glance patch: https://review.opendev.org/c/openstack/glance/+/960620",
+      "revId": "1aa22aa6d4b8dac710b50b6aabd3ce9ce8280a98",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0adb1d0c_b2df57ff",
