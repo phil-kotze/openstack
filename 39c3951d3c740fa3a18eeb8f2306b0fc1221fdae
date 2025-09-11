@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "78e14ad0_159d780f",
+        "filename": "functions-common",
+        "patchSetId": 6
+      },
+      "lineNbr": 441,
+      "author": {
+        "id": 13252
+      },
+      "writtenOn": "2025-09-11T05:46:28Z",
+      "side": 1,
+      "message": "this doesn\u0027t seem to use $VERSION (anymore?). so how about\n\n```suggestion\n    if [[ \"${ID}\" \u003d~ (centos|rocky|rhel) ]]; then\n```",
+      "revId": "39c3951d3c740fa3a18eeb8f2306b0fc1221fdae",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "efe45eb3_04b1f37b",
+        "filename": "functions-common",
+        "patchSetId": 6
+      },
+      "lineNbr": 443,
+      "author": {
+        "id": 13252
+      },
+      "writtenOn": "2025-09-11T05:46:28Z",
+      "side": 1,
+      "message": "```suggestion\n        os_CODENAME\u003d$(echo $VERSION | grep -oP \u0027(?\u003c\u003d[(])[^)]*\u0027)\n```",
+      "revId": "39c3951d3c740fa3a18eeb8f2306b0fc1221fdae",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
