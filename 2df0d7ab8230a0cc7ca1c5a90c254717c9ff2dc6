@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "21156bb0_ed0f6fbb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 27615
+      },
+      "writtenOn": "2025-09-12T08:53:57Z",
+      "side": 1,
+      "message": "Updated the commit message to remove cinder dependency",
+      "revId": "2df0d7ab8230a0cc7ca1c5a90c254717c9ff2dc6",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
