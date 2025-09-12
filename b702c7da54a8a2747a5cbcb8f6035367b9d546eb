@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d72e4dd1_04edc71b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 10459
+      },
+      "writtenOn": "2025-09-12T16:29:05Z",
+      "side": 1,
+      "message": "recheck\n\napparently a post-upgrade tempest error in grenade",
+      "revId": "b702c7da54a8a2747a5cbcb8f6035367b9d546eb",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
