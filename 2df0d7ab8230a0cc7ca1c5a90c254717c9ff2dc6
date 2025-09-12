@@ -87,6 +87,24 @@
       "parentUuid": "e2d66f98_9f804d4e",
       "revId": "2df0d7ab8230a0cc7ca1c5a90c254717c9ff2dc6",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4dcdf147_93fadafd",
+        "filename": "lib/glance",
+        "patchSetId": 5
+      },
+      "lineNbr": 506,
+      "author": {
+        "id": 27615
+      },
+      "writtenOn": "2025-09-12T19:05:58Z",
+      "side": 1,
+      "message": "I\u0027m not sure what the ask is.\nThe comment, as I interpret, is saying that we need service and admin role for glance user when cinder wants to talk to glance service APIs (which in our case is location APIs but could be extended in future to more APIs)\nDo we want to include cinder specific details here that in which backend configurations we will have this interaction?",
+      "parentUuid": "b7b0c2dc_48fadc5a",
+      "revId": "2df0d7ab8230a0cc7ca1c5a90c254717c9ff2dc6",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
