@@ -51,6 +51,24 @@
       "parentUuid": "9cb8382b_8a54b590",
       "revId": "2df0d7ab8230a0cc7ca1c5a90c254717c9ff2dc6",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e2d66f98_9f804d4e",
+        "filename": "lib/glance",
+        "patchSetId": 5
+      },
+      "lineNbr": 506,
+      "author": {
+        "id": 27615
+      },
+      "writtenOn": "2025-09-12T15:26:45Z",
+      "side": 1,
+      "message": "Digging more into it, seems like fetching the image location irrespective of the glance\u003c-\u003ecinder check is correct since RBD also leverages the same GET locations API for it\u0027s optimization to create bootable volume from image[1] \n\n[1] https://github.com/openstack/cinder/blob/master/cinder/volume/drivers/rbd.py#L1949-L1976",
+      "parentUuid": "717374d3_9709f71f",
+      "revId": "2df0d7ab8230a0cc7ca1c5a90c254717c9ff2dc6",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
