@@ -69,6 +69,24 @@
       "parentUuid": "717374d3_9709f71f",
       "revId": "2df0d7ab8230a0cc7ca1c5a90c254717c9ff2dc6",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b7b0c2dc_48fadc5a",
+        "filename": "lib/glance",
+        "patchSetId": 5
+      },
+      "lineNbr": 506,
+      "author": {
+        "id": 10459
+      },
+      "writtenOn": "2025-09-12T16:15:22Z",
+      "side": 1,
+      "message": "Would it make sense to update this comment a bit then?",
+      "parentUuid": "e2d66f98_9f804d4e",
+      "revId": "2df0d7ab8230a0cc7ca1c5a90c254717c9ff2dc6",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
