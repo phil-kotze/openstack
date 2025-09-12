@@ -33,6 +33,23 @@
       "message": "check-rdo",
       "revId": "2145b0a0031977ef2809a3eaa9abe6937e4777e6",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8e6172e9_85eac135",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 10459
+      },
+      "writtenOn": "2025-09-12T16:24:43Z",
+      "side": 1,
+      "message": "Make sense and it\u0027s nice to see that the detection code was made more generic.",
+      "revId": "2145b0a0031977ef2809a3eaa9abe6937e4777e6",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
