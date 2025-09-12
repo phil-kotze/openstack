@@ -16,6 +16,23 @@
       "message": "Updated the commit message to remove cinder dependency",
       "revId": "2df0d7ab8230a0cc7ca1c5a90c254717c9ff2dc6",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9cb8382b_8a54b590",
+        "filename": "lib/glance",
+        "patchSetId": 5
+      },
+      "lineNbr": 506,
+      "author": {
+        "id": 10459
+      },
+      "writtenOn": "2025-09-12T11:06:00Z",
+      "side": 1,
+      "message": "So will this configured in all cases, even when glance does not use cinder as its backend?",
+      "revId": "2df0d7ab8230a0cc7ca1c5a90c254717c9ff2dc6",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
