@@ -1,6 +1,29 @@
 {
   "comments": [
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "7043db5f_425dabe3",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 27615
+      },
+      "writtenOn": "2025-09-12T08:53:23Z",
+      "side": 1,
+      "message": "this should not depend on the cinder change, it\u0027s quite the opposite.\nThe [glance] section configured in this patch is what makes the new location APIs work so we should remove this.\nOverall we are just creating the \"glance\" user with \"admin\" + \"service\" role and configuring it in the cinder.conf section which is independent of the glance and cinder changes.",
+      "range": {
+        "startLine": 16,
+        "startChar": 0,
+        "endLine": 16,
+        "endChar": 66
+      },
+      "revId": "b9246a20cd886adfd6a2857597e232c3c54c9ed5",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "fe263a29_aad104fe",
