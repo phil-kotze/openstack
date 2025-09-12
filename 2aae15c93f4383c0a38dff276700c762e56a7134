@@ -24,6 +24,23 @@
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "133dfff8_7b17e792",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 10459
+      },
+      "writtenOn": "2025-09-12T16:31:32Z",
+      "side": 1,
+      "message": "Did you run any cinder-backup test (in DNM mode maybe) using one of the cinder/ceph jobs?",
+      "revId": "2aae15c93f4383c0a38dff276700c762e56a7134",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d86774b2_c31bc872",
@@ -37,6 +54,24 @@
       "writtenOn": "2025-08-29T10:05:06Z",
       "side": 1,
       "message": "this is fine for now but long term this logic and all the related ceph logic should like move out of devstack core and into the devstack-plugin-ceph repo so we  have all the ceph logic in one place.",
+      "revId": "2aae15c93f4383c0a38dff276700c762e56a7134",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c552402c_08035f23",
+        "filename": "lib/cinder_backups/ceph",
+        "patchSetId": 2
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 10459
+      },
+      "writtenOn": "2025-09-12T16:31:32Z",
+      "side": 1,
+      "message": "Agreed, hopefully it won\u0027t require too many changes to decouple the code (I\u0027m under the impression that we have some kind of inverse dependency between devstack and its plugins).",
+      "parentUuid": "d86774b2_c31bc872",
       "revId": "2aae15c93f4383c0a38dff276700c762e56a7134",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
