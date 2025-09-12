@@ -33,6 +33,24 @@
       "message": "So will this configured in all cases, even when glance does not use cinder as its backend?",
       "revId": "2df0d7ab8230a0cc7ca1c5a90c254717c9ff2dc6",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "717374d3_9709f71f",
+        "filename": "lib/glance",
+        "patchSetId": 5
+      },
+      "lineNbr": 506,
+      "author": {
+        "id": 27615
+      },
+      "writtenOn": "2025-09-12T15:20:38Z",
+      "side": 1,
+      "message": "Unfortunately yes, Cinder calls GET location API[1] without looking into the configuration and later checks if we can perform the glance-cinder optimization based on the output[2].\nThis is non optimal but that\u0027s how we have it right now so we need the [glance] configuration irrespective of the optimization.\n\n[1] https://github.com/openstack/cinder/blob/master/cinder/volume/flows/manager/create_volume.py#L323-L324\n[2] https://github.com/openstack/cinder/blob/master/cinder/volume/flows/manager/create_volume.py#L729-L730",
+      "parentUuid": "9cb8382b_8a54b590",
+      "revId": "2df0d7ab8230a0cc7ca1c5a90c254717c9ff2dc6",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
