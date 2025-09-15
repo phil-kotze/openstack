@@ -41,6 +41,24 @@
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9bef864b_faed5f0b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 16137
+      },
+      "writtenOn": "2025-09-15T07:05:36Z",
+      "side": 1,
+      "message": "No, but we run with these exact cephx caps in production so I\u0027m fairly confident these work",
+      "parentUuid": "133dfff8_7b17e792",
+      "revId": "2aae15c93f4383c0a38dff276700c762e56a7134",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d86774b2_c31bc872",
