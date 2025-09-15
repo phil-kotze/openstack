@@ -105,6 +105,24 @@
       "parentUuid": "b7b0c2dc_48fadc5a",
       "revId": "2df0d7ab8230a0cc7ca1c5a90c254717c9ff2dc6",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "29bf2510_c4971289",
+        "filename": "lib/glance",
+        "patchSetId": 5
+      },
+      "lineNbr": 506,
+      "author": {
+        "id": 10459
+      },
+      "writtenOn": "2025-09-15T09:57:34Z",
+      "side": 1,
+      "message": "No, that\u0027s fine, I misread your comment",
+      "parentUuid": "4dcdf147_93fadafd",
+      "revId": "2df0d7ab8230a0cc7ca1c5a90c254717c9ff2dc6",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
