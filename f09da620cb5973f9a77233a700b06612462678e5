@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a24580b0_1aeec803",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13861
+      },
+      "writtenOn": "2025-09-15T13:49:43Z",
+      "side": 1,
+      "message": "works fine now in https://review.opendev.org/c/openstack/neutron/+/961223",
+      "revId": "f09da620cb5973f9a77233a700b06612462678e5",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
