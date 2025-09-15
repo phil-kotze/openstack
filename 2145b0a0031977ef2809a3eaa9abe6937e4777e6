@@ -50,6 +50,23 @@
       "message": "Make sense and it\u0027s nice to see that the detection code was made more generic.",
       "revId": "2145b0a0031977ef2809a3eaa9abe6937e4777e6",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "74dc2c85_e22013da",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13861
+      },
+      "writtenOn": "2025-09-15T13:49:16Z",
+      "side": 1,
+      "message": "pushed https://review.opendev.org/c/openstack/devstack/+/961222 as it broke fips jobs",
+      "revId": "2145b0a0031977ef2809a3eaa9abe6937e4777e6",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ],
   "submitRequirementResults": [
