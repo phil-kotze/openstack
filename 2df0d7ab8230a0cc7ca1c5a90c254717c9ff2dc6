@@ -37,6 +37,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "09104e44_502b0b04",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-09-15T12:50:06Z",
+      "side": 1,
+      "message": "gmann is on pto for a while so im going to file a bug to correct the use of service users in genreal in devstack then we can adress this across the board as part of that and you can continue with the antipattgen in this patch.\n\nonce i have filed the bug ill swap from a -1 to +2w and we can adress teh technial debt sepreately",
+      "parentUuid": "a2db8489_2c1dd017",
+      "revId": "2df0d7ab8230a0cc7ca1c5a90c254717c9ff2dc6",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "c766fdc2_bb9acb8f",
         "filename": "lib/cinder",
         "patchSetId": 5
