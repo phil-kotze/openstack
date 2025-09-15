@@ -20,6 +20,57 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "a2db8489_2c1dd017",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-09-15T12:38:58Z",
+      "side": 1,
+      "message": "im kind of torn on the one hand devstack is incocetent in enforcign that service do not have acess to other service users credentials.\n\nnova properly uses the nova user to talk to other service where as other service use the nova user to talk to it which is not correct.\n\n\nthis patch is propagating the existing incorrect pattern by assigning the admin role to the glance user which does not require it for glance to function and then using the glance user to talk to glance which is an anti pattern.\n\ni would prefer if the service and admin roles were assigned to the cinder user and the cinder user was used to talk to glance. however i also dont think this patch need to correct the existing incorrect usage fo cinder using the nova user to talk to nova however it could also trivally do that.\n\nonce the cinder user has both the service and admin role there is no need for the cidner.conf to have the nova user any more.",
+      "revId": "2df0d7ab8230a0cc7ca1c5a90c254717c9ff2dc6",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c766fdc2_bb9acb8f",
+        "filename": "lib/cinder",
+        "patchSetId": 5
+      },
+      "lineNbr": 423,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-09-15T12:38:58Z",
+      "side": 1,
+      "message": "this however is incorerct.\n\nyou shoudl not be using the glance user to talk to glance in the cinder config.\n\nyou shoudl be using the cidner user to talk to galnce in the cinder.conf\n\n\n```suggestion\n    configure_keystone_authtoken_middleware $CINDER_CONF glance cinder\n```\n\nthe same is true for the nova section.\n\nits incorrect for cinder to use the nova user to talk to nova.\n\nthat is not representative fo how this shoudl ever be deployed in production.",
+      "revId": "2df0d7ab8230a0cc7ca1c5a90c254717c9ff2dc6",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "40a9d2fe_161f107d",
+        "filename": "lib/cinder",
+        "patchSetId": 5
+      },
+      "lineNbr": 470,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-09-15T12:38:58Z",
+      "side": 1,
+      "message": "you should be adding admin here",
+      "revId": "2df0d7ab8230a0cc7ca1c5a90c254717c9ff2dc6",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "9cb8382b_8a54b590",
         "filename": "lib/glance",
         "patchSetId": 5
@@ -121,6 +172,23 @@
       "side": 1,
       "message": "No, that\u0027s fine, I misread your comment",
       "parentUuid": "4dcdf147_93fadafd",
+      "revId": "2df0d7ab8230a0cc7ca1c5a90c254717c9ff2dc6",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e92c55b1_38a11139",
+        "filename": "lib/glance",
+        "patchSetId": 5
+      },
+      "lineNbr": 508,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-09-15T12:38:58Z",
+      "side": 1,
+      "message": "ack so create_service_user will grant service by default and the second positional arg is a addtional role to grant.\n\nhttps://github.com/openstack/devstack/blob/6eabfa32c844e4ce9db2cc1e0476c34263f712b4/lib/keystone#L415\n\nso this is considtent with our existin usage for example for placement\nhttps://github.com/openstack/devstack/blob/6eabfa32c844e4ce9db2cc1e0476c34263f712b4/lib/placement#L102\n\ngiven its the cidner user that need this access however i think this is incorrect to do.",
       "revId": "2df0d7ab8230a0cc7ca1c5a90c254717c9ff2dc6",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
