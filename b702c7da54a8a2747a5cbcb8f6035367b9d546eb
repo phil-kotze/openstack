@@ -16,6 +16,23 @@
       "message": "recheck\n\napparently a post-upgrade tempest error in grenade",
       "revId": "b702c7da54a8a2747a5cbcb8f6035367b9d546eb",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "df7f03cc_f2b6bd3c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 15334
+      },
+      "writtenOn": "2025-09-15T15:08:05Z",
+      "side": 1,
+      "message": "This won\u0027t be able to merge as-is since currently tempest depends on the shared environment.",
+      "revId": "b702c7da54a8a2747a5cbcb8f6035367b9d546eb",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
