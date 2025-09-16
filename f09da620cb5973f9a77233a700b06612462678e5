@@ -50,6 +50,23 @@
       "message": "oh boy",
       "revId": "f09da620cb5973f9a77233a700b06612462678e5",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cc31f88c_ecc25b1c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-09-16T11:20:05Z",
+      "side": 1,
+      "message": "in terms fo movign the fips jobs to 10-stream/rocky im not sure that is the best target given the changes coming in fedroa\n\nwe may need to consider other options like debian or alma ectra depending on how the fips support evovles. it seam clear that if disto prevent they ability to enable fips after the fact we may end up in a situation where we cannot test it at all upstream.\n\nanyway we can proceed with adressing this regression but there proably need to be a wider dicussion on how to test this going forward",
+      "revId": "f09da620cb5973f9a77233a700b06612462678e5",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
