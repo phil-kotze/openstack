@@ -105,6 +105,24 @@
       "parentUuid": "276a030d_9b4f6e61",
       "revId": "fef44ab350d7fea4decb895879169d2b5439fb0b",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "51ea9ead_cdbd185a",
+        "filename": "stack.sh",
+        "patchSetId": 9
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-09-16T13:41:11Z",
+      "side": 1,
+      "message": "ok this fails exactly the way i expect\n\n+ inc/python:pip_install:210               :   env http_proxy\u003d https_proxy\u003d no_proxy\u003d PIP_FIND_LINKS\u003d /opt/stack/data/venv/bin/pip install -c /opt/stack/requirements/upper-constraints.txt -U pip \u0027setuptools[core]\u0027\nLooking in indexes: https://deb.debian.org/pypi/simple, https://deb.debian.org/wheel/debian-13-x86_64\n\nas we dicussed i have pushed up a patch to allow disabling some or all of the mirroring in jobs\n\nhttps://review.opendev.org/c/zuul/zuul-jobs/+/961369\n\nso im going to refactor to that and see fi that work.\n\nit shoudl also be possible to set\n\npypi_fqdn: \"{{ zuul_site_mirror_fqdn | default(omit) }}\"\nif i set\nwheel_mirror: \"https://pypi.org/simple/\"\n\nso ill try that before entrily disabling pip mirroing in the job.",
+      "parentUuid": "7b5acd12_8312ffe2",
+      "revId": "fef44ab350d7fea4decb895879169d2b5439fb0b",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
