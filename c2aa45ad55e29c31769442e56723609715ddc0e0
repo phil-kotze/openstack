@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "798bc2e4_d9b05fb0",
+        "filename": ".zuul.yaml",
+        "patchSetId": 12
+      },
+      "lineNbr": 811,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-09-16T16:34:15Z",
+      "side": 1,
+      "message": "this mostly worked but it is actully at https://mirror.bhs1.ovh.opendev.org/pypi/simple/\n\n{{zuul_site_mirror_fqdn}}/pypi/simple\n\ni do no twnat to spend the time to make the defaulting work right now  to call back to \u0027pypi.org/simple/\u0027\ngiven i also need to align the sub paths.\n\nfor now im going to completely disable the local wheel and pypi cache.\n\n```\npypi_mirror: \"{{ http_or_https | default(\u0027https\u0027) }}://{{zuul_site_mirror_fqdn}}/pypi/simple\"\n```\ni believe would work but ill test that in a followup or wait for the conditional mirrors zuul-job patch.",
+      "revId": "c2aa45ad55e29c31769442e56723609715ddc0e0",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "7b54257f_d77bd0fa",
