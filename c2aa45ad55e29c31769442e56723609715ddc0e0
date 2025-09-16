@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7b54257f_d77bd0fa",
+        "filename": "files/debs/general",
+        "patchSetId": 12
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-09-16T15:01:08Z",
+      "side": 1,
+      "message": "this likely should be updated to filter by disto.\n\ni can look into that once we have a baseline passing.",
+      "revId": "c2aa45ad55e29c31769442e56723609715ddc0e0",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}

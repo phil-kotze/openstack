@@ -123,6 +123,24 @@
       "parentUuid": "7b5acd12_8312ffe2",
       "revId": "fef44ab350d7fea4decb895879169d2b5439fb0b",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f32758c7_d944ccff",
+        "filename": "stack.sh",
+        "patchSetId": 9
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-09-16T15:01:08Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "51ea9ead_cdbd185a",
+      "revId": "fef44ab350d7fea4decb895879169d2b5439fb0b",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
