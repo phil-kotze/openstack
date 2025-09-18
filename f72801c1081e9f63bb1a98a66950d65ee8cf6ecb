@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d659362d_2ce40717",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13252
+      },
+      "writtenOn": "2025-09-18T07:33:07Z",
+      "side": 1,
+      "message": "lgtm, but I\u0027d prefer to wait until after branching. should only be a couple of days",
+      "revId": "f72801c1081e9f63bb1a98a66950d65ee8cf6ecb",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
