@@ -74,6 +74,30 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "2d4d699e_4eb1d8b8",
+        "filename": ".zuul.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 771,
+      "author": {
+        "id": 7973
+      },
+      "writtenOn": "2025-09-18T16:01:19Z",
+      "side": 1,
+      "message": "Moved the job to the keystone repo: https://review.opendev.org/c/openstack/devstack/+/957969",
+      "parentUuid": "3aa3090f_98726908",
+      "range": {
+        "startLine": 760,
+        "startChar": 0,
+        "endLine": 771,
+        "endChar": 0
+      },
+      "revId": "f3456beda5e2432cdbf353f4c039793a9b0dccbd",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "9f82a42f_deef64f3",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 1
@@ -221,6 +245,30 @@
       "side": 1,
       "message": "I see, its adding one letter things also. \n\nIn that case, let\u0027s go with KEYSTONE_SECURITY_COMPLIANCE_ENABLED\u003dFalse way\n\nbut let\u0027s use KEYSTONE_PASSWORD_REGEX_MIN_LENGTH in KEYSTONE_PASSWORD_REGEX so that two configuration will match to each other. Otherwise if anyone change the KEYSTONE_PASSWORD_REGEX without changing KEYSTONE_PASSWORD_REGEX_MIN_LENGTH will break the tempest test.\n\nKEYSTONE_PASSWORD_REGEX_MIN_LENGTH\u003d${KEYSTONE_PASSWORD_REGEX_MIN_LENGTH:-3}\nKEYSTONE_PASSWORD_REGEX\u003d${KEYSTONE_PASSWORD_REGEX:-\u0027^(?\u003d.\\d)(?\u003d.[a-zA-Z]).{$KEYSTONE_PASSWORD_REGEX_MIN_LENGTH,}$\u0027}",
       "parentUuid": "5505ec05_e71d5928",
+      "range": {
+        "startLine": 109,
+        "startChar": 77,
+        "endLine": 109,
+        "endChar": 78
+      },
+      "revId": "f3456beda5e2432cdbf353f4c039793a9b0dccbd",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6f6ffaca_17c15702",
+        "filename": "lib/keystone",
+        "patchSetId": 1
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 7973
+      },
+      "writtenOn": "2025-09-18T16:01:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7b490665_b9366022",
       "range": {
         "startLine": 109,
         "startChar": 77,
