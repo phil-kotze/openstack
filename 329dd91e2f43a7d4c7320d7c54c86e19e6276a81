@@ -16,6 +16,23 @@
       "message": "generated patch, looks fine, should be merged as soon as possible.",
       "revId": "329dd91e2f43a7d4c7320d7c54c86e19e6276a81",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bc5e6b5e_f1ada8c4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2025-09-21T07:45:28Z",
+      "side": 1,
+      "message": "lgtm",
+      "revId": "329dd91e2f43a7d4c7320d7c54c86e19e6276a81",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
