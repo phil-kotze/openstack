@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c6c73aa6_861a3dd3",
+        "filename": "lib/tempest",
+        "patchSetId": 1
+      },
+      "lineNbr": 491,
+      "author": {
+        "id": 4393
+      },
+      "writtenOn": "2025-09-22T14:28:51Z",
+      "side": 1,
+      "message": "https://github.com/openstack/nova/blob/stable/2025.2/nova/api/openstack/api_version_request.py#L289",
+      "revId": "ea97a5bc0a85fc852e8c747b164e10991cc4d666",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "524a402b_a82c5b57",
+        "filename": "lib/tempest",
+        "patchSetId": 1
+      },
+      "lineNbr": 609,
+      "author": {
+        "id": 4393
+      },
+      "writtenOn": "2025-09-22T14:28:51Z",
+      "side": 1,
+      "message": "https://github.com/openstack/cinder/blob/stable/2025.2/cinder/api/microversions.py#L182",
+      "revId": "ea97a5bc0a85fc852e8c747b164e10991cc4d666",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5d6a06a8_58cf3a22",
+        "filename": "lib/tempest",
+        "patchSetId": 1
+      },
+      "lineNbr": 669,
+      "author": {
+        "id": 4393
+      },
+      "writtenOn": "2025-09-22T14:28:51Z",
+      "side": 1,
+      "message": "https://github.com/openstack/placement/blob/stable/2025.2/placement/rest_api_version_history.rst?plain\u003d1#L702",
+      "revId": "ea97a5bc0a85fc852e8c747b164e10991cc4d666",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
