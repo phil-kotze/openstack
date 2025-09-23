@@ -16,6 +16,24 @@
       "message": "Out of curiosity, are those now required?",
       "revId": "7210ddd58316d2af84290473eaf1d23301966c54",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "160069a7_5be9d330",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4690
+      },
+      "writtenOn": "2025-09-23T21:05:41Z",
+      "side": 1,
+      "message": "Sorry I missed your question. I was trying to see if I could get testing with vTPM working in normal Tempest and these are needed for libvirt TPM support. I have switched this patch to WIP while I figure out if this can all work.",
+      "parentUuid": "ccc42c53_081671dc",
+      "revId": "7210ddd58316d2af84290473eaf1d23301966c54",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
