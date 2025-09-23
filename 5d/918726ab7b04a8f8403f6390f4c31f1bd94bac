@@ -1,0 +1,12 @@
+Code-Review+2: Dan Smith <dms@danplanet.com>
+Code-Review+2: sean mooney <smooney@redhat.com>
+Code-Review+1: Software Factory CI <softwarefactory-operations-team@redhat.com>
+Workflow+1: sean mooney <smooney@redhat.com>
+Verified+2: Zuul
+Submitted-by: Zuul
+Submitted-at: Tue, 23 Sep 2025 16:45:13 +0000
+Reviewed-on: https://review.opendev.org/c/openstack/devstack/+/961910
+Comments-Total: 1
+Comments-Unresolved: 1
+Project: openstack/devstack
+Branch: refs/heads/stable/2025.2
