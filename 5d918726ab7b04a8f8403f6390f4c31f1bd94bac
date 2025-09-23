@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ea9455cf_f12372bd",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-09-23T14:56:12Z",
+      "side": 1,
+      "message": "systemwide in this context means in the global venv when that is used \nand the reason we install it there on master is to test co instability correct.",
+      "revId": "5d918726ab7b04a8f8403f6390f4c31f1bd94bac",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
