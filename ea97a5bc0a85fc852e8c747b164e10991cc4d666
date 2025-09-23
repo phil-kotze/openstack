@@ -18,6 +18,24 @@
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c7fee5e9_2abbce54",
+        "filename": "lib/tempest",
+        "patchSetId": 1
+      },
+      "lineNbr": 491,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-09-23T15:02:10Z",
+      "side": 1,
+      "message": "yep this has not  changes since epoxy\nhttps://docs.openstack.org/nova/latest/reference/api-microversion-history.html#maximum-in-2025-1-epoxy-and-2025-2-flamingo",
+      "parentUuid": "c6c73aa6_861a3dd3",
+      "revId": "ea97a5bc0a85fc852e8c747b164e10991cc4d666",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "524a402b_a82c5b57",
@@ -35,6 +53,24 @@
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3e15998b_3ac3df71",
+        "filename": "lib/tempest",
+        "patchSetId": 1
+      },
+      "lineNbr": 609,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-09-23T15:02:10Z",
+      "side": 1,
+      "message": "yep also correct https://docs.openstack.org/api-ref/block-storage/api_microversion_history.html#maximum-in-2024-1-and-2024-2",
+      "parentUuid": "524a402b_a82c5b57",
+      "revId": "ea97a5bc0a85fc852e8c747b164e10991cc4d666",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "5d6a06a8_58cf3a22",
@@ -48,6 +84,24 @@
       "writtenOn": "2025-09-22T14:28:51Z",
       "side": 1,
       "message": "https://github.com/openstack/placement/blob/stable/2025.2/placement/rest_api_version_history.rst?plain\u003d1#L702",
+      "revId": "ea97a5bc0a85fc852e8c747b164e10991cc4d666",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3c1958cc_f57efedd",
+        "filename": "lib/tempest",
+        "patchSetId": 1
+      },
+      "lineNbr": 669,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-09-23T15:02:10Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "5d6a06a8_58cf3a22",
       "revId": "ea97a5bc0a85fc852e8c747b164e10991cc4d666",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
