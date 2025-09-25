@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "adac0b46_1ceacaff",
+        "filename": "roles/capture-system-logs/tasks/main.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 4523
+      },
+      "writtenOn": "2025-09-25T15:21:43Z",
+      "side": 1,
+      "message": "I think you will want this grep to include an arg like \"-A30\" to get the full info about what was killed and its stack trace.",
+      "revId": "2412d55008721c968495725dc9793cc626f42ee5",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
