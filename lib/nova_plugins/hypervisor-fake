@@ -36,9 +36,17 @@ function cleanup_nova_hypervisor {
 
 # configure_nova_hypervisor - Set config files, create data dirs, etc
 function configure_nova_hypervisor {
-    iniset $NOVA_CONF DEFAULT compute_driver "fake.FakeDriver"
+    iniset $NOVA_CONF DEFAULT compute_driver "fake.FakeDriverWithoutFakeNodes"
     # Disable arbitrary limits
     iniset $NOVA_CONF quota driver nova.quota.NoopQuotaDriver
+
+    # ensure that each fake compute has its own state path so that it
+    # can have its own compute_id file
+    COMPUTE_ID=$(uuidgen)
+    mkdir -p $NOVA_STATE_PATH/$COMPUTE_ID
+    iniset $NOVA_CONF DEFAULT state_path "$NOVA_STATE_PATH/$COMPUTE_ID"
+    # use the generated UUID as the stable compute node UUID
+    echo "$COMPUTE_ID" > "$NOVA_STATE_PATH/$COMPUTE_ID/compute_id"
 }
 
 # install_nova_hypervisor() - Install external components
