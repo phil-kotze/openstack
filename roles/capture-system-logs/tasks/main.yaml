@@ -25,6 +25,12 @@
           rpm -qa | sort > {{ stage_dir }}/rpm-qa.txt
       fi
 
+      # Output current processes
+      sudo ps -ef > ps-ef.txt
+
+      # Check for OOM Killer messages
+      sudo dmesg | grep -i "out of memory" > oom-killer.txt
+
       # Services status
       sudo systemctl status --all > services.txt 2>/dev/null
 
