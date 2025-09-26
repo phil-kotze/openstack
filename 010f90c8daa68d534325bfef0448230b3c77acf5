@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5e159537_3d094cfe",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4393
+      },
+      "writtenOn": "2025-09-26T13:43:04Z",
+      "side": 1,
+      "message": "Suggestion inline, but otherwise this looks fine.",
+      "revId": "010f90c8daa68d534325bfef0448230b3c77acf5",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0ca18daa_828aa1d8",
+        "filename": "lib/nova",
+        "patchSetId": 5
+      },
+      "lineNbr": 1091,
+      "author": {
+        "id": 4393
+      },
+      "writtenOn": "2025-09-26T13:43:04Z",
+      "side": 1,
+      "message": "I wonder if it might be easier for development to use `compute_${i}` here instead of just a bunch of UUID directories? Or `${HOSTNAME}${i}` to match DEFAULT.host for easier matching?",
+      "revId": "010f90c8daa68d534325bfef0448230b3c77acf5",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
