@@ -73,6 +73,12 @@ NOVA_NUM_CELLS=${NOVA_NUM_CELLS:-1}
 # This should be in the range of 1-$NOVA_NUM_CELLS
 NOVA_CPU_CELL=${NOVA_CPU_CELL:-1}
 
+# If VIRT_DRIVER is "fake" and FAKE_NOVA_COMPUTE_DISTRIBUTE_CELLS is set
+# then the NUMBER_FAKE_NOVA_COMPUTE number of computes on a given host are
+# distributed across all available nova cells equally. Otherwise all computes
+# on a given host connected to the same cell index defined by NOVA_CPU_CELL
+FAKE_NOVA_COMPUTE_DISTRIBUTE_CELLS=${FAKE_NOVA_COMPUTE_DISTRIBUTE_CELLS:""}
+
 NOVA_API_PASTE_INI=${NOVA_API_PASTE_INI:-$NOVA_CONF_DIR/api-paste.ini}
 
 # We do not need to report service status every 10s for devstack-like
@@ -1080,6 +1086,13 @@ function start_nova_compute {
     elif [[ "$VIRT_DRIVER" = 'fake' ]]; then
         local i
         for i in `seq 1 $NUMBER_FAKE_NOVA_COMPUTE`; do
+            if [[ "$FAKE_NOVA_COMPUTE_DISTRIBUTE_CELLS" ]]; then
+                # distribute the fake computes on this host across each
+                # available cells equally
+                local cell_index
+                cell_index=$(((i - 1) % NOVA_NUM_CELLS + 1))
+                iniset_rpc_backend nova $NOVA_CPU_CONF DEFAULT "nova_cell${cell_index}"
+            fi
             # Avoid process redirection of fake host configurations by
             # creating or modifying real configurations. Each fake
             # gets its own configuration and own log file.
