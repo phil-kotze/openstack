@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e8b05a5f_f1891f74",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 9708
+      },
+      "writtenOn": "2025-09-28T11:50:56Z",
+      "side": 1,
+      "message": "With a two nodes devstack using the following config on both nodes\n```\nVIRT_DRIVER\u003dfake\nNUMBER_FAKE_NOVA_COMPUTE\u003d5\n\nNOVA_NUM_CELLS\u003d2\nFAKE_NOVA_COMPUTE_DISTRIBUTE_CELLS\u003dtrue\n```\nresults in:\n\n```\n+-----------+--------------------------------------+-----------+\n| Cell Name |              Cell UUID               |  Hostname |\n+-----------+--------------------------------------+-----------+\n|   cell1   | e11aa031-70a6-4d97-bcae-3accdd0d8329 |    aio1   |\n|   cell2   | 577890b4-ad47-4665-9c89-19aca93c580c |    aio2   |\n|   cell1   | e11aa031-70a6-4d97-bcae-3accdd0d8329 |    aio3   |\n|   cell2   | 577890b4-ad47-4665-9c89-19aca93c580c |    aio4   |\n|   cell1   | e11aa031-70a6-4d97-bcae-3accdd0d8329 |    aio5   |\n|   cell1   | e11aa031-70a6-4d97-bcae-3accdd0d8329 | compute11 |\n|   cell2   | 577890b4-ad47-4665-9c89-19aca93c580c | compute12 |\n|   cell1   | e11aa031-70a6-4d97-bcae-3accdd0d8329 | compute13 |\n|   cell2   | 577890b4-ad47-4665-9c89-19aca93c580c | compute14 |\n|   cell1   | e11aa031-70a6-4d97-bcae-3accdd0d8329 | compute15 |\n+-----------+--------------------------------------+-----------+\n```",
+      "revId": "0e3004636c2d5526365deea2dbc6d043514cc844",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
