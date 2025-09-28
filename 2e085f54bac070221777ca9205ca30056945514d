@@ -16,6 +16,24 @@
       "message": "this needs to be set in the compute instance specific fake_conf below",
       "revId": "2e085f54bac070221777ca9205ca30056945514d",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c2c9fdf7_080ecb83",
+        "filename": "lib/nova",
+        "patchSetId": 4
+      },
+      "lineNbr": 1094,
+      "author": {
+        "id": 9708
+      },
+      "writtenOn": "2025-09-28T11:08:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "00dafd60_6a4e9e95",
+      "revId": "2e085f54bac070221777ca9205ca30056945514d",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
