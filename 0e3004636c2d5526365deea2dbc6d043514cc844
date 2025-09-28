@@ -16,6 +16,24 @@
       "message": "With a two nodes devstack using the following config on both nodes\n```\nVIRT_DRIVER\u003dfake\nNUMBER_FAKE_NOVA_COMPUTE\u003d5\n\nNOVA_NUM_CELLS\u003d2\nFAKE_NOVA_COMPUTE_DISTRIBUTE_CELLS\u003dtrue\n```\nresults in:\n\n```\n+-----------+--------------------------------------+-----------+\n| Cell Name |              Cell UUID               |  Hostname |\n+-----------+--------------------------------------+-----------+\n|   cell1   | e11aa031-70a6-4d97-bcae-3accdd0d8329 |    aio1   |\n|   cell2   | 577890b4-ad47-4665-9c89-19aca93c580c |    aio2   |\n|   cell1   | e11aa031-70a6-4d97-bcae-3accdd0d8329 |    aio3   |\n|   cell2   | 577890b4-ad47-4665-9c89-19aca93c580c |    aio4   |\n|   cell1   | e11aa031-70a6-4d97-bcae-3accdd0d8329 |    aio5   |\n|   cell1   | e11aa031-70a6-4d97-bcae-3accdd0d8329 | compute11 |\n|   cell2   | 577890b4-ad47-4665-9c89-19aca93c580c | compute12 |\n|   cell1   | e11aa031-70a6-4d97-bcae-3accdd0d8329 | compute13 |\n|   cell2   | 577890b4-ad47-4665-9c89-19aca93c580c | compute14 |\n|   cell1   | e11aa031-70a6-4d97-bcae-3accdd0d8329 | compute15 |\n+-----------+--------------------------------------+-----------+\n```",
       "revId": "0e3004636c2d5526365deea2dbc6d043514cc844",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "607177cb_50d1ca67",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 9708
+      },
+      "writtenOn": "2025-09-28T12:27:15Z",
+      "side": 1,
+      "message": "Or with 15 fake computes per devstack node and 5 nova cells:\n```\n+-----------+--------------------------------------+------------+\n| Cell Name |              Cell UUID               |  Hostname  |\n+-----------+--------------------------------------+------------+\n|   cell1   | c4dd8bef-bc44-47cc-bc39-0d5d3b9e3ed3 |    aio1    |\n|   cell5   | ec866444-619d-4c81-b603-2a7afd1ed19c |   aio10    |\n|   cell1   | c4dd8bef-bc44-47cc-bc39-0d5d3b9e3ed3 |   aio11    |\n|   cell2   | b20a0f2c-a767-4de7-95ce-7a6ac945010f |   aio12    |\n|   cell3   | 341efd07-19d7-4dbe-a078-384cf92af150 |   aio13    |\n|   cell4   | abc39452-e8a1-4553-a777-906d5ab2cbaa |   aio14    |\n|   cell5   | ec866444-619d-4c81-b603-2a7afd1ed19c |   aio15    |\n|   cell2   | b20a0f2c-a767-4de7-95ce-7a6ac945010f |    aio2    |\n|   cell3   | 341efd07-19d7-4dbe-a078-384cf92af150 |    aio3    |\n|   cell4   | abc39452-e8a1-4553-a777-906d5ab2cbaa |    aio4    |\n|   cell5   | ec866444-619d-4c81-b603-2a7afd1ed19c |    aio5    |\n|   cell1   | c4dd8bef-bc44-47cc-bc39-0d5d3b9e3ed3 |    aio6    |\n|   cell2   | b20a0f2c-a767-4de7-95ce-7a6ac945010f |    aio7    |\n|   cell3   | 341efd07-19d7-4dbe-a078-384cf92af150 |    aio8    |\n|   cell4   | abc39452-e8a1-4553-a777-906d5ab2cbaa |    aio9    |\n|   cell1   | c4dd8bef-bc44-47cc-bc39-0d5d3b9e3ed3 | compute11  |\n|   cell5   | ec866444-619d-4c81-b603-2a7afd1ed19c | compute110 |\n|   cell1   | c4dd8bef-bc44-47cc-bc39-0d5d3b9e3ed3 | compute111 |\n|   cell2   | b20a0f2c-a767-4de7-95ce-7a6ac945010f | compute112 |\n|   cell3   | 341efd07-19d7-4dbe-a078-384cf92af150 | compute113 |\n|   cell4   | abc39452-e8a1-4553-a777-906d5ab2cbaa | compute114 |\n|   cell5   | ec866444-619d-4c81-b603-2a7afd1ed19c | compute115 |\n|   cell2   | b20a0f2c-a767-4de7-95ce-7a6ac945010f | compute12  |\n|   cell3   | 341efd07-19d7-4dbe-a078-384cf92af150 | compute13  |\n|   cell4   | abc39452-e8a1-4553-a777-906d5ab2cbaa | compute14  |\n|   cell5   | ec866444-619d-4c81-b603-2a7afd1ed19c | compute15  |\n|   cell1   | c4dd8bef-bc44-47cc-bc39-0d5d3b9e3ed3 | compute16  |\n|   cell2   | b20a0f2c-a767-4de7-95ce-7a6ac945010f | compute17  |\n|   cell3   | 341efd07-19d7-4dbe-a078-384cf92af150 | compute18  |\n|   cell4   | abc39452-e8a1-4553-a777-906d5ab2cbaa | compute19  |\n+-----------+--------------------------------------+------------+\n```",
+      "parentUuid": "e8b05a5f_f1891f74",
+      "revId": "0e3004636c2d5526365deea2dbc6d043514cc844",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
