@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dc2bf33d_26e7c75a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13861
+      },
+      "writtenOn": "2025-09-29T11:37:56Z",
+      "side": 1,
+      "message": "seen multiple times, example https://e04cd551585f8367e58f-97f1bb270b356fde15ebdabc0499edaa.ssl.cf2.rackcdn.com/openstack/f8cff2e0d42847e1b689a29f88b6200d/job-output.txt",
+      "revId": "581d0a1d607538ffea0f41548fae25b4c6529cff",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
