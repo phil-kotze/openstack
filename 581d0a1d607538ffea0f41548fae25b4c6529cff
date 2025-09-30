@@ -16,6 +16,23 @@
       "message": "seen multiple times, example https://e04cd551585f8367e58f-97f1bb270b356fde15ebdabc0499edaa.ssl.cf2.rackcdn.com/openstack/f8cff2e0d42847e1b689a29f88b6200d/job-output.txt",
       "revId": "581d0a1d607538ffea0f41548fae25b4c6529cff",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "78372244_adeecd50",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13861
+      },
+      "writtenOn": "2025-09-30T06:22:19Z",
+      "side": 1,
+      "message": "recheck guestvm kernel panic /sbin/init: can\u0027t load library \u0027libtirpc.so.3\u0027",
+      "revId": "581d0a1d607538ffea0f41548fae25b4c6529cff",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
