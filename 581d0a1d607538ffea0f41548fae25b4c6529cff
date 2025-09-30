@@ -50,6 +50,24 @@
       "message": "So the idea is to fail fast earlier, right? And having the other subnodes continue doesn\u0027t really bring any value because they may fail unexpectedly anyway, so no much information gained from their run?",
       "revId": "581d0a1d607538ffea0f41548fae25b4c6529cff",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4f2c99df_93e5baf8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13861
+      },
+      "writtenOn": "2025-09-30T12:10:03Z",
+      "side": 1,
+      "message": "yes correct that\u0027s the idea",
+      "parentUuid": "b27bb267_715a1da4",
+      "revId": "581d0a1d607538ffea0f41548fae25b4c6529cff",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
