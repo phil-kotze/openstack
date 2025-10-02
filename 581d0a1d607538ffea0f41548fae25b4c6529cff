@@ -68,6 +68,23 @@
       "parentUuid": "b27bb267_715a1da4",
       "revId": "581d0a1d607538ffea0f41548fae25b4c6529cff",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "74db0fd3_40c91f3b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13252
+      },
+      "writtenOn": "2025-10-02T06:17:51Z",
+      "side": 1,
+      "message": "I wonder if we want to have this the other way round, too: if deploying fails on the controller, setting up the subnodes will likely also fail, but the errors from the latter will often be seen first and that has been confusing for me a lot of times already",
+      "revId": "581d0a1d607538ffea0f41548fae25b4c6529cff",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
