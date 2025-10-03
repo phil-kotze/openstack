@@ -103,6 +103,24 @@
       "parentUuid": "74db0fd3_40c91f3b",
       "revId": "581d0a1d607538ffea0f41548fae25b4c6529cff",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "50988997_ccbae5a3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13861
+      },
+      "writtenOn": "2025-10-03T11:49:53Z",
+      "side": 1,
+      "message": "proposed that as well https://review.opendev.org/c/openstack/grenade/+/962924",
+      "parentUuid": "b293eb49_003d32bd",
+      "revId": "581d0a1d607538ffea0f41548fae25b4c6529cff",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
