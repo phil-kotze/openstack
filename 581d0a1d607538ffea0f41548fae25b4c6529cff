@@ -85,6 +85,24 @@
       "message": "I wonder if we want to have this the other way round, too: if deploying fails on the controller, setting up the subnodes will likely also fail, but the errors from the latter will often be seen first and that has been confusing for me a lot of times already",
       "revId": "581d0a1d607538ffea0f41548fae25b4c6529cff",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b293eb49_003d32bd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13861
+      },
+      "writtenOn": "2025-10-03T11:41:23Z",
+      "side": 1,
+      "message": "@frickler@offenerstapel.de you mean i should set it at playbook level instead https://github.com/openstack/grenade/blob/master/playbooks/grenade.yaml#L1, right?",
+      "parentUuid": "74db0fd3_40c91f3b",
+      "revId": "581d0a1d607538ffea0f41548fae25b4c6529cff",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
