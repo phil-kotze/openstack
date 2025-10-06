@@ -675,7 +675,24 @@ function _start_ovs {
             sudo ovs-vsctl --no-wait set open_vswitch . external-ids:ovn-cms-options="enable-chassis-as-gw"
         fi
 
-        if is_provider_network || [[ $Q_USE_PROVIDERNET_FOR_PUBLIC == "True" ]]; then
+        if [[ "$OVN_AGENT_EXTENSIONS" =~ 'ovn-bgp' ]]; then
+            bms=""
+            for iface in ${OVN_BGP_PEER_IFACES//,/ }; do
+                bridge=bgp-br-$iface
+                iface_ip=$(ip -4 -o addr show $iface | awk '{print $4}')
+                sudo ovs-vsctl --no-wait -- --may-exist add-br $bridge
+                sudo ovs-vsctl --no-wait -- --may-exist add-port $bridge $iface
+                sudo ip addr del $iface_ip dev $iface
+                sudo ip addr add $iface_ip dev $bridge
+                sudo ip link set dev $bridge up
+                if [ -z "$bms" ]; then
+                    bms="$bridge"
+                else
+                    bms="$bms,$bridge"
+                fi
+            done
+            sudo ovs-vsctl --no-wait -- set Open_vSwitch . external-ids:bgp-peer-bridges=$bms
+        elif is_provider_network || [[ $Q_USE_PROVIDERNET_FOR_PUBLIC == "True" ]]; then
             ovn_base_setup_bridge $OVS_PHYSICAL_BRIDGE
             sudo ovs-vsctl set open . external-ids:ovn-bridge-mappings=${PHYSICAL_NETWORK}:${OVS_PHYSICAL_BRIDGE}
         fi
