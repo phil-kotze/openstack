@@ -694,7 +694,9 @@ function _start_ovs {
             sudo ovs-vsctl --no-wait set open_vswitch . external-ids:ovn-cms-options="enable-chassis-as-gw"
         fi
 
-        if is_provider_network || [[ $Q_USE_PROVIDERNET_FOR_PUBLIC == "True" ]]; then
+        if [[ "$OVN_AGENT_EXTENSIONS" =~ 'ovn-bgp' ]]; then
+            sudo ovs-vsctl --no-wait -- set Open_vSwitch . external-ids:bgp-peer-bridges=$OVN_BGP_PEER_BRIDGES
+        elif is_provider_network || [[ $Q_USE_PROVIDERNET_FOR_PUBLIC == "True" ]]; then
             ovn_base_setup_bridge $OVS_PHYSICAL_BRIDGE
             sudo ovs-vsctl set open . external-ids:ovn-bridge-mappings=${PHYSICAL_NETWORK}:${OVS_PHYSICAL_BRIDGE}
         fi
