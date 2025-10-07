@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e6f14c03_99b62f51",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 8655
+      },
+      "writtenOn": "2025-10-07T20:11:22Z",
+      "side": 1,
+      "message": "We also need to configure the BGP peering bridges for the agent",
+      "revId": "dd6e901f3999e12730ddacb740f1d7b5217ceb06",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
