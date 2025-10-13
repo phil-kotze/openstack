@@ -16,6 +16,23 @@
       "message": "@frickler@offenerstapel.de Finally I had the time to go back to this. I fixed up the patch and replied inline.",
       "revId": "630695a1d75d84724c9238f9a92e3591ad60be32",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8bf8cab2_2ba3658c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-10-13T11:58:06Z",
+      "side": 1,
+      "message": "recheck  test_volume_upload  failed in devstack-platform-debian-bookworm but that is not related.",
+      "revId": "630695a1d75d84724c9238f9a92e3591ad60be32",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
