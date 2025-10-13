@@ -157,6 +157,24 @@
       "parentUuid": "ef297cc9_57291053",
       "revId": "19a6fca10953c5da37e9d9aac2074c6cd9159357",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e05cb412_d5fb5411",
+        "filename": "inc/meta-config",
+        "patchSetId": 4
+      },
+      "lineNbr": 189,
+      "author": {
+        "id": 9708
+      },
+      "writtenOn": "2025-10-13T13:52:41Z",
+      "side": 1,
+      "message": "PS7 now has the requested test coverage as well",
+      "parentUuid": "07d568c0_7d19e4a2",
+      "revId": "19a6fca10953c5da37e9d9aac2074c6cd9159357",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
