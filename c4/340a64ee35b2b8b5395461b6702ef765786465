@@ -1,0 +1,15 @@
+Code-Review+2: Dan Smith <dms@danplanet.com>
+Verified+2: Zuul
+Code-Review+1: Fernando Ferraz <fesilva@redhat.com>
+Code-Review+1: Software Factory CI <softwarefactory-operations-team@redhat.com>
+Workflow+1: Dan Smith <dms@danplanet.com>
+Code-Review+1: Balazs Gibizer <gibizer@gmail.com>
+Code-Review+2: Luigi Toscano <ltoscano@redhat.com>
+Code-Review+1: Brian Rosmaita <rosmaita.fossdev@gmail.com>
+Submitted-by: Zuul
+Submitted-at: Thu, 16 Oct 2025 20:35:12 +0000
+Reviewed-on: https://review.opendev.org/c/openstack/devstack/+/849329
+Comments-Total: 24
+Comments-Unresolved: 1
+Project: openstack/devstack
+Branch: refs/heads/master
