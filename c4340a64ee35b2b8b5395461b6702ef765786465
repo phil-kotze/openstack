@@ -16,6 +16,23 @@
       "message": "PLEASE!!! let\u0027s get some traction on this.",
       "revId": "c4340a64ee35b2b8b5395461b6702ef765786465",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "14b0d8a4_09909454",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 9708
+      },
+      "writtenOn": "2025-10-16T13:38:31Z",
+      "side": 1,
+      "message": "looks OK for me form nova perspective",
+      "revId": "c4340a64ee35b2b8b5395461b6702ef765786465",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
