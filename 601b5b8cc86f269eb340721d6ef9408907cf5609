@@ -16,6 +16,23 @@
       "message": "this lgtm, I will be +2 here but waiting for new job result once that is updated to run the new tempest test https://review.opendev.org/c/openstack/keystone/+/961726",
       "revId": "601b5b8cc86f269eb340721d6ef9408907cf5609",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fd775d9d_aecd79a2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 34637
+      },
+      "writtenOn": "2025-10-16T08:35:11Z",
+      "side": 1,
+      "message": "recheck",
+      "revId": "601b5b8cc86f269eb340721d6ef9408907cf5609",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
