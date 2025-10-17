@@ -16,6 +16,23 @@
       "message": "lgtm",
       "revId": "1ab7fea775f1cd93fba9b04d4ee1bbed4d417b9a",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4951c8b6_d50b750d",
+        "filename": "tests/test_meta_config.sh",
+        "patchSetId": 7
+      },
+      "lineNbr": 435,
+      "author": {
+        "id": 13252
+      },
+      "writtenOn": "2025-10-17T12:04:57Z",
+      "side": 1,
+      "message": "```suggestion\nrm -rf does-not-exist-dir\n```\nwould remove the directory, too",
+      "revId": "1ab7fea775f1cd93fba9b04d4ee1bbed4d417b9a",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
