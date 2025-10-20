@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0f795b93_3e730aae",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 13252
+      },
+      "writtenOn": "2025-10-20T19:06:33Z",
+      "side": 1,
+      "message": "adding a bit of explanation here would be nice instead of only referring to the bug report\n\nor at least add \"Needed-By: https://review.opendev.org/c/openstack/keystone/+/962851\"?",
+      "revId": "c8174e77c625a4230d785701c361b797c0ee1636",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cc6d0ed7_30006f84",
+        "filename": "lib/keystone",
+        "patchSetId": 1
+      },
+      "lineNbr": 198,
+      "author": {
+        "id": 13252
+      },
+      "writtenOn": "2025-10-20T19:06:33Z",
+      "side": 1,
+      "message": "devstack isn\u0027t meant to be used in production, but people still use it as reference for their production setup configuration, so I wonder whether we should also have some warning like https://review.opendev.org/c/openstack/keystone/+/962851/3/keystone/conf/api.py#43 here. or make it optional and only set it in keystone related jobs?",
+      "revId": "c8174e77c625a4230d785701c361b797c0ee1636",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
