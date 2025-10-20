@@ -33,6 +33,23 @@
       "message": "recheck ceph download failure",
       "revId": "84652d3cb8022f20cbcfaef747306c95763b8039",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "61a7def0_fabc4a2b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13252
+      },
+      "writtenOn": "2025-10-20T18:48:23Z",
+      "side": 1,
+      "message": "recheck another unrelated nova-ceph-multistore error",
+      "revId": "84652d3cb8022f20cbcfaef747306c95763b8039",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
