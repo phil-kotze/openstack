@@ -33,6 +33,24 @@
       "message": "```suggestion\nrm -rf does-not-exist-dir\n```\nwould remove the directory, too",
       "revId": "1ab7fea775f1cd93fba9b04d4ee1bbed4d417b9a",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ae9d5b70_2bd3b95e",
+        "filename": "tests/test_meta_config.sh",
+        "patchSetId": 7
+      },
+      "lineNbr": 435,
+      "author": {
+        "id": 9708
+      },
+      "writtenOn": "2025-10-20T07:38:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4951c8b6_d50b750d",
+      "revId": "1ab7fea775f1cd93fba9b04d4ee1bbed4d417b9a",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
