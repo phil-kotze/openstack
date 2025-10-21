@@ -50,6 +50,23 @@
       "message": "recheck another unrelated nova-ceph-multistore error",
       "revId": "84652d3cb8022f20cbcfaef747306c95763b8039",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c7a6b1ce_0954977e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 9708
+      },
+      "writtenOn": "2025-10-21T06:50:06Z",
+      "side": 1,
+      "message": "recheck slow guest startup causing ssh timeout",
+      "revId": "84652d3cb8022f20cbcfaef747306c95763b8039",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
