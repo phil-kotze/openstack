@@ -847,7 +847,7 @@ function install_tempest {
     # and it is ok not to fix the issues caused by tox 4.0.0 in stable
     # beanches jobs. We can continue testing the stable/zed and lower
     # branches with tox<4.0.0
-    pip_install 'tox!=2.8.0,<4.0.0'
+    pip_install 'tox!=2.8.0,<=4.6.0'
     pushd $TEMPEST_DIR
     # NOTE(gmann): checkout the TEMPEST_BRANCH in case TEMPEST_BRANCH
     # is tag name not master. git_clone would not checkout tag because
@@ -858,7 +858,7 @@ function install_tempest {
     tmp_u_c_m=$(mktemp -t tempest_u_c_m.XXXXXXXXXX)
     set_tempest_venv_constraints $tmp_u_c_m
 
-    tox -r --notest -efull
+    tox run -r --notest -efull
     # NOTE(mtreinish) Respect constraints in the tempest full venv, things that
     # are using a tox job other than full will not be respecting constraints but
     # running pip install -U on tempest requirements
@@ -875,10 +875,10 @@ function install_tempest_plugins {
         local tmp_u_c_m
         tmp_u_c_m=$(mktemp -t tempest_u_c_m.XXXXXXXXXX)
         set_tempest_venv_constraints $tmp_u_c_m
-        tox -evenv-tempest -- pip install -c $tmp_u_c_m $TEMPEST_PLUGINS
+        tox run -evenv-tempest -- pip install -c $tmp_u_c_m $TEMPEST_PLUGINS
         rm -f $tmp_u_c_m
         echo "Checking installed Tempest plugins:"
-        tox -evenv-tempest -- tempest list-plugins
+        tox run -evenv-tempest -- tempest list-plugins
     fi
     popd
 }
