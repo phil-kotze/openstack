@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ec5169e3_dfd06366",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 15334
+      },
+      "writtenOn": "2025-10-28T15:15:19Z",
+      "side": 1,
+      "message": "The grenade failures are happening because of this exact issue. I suspect we need to land these on earlier branches first.",
+      "revId": "e20d092cba8e5dc0ac8011d0978d0b3f8e732cd3",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
