@@ -33,6 +33,23 @@
       "message": "I\u0027ve seen the comment on the 2025.1 change talking about merging this first due to a cross-branch-dependency in the grenade job",
       "revId": "978a231b10a910010378133e9577a39cea255d91",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "869bfb6f_f654c91f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13039
+      },
+      "writtenOn": "2025-10-28T16:54:31Z",
+      "side": 1,
+      "message": "Many projects depend on this change to get a working CI again. Can we consider merging it in the not too distant future?",
+      "revId": "978a231b10a910010378133e9577a39cea255d91",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
