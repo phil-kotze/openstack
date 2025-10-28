@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ef5e09cf_313867b6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 10459
+      },
+      "writtenOn": "2025-10-28T15:56:29Z",
+      "side": 1,
+      "message": "recheck\n\nprobably unrelated error in nova-ceph-multistore but the logs are gone",
+      "revId": "fdc41d76abf353b6a9b206bf92c6b9adb90b253a",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
