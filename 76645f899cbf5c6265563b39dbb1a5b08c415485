@@ -33,6 +33,23 @@
       "message": "recheck timeout in volume backup tests",
       "revId": "76645f899cbf5c6265563b39dbb1a5b08c415485",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "506cab15_fb9e4510",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 10459
+      },
+      "writtenOn": "2025-10-28T15:55:09Z",
+      "side": 1,
+      "message": "Makes sense",
+      "revId": "76645f899cbf5c6265563b39dbb1a5b08c415485",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
