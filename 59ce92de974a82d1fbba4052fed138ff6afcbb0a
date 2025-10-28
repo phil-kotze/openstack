@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0c841aad_7b63ac73",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 14200
+      },
+      "writtenOn": "2025-10-28T13:22:12Z",
+      "side": 1,
+      "message": "recheck debian issue",
+      "revId": "59ce92de974a82d1fbba4052fed138ff6afcbb0a",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
