@@ -33,6 +33,23 @@
       "message": "Ok, 77 days are more than enough, merging...",
       "revId": "31980e436b73db18297a295969069cf00bd43754",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3c8b27a1_d9766f30",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 10459
+      },
+      "writtenOn": "2025-10-28T18:00:09Z",
+      "side": 1,
+      "message": "recheck\n\nunrelated NODE_FAILURE in a job:\n\nopenstack-tox-bashate https://zuul.opendev.org/t/openstack/build/a6408a4d9a2e44339cbc2d39824d9304 : NODE_FAILURE Node(set) request 5a1d2ad2a4d44caaaabe24778c3a79d0 failed in 0s",
+      "revId": "31980e436b73db18297a295969069cf00bd43754",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
