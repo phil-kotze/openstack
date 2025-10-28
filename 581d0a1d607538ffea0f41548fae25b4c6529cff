@@ -121,6 +121,24 @@
       "parentUuid": "b293eb49_003d32bd",
       "revId": "581d0a1d607538ffea0f41548fae25b4c6529cff",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "74780462_c435709e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 10459
+      },
+      "writtenOn": "2025-10-28T15:37:03Z",
+      "side": 1,
+      "message": "https://review.opendev.org/c/openstack/grenade/+/962924 was merged, so let\u0027s merge this",
+      "parentUuid": "50988997_ccbae5a3",
+      "revId": "581d0a1d607538ffea0f41548fae25b4c6529cff",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
