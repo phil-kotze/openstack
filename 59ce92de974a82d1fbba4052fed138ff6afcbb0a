@@ -16,6 +16,23 @@
       "message": "recheck debian issue",
       "revId": "59ce92de974a82d1fbba4052fed138ff6afcbb0a",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f745e1dc_f7b4f00b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 15334
+      },
+      "writtenOn": "2025-10-28T15:17:09Z",
+      "side": 1,
+      "message": "I think the debian job is permafailing here, based on the most recent test results. I can make it non-voting if needed, but it doesn\u0027t seem worth the effort to actually fix given Caracal is EOL now (or near it)\n\nhttps://zuul.opendev.org/t/openstack/builds?job_name\u003ddevstack-platform-debian-bullseye\u0026project\u003dopenstack%2Fdevstack\u0026branch\u003dstable%2F2024.1\u0026skip\u003d0",
+      "revId": "59ce92de974a82d1fbba4052fed138ff6afcbb0a",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
