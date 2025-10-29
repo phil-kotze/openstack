@@ -103,6 +103,23 @@
       "message": "recheck 2024.2 fix is merged so gate should be ok here",
       "revId": "e20d092cba8e5dc0ac8011d0978d0b3f8e732cd3",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3db24c81_dc9e95c8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 10459
+      },
+      "writtenOn": "2025-10-29T17:16:14Z",
+      "side": 1,
+      "message": "recheck\n\nThe stable/2024.2 backport was merged",
+      "revId": "e20d092cba8e5dc0ac8011d0978d0b3f8e732cd3",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
