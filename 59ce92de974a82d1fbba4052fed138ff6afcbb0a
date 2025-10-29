@@ -67,6 +67,24 @@
       "message": "recheck ovs failed to install in the bullseye\n\nsudo DEBIAN_FRONTEND\u003dnoninteractive http_proxy\u003d https_proxy\u003d no_proxy\u003d apt-get --option Dpkg::Options::\u003d--force-confold --assume-yes install ovn-central ovn-controller-vtep ovn-host\nReading package lists...\nBuilding dependency tree...\nReading state information...\nPackage ovn-central is not available, but is referred to by another package.\nThis may mean that the package is missing, has been obsoleted, or\nis only available from another source\nHowever the following packages replace it:\n  openvswitch-common",
       "revId": "59ce92de974a82d1fbba4052fed138ff6afcbb0a",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4e6cf3f5_db967c06",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13861
+      },
+      "writtenOn": "2025-10-29T13:37:27Z",
+      "side": 1,
+      "message": "looks real as per previous stephen comment, so need to make this job non-voting to unblock",
+      "parentUuid": "ddcd524c_d92d7452",
+      "revId": "59ce92de974a82d1fbba4052fed138ff6afcbb0a",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
