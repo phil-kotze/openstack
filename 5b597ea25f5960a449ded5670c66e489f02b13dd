@@ -20,6 +20,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "2f6f0d01_c5604fcc",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-10-29T10:18:42Z",
+      "side": 1,
+      "message": "ah it looks like its related too https://bugs.launchpad.net/neutron/+bug/2033179\nmind adding that then i think im mostly ok with the chagne although it would be good to capture why we are using example.org vs .test in the commit\n\nas well.",
+      "parentUuid": "86474fd5_f2d8a214",
+      "revId": "5b597ea25f5960a449ded5670c66e489f02b13dd",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "45dd1779_defafcf9",
         "filename": "lib/neutron_plugins/ovn_agent",
         "patchSetId": 1
