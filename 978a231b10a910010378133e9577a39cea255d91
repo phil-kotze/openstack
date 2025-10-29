@@ -156,6 +156,24 @@
       "parentUuid": "74048fc7_9592f828",
       "revId": "978a231b10a910010378133e9577a39cea255d91",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "32512d43_30260178",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2025-10-29T14:51:00Z",
+      "side": 1,
+      "message": "i see, so we do not need to change anything in stable/2024.1 https://review.opendev.org/c/openstack/devstack/+/965096",
+      "parentUuid": "15585afe_6c80abb7",
+      "revId": "978a231b10a910010378133e9577a39cea255d91",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
