@@ -138,6 +138,24 @@
       "message": "do we need any CHANGE IN STABLE/2024.1 ? https://review.opendev.org/c/openstack/devstack/+/965093/comments/7d2d108d_cc9671eb",
       "revId": "59ce92de974a82d1fbba4052fed138ff6afcbb0a",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "64f4154e_8fab83ec",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-10-29T21:22:04Z",
+      "side": 1,
+      "message": "i dont think we do\n\nif we get report form other that its an issue we can loop back but i think we shoudl be good",
+      "parentUuid": "04d3ec2e_74661df8",
+      "revId": "59ce92de974a82d1fbba4052fed138ff6afcbb0a",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
