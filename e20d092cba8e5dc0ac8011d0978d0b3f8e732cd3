@@ -51,6 +51,41 @@
       "message": "actually do we also need this on 2025.2? are there any project that did not implement the wsgi module support?",
       "revId": "e20d092cba8e5dc0ac8011d0978d0b3f8e732cd3",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e1bfddb5_db0dd363",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2025-10-29T16:50:30Z",
+      "side": 1,
+      "message": "2024.2 fix is merged",
+      "revId": "e20d092cba8e5dc0ac8011d0978d0b3f8e732cd3",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "70b52390_5bc5e4aa",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2025-10-29T16:50:30Z",
+      "side": 1,
+      "message": "I am not sure but branches mentiopned in the bug is till 2025.2 grenade which need fix on stable/2025.1. is master grenade also failing somwhere? https://bugs.launchpad.net/devstack/+bug/2129913",
+      "parentUuid": "51cc0fa2_a9ac4089",
+      "revId": "e20d092cba8e5dc0ac8011d0978d0b3f8e732cd3",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
