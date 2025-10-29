@@ -103,6 +103,41 @@
       "parentUuid": "59571c19_40b58932",
       "revId": "978a231b10a910010378133e9577a39cea255d91",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "15585afe_6c80abb7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-10-29T10:31:51Z",
+      "side": 1,
+      "message": "https://zuul.opendev.org/t/openstack/build/c49c00a5f1c04cba82205ab8b2bb18c5/log/job-output.txt#38 ah so this is actully becuase they are running on ubuntu 22.04\nand ya we did not have the dist utils change tha tprevented doing a sudo pip install in 22.04",
+      "parentUuid": "9b061e37_37be22c9",
+      "revId": "978a231b10a910010378133e9577a39cea255d91",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "74048fc7_9592f828",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-10-29T10:31:51Z",
+      "side": 1,
+      "message": "+2 normally we shoudl but we shoudl merge this on 2025.1 first but in this case we do need it merge on the older banch because of grenade.\n\nas a result i think tis more correct to merge 2024.1 first right?\n\nholding +w until we agree on the correct order.",
+      "revId": "978a231b10a910010378133e9577a39cea255d91",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
