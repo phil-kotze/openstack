@@ -138,6 +138,24 @@
       "message": "+2 normally we shoudl but we shoudl merge this on 2025.1 first but in this case we do need it merge on the older banch because of grenade.\n\nas a result i think tis more correct to merge 2024.1 first right?\n\nholding +w until we agree on the correct order.",
       "revId": "978a231b10a910010378133e9577a39cea255d91",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0edb8d3e_1089bda7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13861
+      },
+      "writtenOn": "2025-10-29T10:36:40Z",
+      "side": 1,
+      "message": "yes that\u0027s the order to be followed as mentioned in https://review.opendev.org/c/openstack/devstack/+/965092/1#message-6c9e19b39ab7f901ed54e76dc0bb7a764e0d0000",
+      "parentUuid": "74048fc7_9592f828",
+      "revId": "978a231b10a910010378133e9577a39cea255d91",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
