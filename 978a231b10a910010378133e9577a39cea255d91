@@ -85,6 +85,24 @@
       "parentUuid": "7d2d108d_cc9671eb",
       "revId": "978a231b10a910010378133e9577a39cea255d91",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9b061e37_37be22c9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13861
+      },
+      "writtenOn": "2025-10-29T07:11:53Z",
+      "side": 1,
+      "message": "+1 let\u0027s unblock\nwrt reasoning on why grenade working without 2024.1 patch as in these jobs we are not running with GLOBAL_VENV i.e system pip and setuptools are being used",
+      "parentUuid": "59571c19_40b58932",
+      "revId": "978a231b10a910010378133e9577a39cea255d91",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
