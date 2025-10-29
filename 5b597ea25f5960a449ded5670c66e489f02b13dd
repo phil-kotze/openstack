@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "86474fd5_f2d8a214",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-10-29T10:14:39Z",
+      "side": 1,
+      "message": "is there a bug or feature that requires this change?\nif so then you shoudl add related bug to this.\n\nlooking at https://review.opendev.org/c/openstack/neutron/+/965127 there isnt a bug refence either \n\nthe change seam valid but you should ideally file a bug for this.",
+      "revId": "5b597ea25f5960a449ded5670c66e489f02b13dd",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "45dd1779_defafcf9",
+        "filename": "lib/neutron_plugins/ovn_agent",
+        "patchSetId": 1
+      },
+      "lineNbr": 510,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-10-29T10:14:39Z",
+      "side": 1,
+      "message": "hum so .local addresses are used for mdns and specifically for local networks that are not registered in the global dns system.\n\nare we sure that this will not cause issues with the existing jobs?\n\nalso looking at https://www.rfc-editor.org/rfc/rfc2606#section-2\nis there a reason we are not useing openstackgate.test?\nhttps://www.rfc-editor.org/rfc/rfc6761.html#section-6.2\n\nexample.org is valid but it would be nice to document why we are using that as my understanding is like .example the example.* domains are intended primarily for documentation.\n\nhttps://www.rfc-editor.org/rfc/rfc6761.html#section-6.5",
+      "revId": "5b597ea25f5960a449ded5670c66e489f02b13dd",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
