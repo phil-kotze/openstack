@@ -67,6 +67,24 @@
       "message": "lgtm but I am wondering how grenade job passing here without https://review.opendev.org/c/openstack/devstack/+/965096 ?",
       "revId": "978a231b10a910010378133e9577a39cea255d91",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "59571c19_40b58932",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 14200
+      },
+      "writtenOn": "2025-10-29T07:01:24Z",
+      "side": 1,
+      "message": "Maybe someone is wrong? Lets merge it and unblock CI ?",
+      "parentUuid": "7d2d108d_cc9671eb",
+      "revId": "978a231b10a910010378133e9577a39cea255d91",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
