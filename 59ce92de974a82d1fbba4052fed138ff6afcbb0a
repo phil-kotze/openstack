@@ -85,6 +85,24 @@
       "parentUuid": "ddcd524c_d92d7452",
       "revId": "59ce92de974a82d1fbba4052fed138ff6afcbb0a",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "54760969_3a5907a6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 10459
+      },
+      "writtenOn": "2025-10-29T13:41:39Z",
+      "side": 1,
+      "message": "Would it make sense to make it non-voting directly in this review?",
+      "parentUuid": "f745e1dc_f7b4f00b",
+      "revId": "59ce92de974a82d1fbba4052fed138ff6afcbb0a",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
