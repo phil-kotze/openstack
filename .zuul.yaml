@@ -764,8 +764,7 @@
         - devstack-enforce-scope
         - devstack-platform-centos-9-stream
         - devstack-platform-debian-bookworm
-        - devstack-platform-debian-bullseye:
-            voting: false
+        - devstack-platform-debian-bullseye
         - devstack-platform-rocky-blue-onyx:
             voting: false
         - devstack-platform-ubuntu-jammy-ovn-source
