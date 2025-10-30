@@ -156,6 +156,24 @@
       "parentUuid": "04d3ec2e_74661df8",
       "revId": "59ce92de974a82d1fbba4052fed138ff6afcbb0a",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f4cb130c_5f637798",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13861
+      },
+      "writtenOn": "2025-10-30T07:38:34Z",
+      "side": 1,
+      "message": "as mentioned in https://bugs.launchpad.net/devstack/+bug/2129913 2024.1 also impacted, also can be seen in todays periodic run all devstack jobs failing https://zuul.openstack.org/buildset/17748cffeb7f401586b1bb0d6feac746\n\nwill update this PR to mark debian job non voting to unblock",
+      "parentUuid": "64f4154e_8fab83ec",
+      "revId": "59ce92de974a82d1fbba4052fed138ff6afcbb0a",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
