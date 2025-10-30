@@ -137,6 +137,24 @@
       "message": "uops, I missed the other recheck, sorry",
       "revId": "e20d092cba8e5dc0ac8011d0978d0b3f8e732cd3",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bc54034a_9adb8ecf",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 15334
+      },
+      "writtenOn": "2025-10-30T10:01:42Z",
+      "side": 1,
+      "message": "Not that are handled by devstack proper (as opposed to a plugin) anyway. If there are, it would be better for those projects to backport their `\u003cservice\u003e.wsgi` additions and whatever devstack plugin changes they\u0027re using to drive it from `master` instead.",
+      "parentUuid": "70b52390_5bc5e4aa",
+      "revId": "e20d092cba8e5dc0ac8011d0978d0b3f8e732cd3",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ],
   "submitRequirementResults": [
