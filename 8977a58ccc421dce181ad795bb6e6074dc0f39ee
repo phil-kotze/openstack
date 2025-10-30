@@ -16,6 +16,23 @@
       "message": "I guess software factory CI is non-voting",
       "revId": "8977a58ccc421dce181ad795bb6e6074dc0f39ee",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "56d833ce_b507eae7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 15334
+      },
+      "writtenOn": "2025-10-30T10:02:24Z",
+      "side": 1,
+      "message": "Thanks for the zuul fix, yatin.",
+      "revId": "8977a58ccc421dce181ad795bb6e6074dc0f39ee",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
