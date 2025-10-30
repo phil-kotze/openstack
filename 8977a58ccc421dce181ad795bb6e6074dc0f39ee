@@ -33,6 +33,23 @@
       "message": "Thanks for the zuul fix, yatin.",
       "revId": "8977a58ccc421dce181ad795bb6e6074dc0f39ee",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "17c44f2a_0a492cbc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31664
+      },
+      "writtenOn": "2025-10-30T12:59:06Z",
+      "side": 1,
+      "message": "This patch fixes the broken Designate stable/2024.1 job: https://review.opendev.org/c/openstack/designate-tempest-plugin/+/964799 (I have added a Depends-On label with this patch and it passed)",
+      "revId": "8977a58ccc421dce181ad795bb6e6074dc0f39ee",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
