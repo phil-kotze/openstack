@@ -1,0 +1,17 @@
+Code-Review+2: Luigi Toscano <ltoscano@redhat.com>
+Review-Priority+2: Ghanshyam <gmaan@ghanshyammann.com>
+Code-Review-1: Software Factory CI <softwarefactory-operations-team@redhat.com>
+Review-Priority+2: Omer Schwartz <oschwart@redhat.com>
+Code-Review+1: Stephen Finucane <stephenfin@redhat.com>
+Code-Review+1: Omer Schwartz <oschwart@redhat.com>
+Verified+2: Zuul
+Code-Review+2: Ghanshyam <gmaan@ghanshyammann.com>
+Workflow+1: Ghanshyam <gmaan@ghanshyammann.com>
+Code-Review+1: Maksim Malchuk <maksim.malchuk@gmail.com>
+Review-Priority+2: Maksim Malchuk <maksim.malchuk@gmail.com>
+Submitted-by: Zuul
+Submitted-at: Thu, 30 Oct 2025 16:01:52 +0000
+Reviewed-on: https://review.opendev.org/c/openstack/devstack/+/965096
+Comments-Total: 14
+Project: openstack/devstack
+Branch: refs/heads/stable/2024.1
