@@ -33,6 +33,23 @@
       "message": "recheck",
       "revId": "601b5b8cc86f269eb340721d6ef9408907cf5609",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bc30f052_1ccbdeb4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-10-30T20:15:15Z",
+      "side": 1,
+      "message": "i think the devstack side of this is fine\nim finw with waiting for the consuming patch to compelte.\nin the last run it timed out and a recehck is currently pending\nhttps://review.opendev.org/c/openstack/keystone/+/961726",
+      "revId": "601b5b8cc86f269eb340721d6ef9408907cf5609",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
