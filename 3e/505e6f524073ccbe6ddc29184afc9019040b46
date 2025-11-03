@@ -1,0 +1,11 @@
+Verified+2: Zuul
+Code-Review+1: Software Factory CI <softwarefactory-operations-team@redhat.com>
+Code-Review+2: Luigi Toscano <ltoscano@redhat.com>
+Code-Review+2: Clark Boylan <cboylan@sapwetik.org>
+Workflow+1: Clark Boylan <cboylan@sapwetik.org>
+Submitted-by: Zuul
+Submitted-at: Mon, 03 Nov 2025 19:02:41 +0000
+Reviewed-on: https://review.opendev.org/c/openstack/devstack/+/960684
+Comments-Total: 1
+Project: openstack/devstack
+Branch: refs/heads/stable/2025.1
