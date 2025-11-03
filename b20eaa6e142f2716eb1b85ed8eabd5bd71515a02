@@ -3,6 +3,29 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "c71c30ff_38a06dd2",
+        "filename": ".zuul.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1080,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2025-11-03T18:48:29Z",
+      "side": 1,
+      "message": "thanks for adding it. good to call this out in commit msg but no big deal as this is already running in check pipeline, we just forgot it to add in periodic.",
+      "range": {
+        "startLine": 1080,
+        "startChar": 6,
+        "endLine": 1080,
+        "endChar": 44
+      },
+      "revId": "b20eaa6e142f2716eb1b85ed8eabd5bd71515a02",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "393f9978_51dbbe37",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 2
@@ -31,6 +54,23 @@
       "writtenOn": "2025-10-29T12:22:33Z",
       "side": 1,
       "message": "recheck\n\nsoftwarefactory CI should be fixed",
+      "revId": "b20eaa6e142f2716eb1b85ed8eabd5bd71515a02",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f966c7d9_063b89bd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2025-11-03T18:48:29Z",
+      "side": 1,
+      "message": "lgtm, thanks for adding it.",
       "revId": "b20eaa6e142f2716eb1b85ed8eabd5bd71515a02",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
