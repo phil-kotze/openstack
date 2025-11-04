@@ -1,0 +1,12 @@
+Workflow+1: Ghanshyam <gmaan@ghanshyammann.com>
+Code-Review+2: sean mooney <smooney@redhat.com>
+Code-Review+1: Software Factory CI <softwarefactory-operations-team@redhat.com>
+Code-Review+2: Ghanshyam <gmaan@ghanshyammann.com>
+Verified+2: Zuul
+Code-Review+1: Michal Nasiadka <mnasiadka@gmail.com>
+Submitted-by: Zuul
+Submitted-at: Tue, 04 Nov 2025 14:31:22 +0000
+Reviewed-on: https://review.opendev.org/c/openstack/devstack/+/965827
+Comments-Total: 2
+Project: openstack/devstack
+Branch: refs/heads/master
