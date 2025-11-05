@@ -33,6 +33,24 @@
       "message": "this likely should be updated to filter by disto.\n\ni can look into that once we have a baseline passing.",
       "revId": "c2aa45ad55e29c31769442e56723609715ddc0e0",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "eb52607c_cdce8e36",
+        "filename": "files/debs/general",
+        "patchSetId": 12
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-11-05T23:04:26Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "7b54257f_d77bd0fa",
+      "revId": "c2aa45ad55e29c31769442e56723609715ddc0e0",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
