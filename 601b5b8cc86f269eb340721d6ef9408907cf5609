@@ -97,6 +97,24 @@
       "message": "i think the devstack side of this is fine\nim finw with waiting for the consuming patch to compelte.\nin the last run it timed out and a recehck is currently pending\nhttps://review.opendev.org/c/openstack/keystone/+/961726",
       "revId": "601b5b8cc86f269eb340721d6ef9408907cf5609",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a7b03ab1_a8608131",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2025-11-05T15:40:51Z",
+      "side": 1,
+      "message": "Keystone change should run test now asthe  tempest change adding new config and test was not in hierarchy in that series.",
+      "parentUuid": "bc30f052_1ccbdeb4",
+      "revId": "601b5b8cc86f269eb340721d6ef9408907cf5609",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
