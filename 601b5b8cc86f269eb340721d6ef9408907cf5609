@@ -26,6 +26,30 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "5ca23c3a_02e365c3",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2025-11-05T15:39:58Z",
+      "side": 1,
+      "message": "I updated the correct deps, now:\n\n1.tempest change (adding new config and test): https://review.opendev.org/c/openstack/tempest/+/954029\n\n      ^\n      |\n\n2.devstack change (setting the new config): https://review.opendev.org/c/openstack/devstack/+/957969\n\n      ^\n      |\n      \n3.keystone change (adding new jobs to set config and run new test): https://review.opendev.org/c/openstack/keystone/+/961726",
+      "parentUuid": "bfc06cd5_f317ea21",
+      "range": {
+        "startLine": 25,
+        "startChar": 0,
+        "endLine": 25,
+        "endChar": 66
+      },
+      "revId": "601b5b8cc86f269eb340721d6ef9408907cf5609",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "fbc35948_879e5d21",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 4
