@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b9efa38e_ff37415f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13861
+      },
+      "writtenOn": "2025-11-06T12:21:34Z",
+      "side": 1,
+      "message": "swift job broken by https://review.opendev.org/c/openstack/swift/+/966062",
+      "revId": "170088e54c3b2031a05a686ea9d5877df050e48d",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
