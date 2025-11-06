@@ -16,6 +16,24 @@
       "message": "2025.1 shoudl be using tempest master until 2025.1 move to unmaintianed.\n\nwhat we shoudl be doing instead is droping the py3 based jobs.",
       "revId": "d1ae6e3f4eefa230b7de8ac03581ff3b0fb1c9ea",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "47ef3825_ef3a41ba",
+        "filename": "stackrc",
+        "patchSetId": 2
+      },
+      "lineNbr": 307,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-11-06T16:24:10Z",
+      "side": 1,
+      "message": "well that or only pinningthe tempest branch if your using py3\n\nwe sgiyd ve using ubuntu 24.04 and pyton 3.10+  most tempest by default\n\nthe only excption to this is the rocky 9 jobs that can have the overried instead of overriedi it for every one.",
+      "parentUuid": "00f446b6_cb062314",
+      "revId": "d1ae6e3f4eefa230b7de8ac03581ff3b0fb1c9ea",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
