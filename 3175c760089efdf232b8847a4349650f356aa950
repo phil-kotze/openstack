@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "50c51822_c487b422",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2025-11-06T20:30:37Z",
+      "side": 1,
+      "message": "it seems 45.0.0 tag working fine with stable constraints\n\nhttps://zuul.opendev.org/t/openstack/build/89324a986cc74648be3eba23f8282506/log/job-output.txt#21691-21726",
+      "revId": "3175c760089efdf232b8847a4349650f356aa950",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
