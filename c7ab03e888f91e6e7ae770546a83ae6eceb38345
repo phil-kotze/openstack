@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "50dd51b3_8d2b90d1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2025-11-06T18:20:03Z",
+      "side": 1,
+      "message": "we should not pin tempest on supported stable branches, Tempest master should test all the supported branches with master constraints. I have created the revert of change whihc caused distro having \u003epy3.9 jobs failing - https://review.opendev.org/c/openstack/tempest/+/966308\n\nFor job running on py3.9 (CS or rocky linux) , we need to install tempest in venv with higher pythin than 3.9 and keep testing the py3.9 jobs with that. That is the recommended way to solve this issue.",
+      "revId": "c7ab03e888f91e6e7ae770546a83ae6eceb38345",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
