@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5b6d9c9f_db72cd65",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13861
+      },
+      "writtenOn": "2025-11-06T12:20:55Z",
+      "side": 1,
+      "message": "recheck swift dsvm functional https://review.opendev.org/c/openstack/swift/+/951352",
+      "revId": "df74bcda897ad9fc4a2f2c1f7a17ee8a4689c217",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
