@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "00f446b6_cb062314",
+        "filename": "stackrc",
+        "patchSetId": 2
+      },
+      "lineNbr": 307,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-11-06T16:22:09Z",
+      "side": 1,
+      "message": "2025.1 shoudl be using tempest master until 2025.1 move to unmaintianed.\n\nwhat we shoudl be doing instead is droping the py3 based jobs.",
+      "revId": "d1ae6e3f4eefa230b7de8ac03581ff3b0fb1c9ea",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
