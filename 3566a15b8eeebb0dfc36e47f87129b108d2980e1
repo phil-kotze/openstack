@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6c8ab8e0_c89f0c23",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-11-06T16:11:33Z",
+      "side": 1,
+      "message": "at least on the nova side we agreed this shoudl be enabled by default in all ci job in the spec so i think this makes sesne to do in devstack iteslf so that its alos enabled when doing local devleopment",
+      "revId": "3566a15b8eeebb0dfc36e47f87129b108d2980e1",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
