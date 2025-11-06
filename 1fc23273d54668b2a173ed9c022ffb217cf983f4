@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c308f321_e646467d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2025-11-06T02:05:56Z",
+      "side": 1,
+      "message": "new job in keystone change is consistently timeout, https://review.opendev.org/c/openstack/keystone/+/961726",
+      "revId": "1fc23273d54668b2a173ed9c022ffb217cf983f4",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
