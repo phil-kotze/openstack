@@ -173,6 +173,11 @@ ENFORCE_SCOPE=$(trueorfalse False ENFORCE_SCOPE)
 # instead we want one global set.
 DEVSTACK_VENV=${DEVSTACK_VENV:-$DATA_DIR/venv}
 
+# Tempest is always installed from master, which means it may not be
+# co-installable, particularly on older branches. It therefore always gets its
+# own virtualenv.
+TEMPEST_VENV=${TEMPEST_VENV:-$DATA_DIR/tempest-venv}
+
 # NOTE(kopecmartin): remove this once this is fixed
 # https://bugs.launchpad.net/devstack/+bug/2031639
 # This couldn't go to fixup_stuff as that's called after projects
@@ -183,7 +188,7 @@ else
     GLOBAL_VENV=$(trueorfalse True GLOBAL_VENV)
 fi
 
-# Enable use of Python virtual environments.  Individual project use of
+# Enable use of Python virtual environments. Individual project use of
 # venvs are controlled by the PROJECT_VENV array; every project with
 # an entry in the array will be installed into the named venv.
 # By default this will put each project into its own venv.
