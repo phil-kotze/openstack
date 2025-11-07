@@ -3,6 +3,42 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "2a5ae2f5_07c1e034",
+        "filename": ".zuul.yaml",
+        "patchSetId": 20
+      },
+      "lineNbr": 846,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-11-07T19:55:02Z",
+      "side": 1,
+      "message": "yes but not relivent in this case as all the non default platform use the current naming.",
+      "parentUuid": "07e28fbc_7d86f14c",
+      "revId": "5a2ed37ed197a4884582012f70facd049f650089",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fb6109ff_6c264e9c",
+        "filename": ".zuul.yaml",
+        "patchSetId": 20
+      },
+      "lineNbr": 1039,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-11-07T19:55:02Z",
+      "side": 1,
+      "message": "\u003e YAML indentation inconsistency in .zuul.yaml - (Severity: critical, Confidence: 0.9) | Risk: Configuration/Compatibility | Priority: Fix Now | Why This Matters: YAML indentation is critical for proper parsing in Zuul CI. The inconsistent indentation (using spaces instead of standard 2-space indentation) could cause parsing failures or unexpected behavior in CI pipelines. | Recommendation: Fix the indentation to match the existing pattern used throughout the file (2 spaces for list items under templates).\n\non yes this i shoudl fix the indentaion is off by one.\n\nill do that tomorrow",
+      "parentUuid": "f8cdfcfa_c6474a5d",
+      "revId": "5a2ed37ed197a4884582012f70facd049f650089",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "03376ed4_18ae7a1d",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 20
@@ -14,6 +50,41 @@
       "writtenOn": "2025-11-07T18:23:22Z",
       "side": 1,
       "message": "teim-ci: manual",
+      "revId": "5a2ed37ed197a4884582012f70facd049f650089",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ac920154_140d2537",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 20
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-11-07T19:55:02Z",
+      "side": 1,
+      "message": "once i fix the uninteional indenting i think this si ready for review",
+      "revId": "5a2ed37ed197a4884582012f70facd049f650089",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "981ee1d3_73a06ca5",
+        "filename": "lib/databases/mysql",
+        "patchSetId": 20
+      },
+      "lineNbr": 122,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-11-07T19:55:02Z",
+      "side": 1,
+      "message": "\u003e Add inline documentation for Trixie-specific workarounds - (Severity: suggestion, Confidence: 0.6) | Recommendation: Add more detailed comments explaining the MariaDB version compatibility issue and the specific innodb_snapshot_isolation workaround for Trixie.\nthis is detailed enough",
+      "parentUuid": "21b53c15_32fb6cc1",
       "revId": "5a2ed37ed197a4884582012f70facd049f650089",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }

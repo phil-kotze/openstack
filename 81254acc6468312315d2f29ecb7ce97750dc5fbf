@@ -16,6 +16,24 @@
       "message": "a damit a tab.",
       "revId": "81254acc6468312315d2f29ecb7ce97750dc5fbf",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7ddc3213_84e30502",
+        "filename": "lib/databases/mysql",
+        "patchSetId": 18
+      },
+      "lineNbr": 129,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-11-07T19:55:02Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "3761e648_b6ec597e",
+      "revId": "81254acc6468312315d2f29ecb7ce97750dc5fbf",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
