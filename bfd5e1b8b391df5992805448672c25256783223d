@@ -33,6 +33,23 @@
       "message": "recheck botocore.exceptions.ClientError: An error occurred (SignatureDoesNotMatch) when calling the ListBuckets operation: The request signature we calculated does not match the signature you provided. Check your key and signing method.\n\n\nit looks like this is an boto swift incompatibility issue not devstack",
       "revId": "bfd5e1b8b391df5992805448672c25256783223d",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1eef5a30_9a20d116",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 16
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 28006
+      },
+      "writtenOn": "2025-11-07T12:51:28Z",
+      "side": 1,
+      "message": "teim-ci: manual",
+      "revId": "bfd5e1b8b391df5992805448672c25256783223d",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
