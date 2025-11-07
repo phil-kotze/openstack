@@ -3,6 +3,42 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "e946b69b_cf4c8918",
+        "filename": ".zuul.yaml",
+        "patchSetId": 16
+      },
+      "lineNbr": 823,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-11-07T13:36:09Z",
+      "side": 1,
+      "message": "this is already covered.",
+      "parentUuid": "2833eeec_fa6dcfcd",
+      "revId": "bfd5e1b8b391df5992805448672c25256783223d",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4a384d06_f1a918d6",
+        "filename": ".zuul.yaml",
+        "patchSetId": 16
+      },
+      "lineNbr": 978,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-11-07T13:36:09Z",
+      "side": 1,
+      "message": "out of scope",
+      "parentUuid": "77674b16_7121f125",
+      "revId": "bfd5e1b8b391df5992805448672c25256783223d",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "8e3453b0_fda32865",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 16
@@ -48,6 +84,42 @@
       "writtenOn": "2025-11-07T12:51:28Z",
       "side": 1,
       "message": "teim-ci: manual",
+      "revId": "bfd5e1b8b391df5992805448672c25256783223d",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e8ad5872_7c8a6709",
+        "filename": "files/debs/general",
+        "patchSetId": 16
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-11-07T13:36:09Z",
+      "side": 1,
+      "message": "note required although we may want to expalin that in the commit message.",
+      "parentUuid": "3bcec177_6406d8c7",
+      "revId": "bfd5e1b8b391df5992805448672c25256783223d",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "49a10fac_6092adb7",
+        "filename": "lib/databases/mysql",
+        "patchSetId": 16
+      },
+      "lineNbr": 92,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-11-07T13:36:09Z",
+      "side": 1,
+      "message": "that is actually a good idea and a better way to fix that as it keeps the behavior consistent across all distos\n\neventually it woudl be nice if service coudl support innodb_snapshot_isolation but i belive that involves changes to the set of excetpion service need to handel and might either need changes to all repos ro at a minium changes to oslo.db to adress that.\n\ninother words this wont be solved in the short term",
+      "parentUuid": "584ae109_14942fc6",
       "revId": "bfd5e1b8b391df5992805448672c25256783223d",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
