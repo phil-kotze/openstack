@@ -18,6 +18,24 @@
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "72b5e952_8341e83c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2025-11-07T04:05:27Z",
+      "side": 1,
+      "message": "I commented in bug[1] but there is other solution also to pin tempest on python 3.9 jobs themselves. For example: This is neutron-tempest-plugin pin example but tempest can also be pined - https://review.opendev.org/c/openstack/neutron-tempest-plugin/+/871793/3/zuul.d/wallaby_jobs.yaml#5\n\n[1] https://bugs.launchpad.net/tempest/+bug/2130551/comments/2",
+      "parentUuid": "49a70512_1f6b05b3",
+      "revId": "d1ae6e3f4eefa230b7de8ac03581ff3b0fb1c9ea",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "00f446b6_cb062314",
