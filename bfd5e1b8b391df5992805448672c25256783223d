@@ -90,6 +90,23 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "5b2db757_eaa31330",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 16
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-11-07T17:13:51Z",
+      "side": 1,
+      "message": "the swift issue should now be fixed by https://review.opendev.org/c/openstack/swift/+/951352 but ill adress the commit message comment before i recheck",
+      "revId": "bfd5e1b8b391df5992805448672c25256783223d",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "e8ad5872_7c8a6709",
         "filename": "files/debs/general",
         "patchSetId": 16
