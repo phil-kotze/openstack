@@ -16,6 +16,24 @@
       "message": "I think you will want this grep to include an arg like \"-A30\" to get the full info about what was killed and its stack trace.",
       "revId": "2412d55008721c968495725dc9793cc626f42ee5",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "20ff63b3_c5eb3ea1",
+        "filename": "roles/capture-system-logs/tasks/main.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-11-08T00:40:21Z",
+      "side": 1,
+      "message": "+ maybe more like -B 10 -A 50\n\nbut with that said i think we do already have the OOM evnets in \n\nhttps://zuul.opendev.org/t/openstack/build/2185cea7e4904219baa212e2de2f39fe/log/controller/logs/screen-memory_tracker.txt\n\ni thik or failing that in syslog.txt. i know i have deffineltly debugs OOM bugs in the ci before without neecding to add files.",
+      "parentUuid": "adac0b46_1ceacaff",
+      "revId": "2412d55008721c968495725dc9793cc626f42ee5",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
