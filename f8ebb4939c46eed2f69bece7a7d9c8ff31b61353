@@ -16,6 +16,23 @@
       "message": "note this is for nova ^\nwe need a 2 node node set for https://review.opendev.org/c/openstack/nova/+/966479\n\nsomeone will proably want a 3 node nodest at some point but we can add that then",
       "revId": "f8ebb4939c46eed2f69bece7a7d9c8ff31b61353",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "695d5909_5e9528d7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 21
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-11-10T19:03:00Z",
+      "side": 1,
+      "message": "i have been too much inovled in revising this to claim that my review is independent but given this work was started by frickler and i have just been shpeardign it i do think in agreate we can proxy our contibtions as a +2\n\ngmaan would you have tiem to addd this to your review queue",
+      "revId": "f8ebb4939c46eed2f69bece7a7d9c8ff31b61353",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
