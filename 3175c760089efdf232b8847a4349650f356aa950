@@ -16,6 +16,23 @@
       "message": "it seems 45.0.0 tag working fine with stable constraints\n\nhttps://zuul.opendev.org/t/openstack/build/89324a986cc74648be3eba23f8282506/log/job-output.txt#21691-21726",
       "revId": "3175c760089efdf232b8847a4349650f356aa950",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "50fec983_88d6b57d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 10459
+      },
+      "writtenOn": "2025-11-10T08:27:19Z",
+      "side": 1,
+      "message": "The changes makes sense.\n\nUhm, just +1 here",
+      "revId": "3175c760089efdf232b8847a4349650f356aa950",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
