@@ -33,6 +33,75 @@
       "message": "The changes makes sense.\n\nUhm, just +1 here",
       "revId": "3175c760089efdf232b8847a4349650f356aa950",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "52c24c17_2c95b6bd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 17685
+      },
+      "writtenOn": "2025-11-10T16:09:54Z",
+      "side": 1,
+      "message": "thanks, LGTM!",
+      "revId": "3175c760089efdf232b8847a4349650f356aa950",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "05411ff5_236d92ed",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 17685
+      },
+      "writtenOn": "2025-11-10T16:09:54Z",
+      "side": 1,
+      "message": "yepp, latest release from flamingo, 45.0.0 looks fine as zuul is happy! thanks!",
+      "parentUuid": "50c51822_c487b422",
+      "revId": "3175c760089efdf232b8847a4349650f356aa950",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f4e98e58_1bd7679c",
+        "filename": "stackrc",
+        "patchSetId": 2
+      },
+      "lineNbr": 313,
+      "author": {
+        "id": 17685
+      },
+      "writtenOn": "2025-11-10T16:09:54Z",
+      "side": 1,
+      "message": "yes, we are using this already on older unmaintained/* branches + zuul likes it",
+      "revId": "3175c760089efdf232b8847a4349650f356aa950",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "07218417_64cc82ee",
+        "filename": "tests/test_refs.sh",
+        "patchSetId": 2
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 17685
+      },
+      "writtenOn": "2025-11-10T16:09:54Z",
+      "side": 1,
+      "message": "probably this can be added to master and stable branches, so that we don\u0027t have to add it again and again. or will this break master branch? (i don\u0027t think so).\n\nanyway, this works and we need this otherwise we exiting below from the script with 1.",
+      "revId": "3175c760089efdf232b8847a4349650f356aa950",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
