@@ -1,6 +1,29 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3e894ec7_ea57d326",
+        "filename": ".zuul.yaml",
+        "patchSetId": 21
+      },
+      "lineNbr": 1041,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2025-11-10T19:39:02Z",
+      "side": 1,
+      "message": "I was checking if we can remove debian12 job but as per current cycle testing runtime, we are supporting that for smooth upgrade[1]. But this is something we can remove in next cycle\n\n[1] https://governance.openstack.org/tc/reference/runtimes/2026.1.html#additional-testing-for-a-smooth-upgrade",
+      "range": {
+        "startLine": 1041,
+        "startChar": 8,
+        "endLine": 1041,
+        "endChar": 43
+      },
+      "revId": "f8ebb4939c46eed2f69bece7a7d9c8ff31b61353",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "50be2537_bc671b23",
@@ -31,6 +54,23 @@
       "writtenOn": "2025-11-10T19:03:00Z",
       "side": 1,
       "message": "i have been too much inovled in revising this to claim that my review is independent but given this work was started by frickler and i have just been shpeardign it i do think in agreate we can proxy our contibtions as a +2\n\ngmaan would you have tiem to addd this to your review queue",
+      "revId": "f8ebb4939c46eed2f69bece7a7d9c8ff31b61353",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "35f63db6_cddd0e57",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 21
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2025-11-10T19:39:02Z",
+      "side": 1,
+      "message": "looks good. job passing. thanks",
       "revId": "f8ebb4939c46eed2f69bece7a7d9c8ff31b61353",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
