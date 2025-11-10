@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "50be2537_bc671b23",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 21
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-11-10T17:54:56Z",
+      "side": 1,
+      "message": "note this is for nova ^\nwe need a 2 node node set for https://review.opendev.org/c/openstack/nova/+/966479\n\nsomeone will proably want a 3 node nodest at some point but we can add that then",
+      "revId": "f8ebb4939c46eed2f69bece7a7d9c8ff31b61353",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}

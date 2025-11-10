@@ -21,6 +21,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "21d79e32_bf7ffdd3",
+        "filename": ".zuul.yaml",
+        "patchSetId": 20
+      },
+      "lineNbr": 864,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-11-10T17:54:56Z",
+      "side": 1,
+      "message": "is this not required anymore?",
+      "revId": "5a2ed37ed197a4884582012f70facd049f650089",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "fb6109ff_6c264e9c",
         "filename": ".zuul.yaml",
         "patchSetId": 20
