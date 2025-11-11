@@ -1,0 +1,11 @@
+Verified+2: Zuul
+Code-Review+2: Elod Illes <elod.illes@est.tech>
+Code-Review+1: Software Factory CI <softwarefactory-operations-team@redhat.com>
+Workflow+1: Elod Illes <elod.illes@est.tech>
+Code-Review+2: Lajos Katona <katonalala@gmail.com>
+Submitted-by: Zuul
+Submitted-at: Tue, 11 Nov 2025 11:36:40 +0000
+Reviewed-on: https://review.opendev.org/c/openstack/devstack/+/965601
+Comments-Total: 3
+Project: openstack/devstack
+Branch: refs/heads/unmaintained/2024.1
