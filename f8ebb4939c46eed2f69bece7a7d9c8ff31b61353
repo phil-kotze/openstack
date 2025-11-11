@@ -73,6 +73,23 @@
       "message": "looks good. job passing. thanks",
       "revId": "f8ebb4939c46eed2f69bece7a7d9c8ff31b61353",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "72c10bbd_eaa76934",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 21
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13252
+      },
+      "writtenOn": "2025-11-11T05:42:01Z",
+      "side": 1,
+      "message": "recheck sdk failure no logs",
+      "revId": "f8ebb4939c46eed2f69bece7a7d9c8ff31b61353",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
