@@ -16,6 +16,40 @@
       "message": "thanks fast approvign since this is just an updated commit message",
       "revId": "c272c3afb522982006c610537b0fbd45d38b9967",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "18646612_751e7b56",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 34275
+      },
+      "writtenOn": "2025-11-12T15:29:28Z",
+      "side": 1,
+      "message": "recheck\n(failing tests that were successful earlier)",
+      "revId": "c272c3afb522982006c610537b0fbd45d38b9967",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5f500b07_7e79a743",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 34275
+      },
+      "writtenOn": "2025-11-12T15:29:28Z",
+      "side": 1,
+      "message": "recheck",
+      "revId": "c272c3afb522982006c610537b0fbd45d38b9967",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
