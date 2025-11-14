@@ -16,6 +16,23 @@
       "message": "this i think also makes sense provide there is no obejct form the keystoen team to this change.\n\nits my assumption that as more and more project gain native support for response schema validation we will want to opt inot that in destack\n\nthis will eventually allow tempest to not have to do this validation itself if it chooses to remove it.",
       "revId": "1c86258e6b0ccf95e6119d3a6271afa38e05d0a3",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "69143198_a740e462",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 27900
+      },
+      "writtenOn": "2025-11-14T08:16:11Z",
+      "side": 1,
+      "message": "recheck the world is not perfect",
+      "revId": "1c86258e6b0ccf95e6119d3a6271afa38e05d0a3",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
