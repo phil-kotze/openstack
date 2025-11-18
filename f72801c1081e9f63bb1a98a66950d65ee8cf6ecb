@@ -18,6 +18,23 @@
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "cbb01f8b_48a61cff",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2025-11-18T16:06:14Z",
+      "side": 1,
+      "message": "lgtm",
+      "revId": "f72801c1081e9f63bb1a98a66950d65ee8cf6ecb",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c7865fbf_1e395cff",
@@ -55,6 +72,30 @@
       "side": 1,
       "message": "It\u0027s approved, not merged. This patch needs to merge first.",
       "parentUuid": "c7865fbf_1e395cff",
+      "range": {
+        "startLine": 1002,
+        "startChar": 8,
+        "endLine": 1003,
+        "endChar": 69
+      },
+      "revId": "f72801c1081e9f63bb1a98a66950d65ee8cf6ecb",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5559271c_2c38f275",
+        "filename": "lib/neutron",
+        "patchSetId": 1
+      },
+      "lineNbr": 1003,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2025-11-18T16:06:14Z",
+      "side": 1,
+      "message": "ah yeah,",
+      "parentUuid": "e2c6adc9_13fbdb55",
       "range": {
         "startLine": 1002,
         "startChar": 8,
