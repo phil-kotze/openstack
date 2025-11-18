@@ -33,6 +33,24 @@
       "message": "Shouldn\u0027t a function called \"is_*_enabled\" be a const function (read values without changing the state)?",
       "revId": "6146f5dbe50c7a7edd6dfc51c56f7fa864c1d515",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6dd50156_8571995c",
+        "filename": "lib/neutron_plugins/ovn_agent",
+        "patchSetId": 6
+      },
+      "lineNbr": 318,
+      "author": {
+        "id": 16688
+      },
+      "writtenOn": "2025-11-18T07:55:48Z",
+      "side": 1,
+      "message": "Any time the variable `TARGET_ENABLE_OVN_AGENT` is set, the q-ovn-agent service should be enabled, regardless of the value.\n\nThis is a temporary parameter, just needed during the migration of the OVN agent. Once this migration is finished, we\u0027ll rely again on the explicit configuration of the q-ovn-agent service only.",
+      "parentUuid": "65766f8b_a3fd445e",
+      "revId": "6146f5dbe50c7a7edd6dfc51c56f7fa864c1d515",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
