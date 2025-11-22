@@ -516,6 +516,10 @@ function create_nova_conf {
         configure_manila_access
     fi
 
+    if is_service_enabled barbican; then
+        configure_barbican_access
+    fi
+
     if [ -n "$NOVA_STATE_PATH" ]; then
         iniset $NOVA_CONF DEFAULT state_path "$NOVA_STATE_PATH"
         iniset $NOVA_CONF oslo_concurrency lock_path "$NOVA_STATE_PATH"
@@ -671,6 +675,18 @@ function configure_manila_access {
     iniset $NOVA_CONF manila user_domain_name "$SERVICE_DOMAIN_NAME"
     iniset $NOVA_CONF manila project_name "$SERVICE_TENANT_NAME"
     iniset $NOVA_CONF manila project_domain_name "$SERVICE_DOMAIN_NAME"
+}
+
+# Configure access to barbican.
+function configure_barbican_access {
+    iniset $NOVA_CONF barbican os_region_name "$REGION_NAME"
+    iniset $NOVA_CONF barbican auth_type "password"
+    iniset $NOVA_CONF barbican auth_url "$KEYSTONE_SERVICE_URI"
+    iniset $NOVA_CONF barbican username nova
+    iniset $NOVA_CONF barbican password "$SERVICE_PASSWORD"
+    iniset $NOVA_CONF barbican user_domain_name "$SERVICE_DOMAIN_NAME"
+    iniset $NOVA_CONF barbican project_name "$SERVICE_TENANT_NAME"
+    iniset $NOVA_CONF barbican project_domain_name "$SERVICE_DOMAIN_NAME"
 }
 
 function configure_console_compute {
