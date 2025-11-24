@@ -16,6 +16,23 @@
       "message": "recheck nova-ceph-multistore cleanup",
       "revId": "5d602fef2a7f3ac153c907304a8f43b38c0c1a50",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6fb81813_6e8c6729",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2025-11-24T18:51:10Z",
+      "side": 1,
+      "message": "recheck nova-ceph-multistore\n failing on same failure but it is not so bad seeing the overall run of this jopb - https://zuul.opendev.org/t/openstack/builds?job_name\u003dnova-ceph-multistore\u0026skip\u003d0",
+      "revId": "5d602fef2a7f3ac153c907304a8f43b38c0c1a50",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
