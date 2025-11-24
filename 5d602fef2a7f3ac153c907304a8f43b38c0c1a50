@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b76ba4fa_c1165923",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13252
+      },
+      "writtenOn": "2025-11-24T13:43:20Z",
+      "side": 1,
+      "message": "recheck nova-ceph-multistore cleanup",
+      "revId": "5d602fef2a7f3ac153c907304a8f43b38c0c1a50",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
