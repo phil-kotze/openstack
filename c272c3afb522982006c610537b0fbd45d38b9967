@@ -67,6 +67,23 @@
       "message": "recheck friday",
       "revId": "c272c3afb522982006c610537b0fbd45d38b9967",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f6dc402e_6e0072d0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 34275
+      },
+      "writtenOn": "2025-11-25T17:34:58Z",
+      "side": 1,
+      "message": "Recheck\nIssues with some CI tests",
+      "revId": "c272c3afb522982006c610537b0fbd45d38b9967",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
