@@ -33,6 +33,23 @@
       "message": "recheck nova-ceph-multistore\n failing on same failure but it is not so bad seeing the overall run of this jopb - https://zuul.opendev.org/t/openstack/builds?job_name\u003dnova-ceph-multistore\u0026skip\u003d0",
       "revId": "5d602fef2a7f3ac153c907304a8f43b38c0c1a50",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7dc26efd_4e97bdd9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-11-25T09:50:22Z",
+      "side": 1,
+      "message": "recheck  https://tinyurl.com/3wjwjpuu \n\nthis is a know failure in cinder https://pb.teim.app/?90a8d20013a7b570#HH3B9MsRVHJAuFjtDvUKkLduZtwnELkFNAr5hYQFBHbq\n\nocationally either because fo the environment or pahse of the moon the trotteling code in cinder failes to get the cpu usage when invoking qemu to convert luks images\n\nis say envonrment because all the failes in the last 2 week are on raxflex\neither raxflex-SJC3 or raxflex-IAD3\n\nso its possibel there is somethign in there flavor or hypervior config that is causign this btu there isnt enough evidance to say that definitivly that just a corralation at this point",
+      "revId": "5d602fef2a7f3ac153c907304a8f43b38c0c1a50",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
