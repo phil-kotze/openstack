@@ -3,6 +3,46 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "e2f675db_c8672544",
+        "filename": ".zuul.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 306,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-11-25T17:44:00Z",
+      "side": 1,
+      "message": "as an aside im thinking of using yaml anchors to clean up the duplication between the different topologies.\n\nevery time we defien a new not set with just the labes change i am reminded ot look into that but that out of scope of this reivew",
+      "range": {
+        "startLine": 306,
+        "startChar": 4,
+        "endLine": 306,
+        "endChar": 10
+      },
+      "revId": "74ba312671afe7cbac4c905bd0e401047662d745",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "594fa63b_5c5874cb",
+        "filename": ".zuul.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 311,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-11-25T17:44:00Z",
+      "side": 1,
+      "message": "you shoudl include the controller in the compute group as well\n\nto be consistent\n\nhttps://review.opendev.org/c/openstack/devstack/+/967310/5/.zuul.yaml#348\n\nthen in the job where your planning to use this disable the n-cpu service in the vars section\nand explicitly enable it in the subnode section.",
+      "revId": "74ba312671afe7cbac4c905bd0e401047662d745",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "cd4aabef_1cca5468",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 5
@@ -99,6 +139,23 @@
       "writtenOn": "2025-11-24T09:54:54Z",
       "side": 1,
       "message": "recheck",
+      "revId": "74ba312671afe7cbac4c905bd0e401047662d745",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4215d8d9_120f6ce4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-11-25T17:44:00Z",
+      "side": 1,
+      "message": "you can ignor rdo it does not have the ubuntu lables aviable.",
       "revId": "74ba312671afe7cbac4c905bd0e401047662d745",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
