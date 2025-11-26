@@ -16,6 +16,24 @@
       "message": "recheck to see whether the world has changed in 20 days",
       "revId": "7dd4c2f9c25feee549f17c2f2879663399bac645",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6f9ad79e_faac8889",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2025-11-26T16:12:08Z",
+      "side": 1,
+      "message": "we need to have new jobs running fine in keystone and there we can test this tempest change - https://review.opendev.org/c/openstack/keystone/+/961726",
+      "parentUuid": "37188a6b_714c194a",
+      "revId": "7dd4c2f9c25feee549f17c2f2879663399bac645",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
