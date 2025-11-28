@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4ec5a9b4_f656d123",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 16688
+      },
+      "writtenOn": "2025-11-28T11:22:54Z",
+      "side": 1,
+      "message": "recheck devstack-platform-ubuntu-noble-ovs unrelated",
+      "revId": "4c1a4f49d71d55f5339d8ad9a36a98463ae7011f",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
