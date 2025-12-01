@@ -41,6 +41,24 @@
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     },
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "73b06a4f_579384f2",
+        "filename": ".zuul.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 311,
+      "author": {
+        "id": 28647
+      },
+      "writtenOn": "2025-12-01T11:19:38Z",
+      "side": 1,
+      "message": "ok, restores controller into compute group",
+      "parentUuid": "594fa63b_5c5874cb",
+      "revId": "74ba312671afe7cbac4c905bd0e401047662d745",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "cd4aabef_1cca5468",
