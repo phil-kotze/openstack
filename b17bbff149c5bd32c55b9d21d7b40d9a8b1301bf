@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e4ffd1ad_83cfd5ed",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-12-02T12:48:54Z",
+      "side": 1,
+      "message": "lets see this run end to end and move \nhttps://review.opendev.org/c/openstack/watcher/+/967331 form DNM to a real patchs\n\nonce we have a version of that that is close to merge im ok with movign forward with the new node set.",
+      "revId": "b17bbff149c5bd32c55b9d21d7b40d9a8b1301bf",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}

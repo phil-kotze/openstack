@@ -61,6 +61,24 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "d26527d1_7747344d",
+        "filename": ".zuul.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 311,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-12-02T12:48:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "73b06a4f_579384f2",
+      "revId": "74ba312671afe7cbac4c905bd0e401047662d745",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "cd4aabef_1cca5468",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 5
