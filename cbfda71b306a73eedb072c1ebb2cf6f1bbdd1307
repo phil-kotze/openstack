@@ -16,6 +16,24 @@
       "message": "technially this is incorrect\n\nthis was cherry picked directly form master which was 2025.2 at the time but \nit should have been cherry picked form 2025.1\n\nso its missing the\n\n(cherry picked form commit 9d67167eb2b101f9b11a8b093b87c5c8b793df08) line\n\ni.e.\n\n```\nChange-Id: Iae597aae345d12a2c82f66342ff40ac0a387eddf\nSigned-off-by: Artem Goncharov \u003cartem.goncharov@gmail.com\u003e\n(cherry picked from commit 06633c6c3033cc92329e1849266f4f2ed33d2124)\n(cherry picked form commit 9d67167eb2b101f9b11a8b093b87c5c8b793df08)\n```\n\nthere should be one lien per branch",
       "revId": "cbfda71b306a73eedb072c1ebb2cf6f1bbdd1307",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b1bf6949_f9c190d5",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 34275
+      },
+      "writtenOn": "2025-12-04T14:50:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b2d35962_90b7e76b",
+      "revId": "cbfda71b306a73eedb072c1ebb2cf6f1bbdd1307",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
