@@ -33,6 +33,24 @@
       "message": "I could be wrong, but wanted to ask: could/should this be done in devstack-plugin-ceph instead of devstack proper?",
       "revId": "823ff5a874388116a4c8973c20e759668f46096b",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a5ef712f_4522ceaf",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 27615
+      },
+      "writtenOn": "2025-12-04T17:47:12Z",
+      "side": 1,
+      "message": "Since the volume types are created here, i thought it would be best to define the replication property here itself.\nAlso I\u0027m configuring the replication_enabled config option in the ``configure_cinder`` method which looks the right way to do it IMO, correct me if I\u0027m wrong.\nSo I\u0027m unsure about the reasoning behind doing it in devstack-plugin-ceph instead of here?",
+      "parentUuid": "dc5c8c9a_fa33c526",
+      "revId": "823ff5a874388116a4c8973c20e759668f46096b",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
