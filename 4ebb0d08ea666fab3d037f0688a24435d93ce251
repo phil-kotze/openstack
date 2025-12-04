@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6953376c_e0ab3e2e",
+        "filename": "lib/nova_plugins/functions-libvirt",
+        "patchSetId": 2
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-12-04T02:26:10Z",
+      "side": 1,
+      "message": "this is not resulting in the correct version being instealled.\n\nits still installing form main so i need to investigate more\n\nperhasp i just need a apt-update to have this take effect.",
+      "revId": "4ebb0d08ea666fab3d037f0688a24435d93ce251",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
