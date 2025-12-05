@@ -33,6 +33,23 @@
       "message": "Recheck\nIssues with some CI tests",
       "revId": "07e50fcda49405b9831ed3e928c5f98953fb104c",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5619ca7c_d54b9ae7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 14250
+      },
+      "writtenOn": "2025-12-05T14:19:33Z",
+      "side": 1,
+      "message": "recheck",
+      "revId": "07e50fcda49405b9831ed3e928c5f98953fb104c",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
