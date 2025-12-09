@@ -39,7 +39,7 @@
           - controller
 
 - nodeset:
-    name: devstack-single-node-almalinux-10
+    name: devstack-single-node-almalinux-10-ovn-source
     nodes:
       - name: controller
         label: almalinux-10-8GB
@@ -47,6 +47,12 @@
       - name: tempest
         nodes:
           - controller
+    vars:
+      devstack_localrc:
+        OVN_BUILD_FROM_SOURCE: True
+        OVN_BRANCH: "branch-24.03"
+        OVS_BRANCH: "branch-3.3"
+        OVS_SYSCONFDIR: "/usr/local/etc/openvswitch"
 
 - nodeset:
     name: devstack-single-node-centos-9-stream
@@ -1036,7 +1042,7 @@
         - devstack
         - devstack-ipv6
         - devstack-enforce-scope
-        - devstack-platform-almalinux-purple-lion
+        - devstack-platform-almalinux-purple-lion-ovn-source
         - devstack-platform-centos-10-stream
         - devstack-platform-centos-9-stream
         - devstack-platform-debian-bookworm
@@ -1124,7 +1130,7 @@
         - devstack-no-tls-proxy
     periodic-weekly:
       jobs:
-        - devstack-platform-almalinux-purple-lion
+        - devstack-platform-almalinux-purple-lion-ovn-source
         - devstack-platform-centos-10-stream
         - devstack-platform-centos-9-stream
         - devstack-platform-debian-bookworm
