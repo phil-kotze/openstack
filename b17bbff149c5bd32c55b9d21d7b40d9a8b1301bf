@@ -51,6 +51,24 @@
       "parentUuid": "3def3fb2_aea293c7",
       "revId": "b17bbff149c5bd32c55b9d21d7b40d9a8b1301bf",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6a9d6bbe_0cad9708",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 28647
+      },
+      "writtenOn": "2025-12-10T10:37:26Z",
+      "side": 1,
+      "message": "after 4 consecutive successful CI runs on https://review.opendev.org/c/openstack/watcher/+/967331, we can consider it valid",
+      "parentUuid": "e4ffd1ad_83cfd5ed",
+      "revId": "b17bbff149c5bd32c55b9d21d7b40d9a8b1301bf",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
