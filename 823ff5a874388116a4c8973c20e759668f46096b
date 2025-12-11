@@ -51,6 +51,23 @@
       "parentUuid": "dc5c8c9a_fa33c526",
       "revId": "823ff5a874388116a4c8973c20e759668f46096b",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7ff578dc_2979a654",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 9236
+      },
+      "writtenOn": "2025-12-11T18:05:17Z",
+      "side": 1,
+      "message": "I was thinking the purpose of the devstack-ceph-plugin was to keep ceph-specific code/references out of devstack proper, but now looking I see that it\u0027s split between the two.  I think your logic makes sense.",
+      "revId": "823ff5a874388116a4c8973c20e759668f46096b",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
