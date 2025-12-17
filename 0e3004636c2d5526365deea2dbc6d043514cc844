@@ -34,6 +34,57 @@
       "parentUuid": "e8b05a5f_f1891f74",
       "revId": "0e3004636c2d5526365deea2dbc6d043514cc844",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6ec58032_a4cebef0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-12-17T17:33:05Z",
+      "side": 1,
+      "message": "i would prefer ot ues trueorfalse so that this will work with 1,y,true ectra like the other boolean options and a shorter name but im ok with this as well\nsome comment inlineif you agree feel free to bing me to review again",
+      "revId": "0e3004636c2d5526365deea2dbc6d043514cc844",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9ce02337_3f6478b1",
+        "filename": "lib/nova",
+        "patchSetId": 5
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-12-17T17:33:05Z",
+      "side": 1,
+      "message": "i would personally do this instead.\n\n```suggestion\nFAKE_NOVA_COMPUTE_DISTRIBUTE_CELLS\u003d$(trueorfalse False FAKE_NOVA_COMPUTE_DISTRIBUTE_CELLS)\n```\n\ni woudl also consider a shorter name\n\n`NOVA_DISTRIBUTE_CELLS` or `NOVA_FAKE_CELLS`\n\nin terms of nameing convention\n\nNUMBER_FAKE_NOVA_COMPUTE and NOVA_FAKE_CONF\n\nthere does nto seam to be a hard rule but i general prefer having the service at the start of the option",
+      "revId": "0e3004636c2d5526365deea2dbc6d043514cc844",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ded4e48d_a6cc42d3",
+        "filename": "lib/nova",
+        "patchSetId": 5
+      },
+      "lineNbr": 1103,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-12-17T17:33:05Z",
+      "side": 1,
+      "message": "then do\n\n```suggestion\n            if [[ \"$FAKE_NOVA_COMPUTE_DISTRIBUTE_CELLS\" \u003d\u003d \"True\" ]]; then\n```",
+      "revId": "0e3004636c2d5526365deea2dbc6d043514cc844",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
