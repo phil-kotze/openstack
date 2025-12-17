@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "ac4a5e54_a58905e9",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 7
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-12-17T17:16:02Z",
+      "side": 1,
+      "message": "im not familary with this new agent but adding this flag to thelp with \nmigration testing sound resonable\n---\nlater\ni see https://bugs.launchpad.net/neutron/+bug/1998608\nso https://bugs.launchpad.net/neutron/+bug/2112313 is deprecating the standaloen metadta agent in favor of folding that into the new ovn agent.",
+      "revId": "9a0db4f4999e2aa5923ed32452f1d2e41ae4ea55",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "3e5ea2f0_dfc30fbe",
@@ -14,6 +31,46 @@
       "writtenOn": "2025-11-26T19:45:41Z",
       "side": 1,
       "message": "lgtm",
+      "revId": "9a0db4f4999e2aa5923ed32452f1d2e41ae4ea55",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "91c76730_22db883c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-12-17T17:16:02Z",
+      "side": 1,
+      "message": "this is tested with the next patch here \nhttps://review.opendev.org/c/openstack/neutron/+/955188\n\nthe logs have routed bug it pass the last time it ran\nill loop back to this wonce i review the second patch in the series",
+      "revId": "9a0db4f4999e2aa5923ed32452f1d2e41ae4ea55",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "50edae2a_4dd0c000",
+        "filename": "lib/neutron_plugins/ovn_agent",
+        "patchSetId": 7
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-12-17T17:16:02Z",
+      "side": 1,
+      "message": "i proably would have gon with a shorter name\n\n```\nENABLE_OVN_AGENT\u003d$(trueorfalse False ENABLE_OVN_AGENT)\n```\n\nor \n\n```suggestion\nOVN_AGENT_ENABLE\u003d$(trueorfalse False OVN_AGENT_ENABLE)\n```\n\nbut given this is tempoeray ifm ok with the longer name ever if it make shte condtions and usage less nice",
+      "range": {
+        "startLine": 108,
+        "startChar": 0,
+        "endLine": 108,
+        "endChar": 68
+      },
       "revId": "9a0db4f4999e2aa5923ed32452f1d2e41ae4ea55",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
