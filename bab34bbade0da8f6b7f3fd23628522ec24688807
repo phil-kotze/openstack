@@ -3,6 +3,23 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "0c7e044f_b98023f4",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-12-17T16:50:12Z",
+      "side": 1,
+      "message": "oh so anti affinity or and erasure encoding policies like ceph cool.",
+      "revId": "bab34bbade0da8f6b7f3fd23628522ec24688807",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "7995dffe_4c24d9d6",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 2
@@ -48,6 +65,23 @@
       "writtenOn": "2025-10-28T15:54:16Z",
       "side": 1,
       "message": "Change limited to swift, so it shouldn\u0027t break anything.",
+      "revId": "bab34bbade0da8f6b7f3fd23628522ec24688807",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a11c88f5_17a120e6",
+        "filename": "lib/swift",
+        "patchSetId": 2
+      },
+      "lineNbr": 722,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-12-17T16:50:12Z",
+      "side": 1,
+      "message": "this feel like a hack.\nbut if actully valid then ok.\n\nyou effectivly just duplicating the db and avoidign building the ring again\n\nbefore merging this it would be nice to see this used in a tempest job\nis there one that demonstrates that this works ?",
       "revId": "bab34bbade0da8f6b7f3fd23628522ec24688807",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
