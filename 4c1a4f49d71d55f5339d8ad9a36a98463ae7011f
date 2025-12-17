@@ -16,6 +16,40 @@
       "message": "recheck devstack-platform-ubuntu-noble-ovs unrelated",
       "revId": "4c1a4f49d71d55f5339d8ad9a36a98463ae7011f",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b568ffa9_152ce084",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-12-17T17:23:43Z",
+      "side": 1,
+      "message": "recheck \"Nov 28 11:49:04.937953 npa653806671084 neutron-rpc-server[77928]: ERROR neutron.plugins.ml2.managers [-] No type driver for tenant network_type: vxlan. Service terminated!\" that does not look like its related",
+      "revId": "4c1a4f49d71d55f5339d8ad9a36a98463ae7011f",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4c60bbaa_9c485c34",
+        "filename": "lib/neutron_plugins/ovn_agent",
+        "patchSetId": 5
+      },
+      "lineNbr": 840,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-12-17T17:23:43Z",
+      "side": 1,
+      "message": "this seam unkind to anythin else that was using haproxy on the host.\nbut that what the code did before so ok\n\n`|| :` is ignoring the failure if there was no process to kill.",
+      "revId": "4c1a4f49d71d55f5339d8ad9a36a98463ae7011f",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
