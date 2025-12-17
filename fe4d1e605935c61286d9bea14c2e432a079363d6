@@ -16,6 +16,115 @@
       "message": "It would need someone else with more experience on this part of code, but it looks fine and the tests are happy",
       "revId": "fe4d1e605935c61286d9bea14c2e432a079363d6",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8bc55a19_134513da",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-12-17T16:58:16Z",
+      "side": 1,
+      "message": "im ok with fixing https://bugs.launchpad.net/devstack/+bug/2123845 seperatly if you prefer but this is a nice opertunity to fix that let me know if you want to respine or if you would prefer for this to be fixed seperatly",
+      "revId": "fe4d1e605935c61286d9bea14c2e432a079363d6",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2cf61ef5_207d7489",
+        "filename": "lib/cinder",
+        "patchSetId": 5
+      },
+      "lineNbr": 417,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-12-17T16:58:16Z",
+      "side": 1,
+      "message": "cinder",
+      "range": {
+        "startLine": 417,
+        "startChar": 40,
+        "endLine": 417,
+        "endChar": 44
+      },
+      "revId": "fe4d1e605935c61286d9bea14c2e432a079363d6",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "aa6114b9_7597d195",
+        "filename": "lib/keystone",
+        "patchSetId": 5
+      },
+      "lineNbr": 430,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-12-17T16:58:16Z",
+      "side": 1,
+      "message": "nit i would have order this as conf, section, user",
+      "range": {
+        "startLine": 428,
+        "startChar": 0,
+        "endLine": 430,
+        "endChar": 20
+      },
+      "revId": "fe4d1e605935c61286d9bea14c2e432a079363d6",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9be92078_67a9093d",
+        "filename": "lib/neutron",
+        "patchSetId": 5
+      },
+      "lineNbr": 1007,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-12-17T16:58:16Z",
+      "side": 1,
+      "message": "so if we are refactoign this neutron should be usign the neutron user to talk to nova\n\nhttps://bugs.launchpad.net/devstack/+bug/2123845\n\nwe could fix that in a sperate commit but if your updating all of them we proably should fix it now.",
+      "range": {
+        "startLine": 1007,
+        "startChar": 41,
+        "endLine": 1007,
+        "endChar": 45
+      },
+      "revId": "fe4d1e605935c61286d9bea14c2e432a079363d6",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "665fbfe2_e72977d8",
+        "filename": "lib/neutron",
+        "patchSetId": 5
+      },
+      "lineNbr": 1010,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-12-17T16:58:16Z",
+      "side": 1,
+      "message": "and the neutron user to talk to placemnet",
+      "range": {
+        "startLine": 1010,
+        "startChar": 41,
+        "endLine": 1010,
+        "endChar": 50
+      },
+      "revId": "fe4d1e605935c61286d9bea14c2e432a079363d6",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
