@@ -33,6 +33,24 @@
       "message": "https://review.opendev.org/c/openstack/devstack/+/968354/2/lib/nova_plugins/functions-libvirt#63 is not working but one of the thinis i leard form that is that\n\nwe are depending on transitivity input for ovmf seabios and opensbi to provide firmware for different architecture.\n\ni see no issue with exiplcty ensurign these are installed given without them usfi instance wont work on x86\n\nwe may want to expand thait at some later point\nshould we put this in an if however?\n\n\n```suggestion\n        if is_arch \"x86_64\"; then\n           install_package ovmf\n        fi\n```\n\nim not sure if this will be aviable to instlal on arm\nit shoudl be possible to install as you can run x86_64 vm with qemu on arm host so\nit probably fine. but just thought i would ask if you have any insight there.",
       "revId": "df74bcda897ad9fc4a2f2c1f7a17ee8a4689c217",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "91ef5ee5_1d96a21a",
+        "filename": "lib/nova_plugins/functions-libvirt",
+        "patchSetId": 1
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 9816
+      },
+      "writtenOn": "2025-12-17T17:23:51Z",
+      "side": 1,
+      "message": "\u003e i see no issue with exiplcty ensurign these are installed given without them usfi instance wont work on x86\n\n\nDebian and Ubuntu dropped support for i386 (in Debian 13 and Ubuntu 20.04. So I don\u0027t think we need the check to reject x86.\n\n\u003e im not sure if this will be aviable to instlal on arm\n\u003e it shoudl be possible to install as you can run x86_64 vm with qemu on arm host so\n\u003e it probably fine. but just thought i would ask if you have any insight there.\n\nI don\u0027t have enough knowledge about arm or a handy env to test this, but at least the ovmf package in Ubuntu is marked with arch:all so I expect the package should be installable in arm.\n\nhttps://packages.ubuntu.com/noble/ovmf",
+      "parentUuid": "36ed8a70_7eeb65ea",
+      "revId": "df74bcda897ad9fc4a2f2c1f7a17ee8a4689c217",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
