@@ -16,6 +16,46 @@
       "message": "(rebase)",
       "revId": "391e54c7223bf1cacfc6235ce15544d7a857777c",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "36703f53_cd24f4af",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-12-17T16:28:03Z",
+      "side": 1,
+      "message": "almost. your missing an R",
+      "revId": "391e54c7223bf1cacfc6235ce15544d7a857777c",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9808090f_c89feb3e",
+        "filename": "lib/cinder_backups/ceph",
+        "patchSetId": 2
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-12-17T16:28:03Z",
+      "side": 1,
+      "message": "```suggestion\n        sudo chown $STACK_USER ${CEPH_CONF_DIR}/ceph.client.${CINDER_BAK_CEPH_USER}.keyring\n```\n\nhttps://github.com/openstack/devstack/blob/4220539d470dddbdf2f75b75263a2fd4cfb0964f/stackrc#L42",
+      "range": {
+        "startLine": 37,
+        "startChar": 20,
+        "endLine": 37,
+        "endChar": 29
+      },
+      "revId": "391e54c7223bf1cacfc6235ce15544d7a857777c",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
