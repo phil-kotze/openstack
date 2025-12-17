@@ -51,6 +51,24 @@
       "parentUuid": "36ed8a70_7eeb65ea",
       "revId": "df74bcda897ad9fc4a2f2c1f7a17ee8a4689c217",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5b853c46_3aeda804",
+        "filename": "lib/nova_plugins/functions-libvirt",
+        "patchSetId": 1
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-12-17T22:38:02Z",
+      "side": 1,
+      "message": "ok\n\nnova officlly stop supprot for running on 32bit x86 lik 7 or 8 years ago but if its marked as a universal binary im ok with adding it directly for now\nwe can revisit if we get report of this causeing issues.\n\nthe suggestion to do \n\n```\n  if is_arch \"x86_64\"; then\n           install_package ovmf\n  fi\n\n```\n\nwas not related ot 32bit it was to only install it on x86 not arm or other architecutrs in case the package wasnt aviabel on aarch64",
+      "parentUuid": "91ef5ee5_1d96a21a",
+      "revId": "df74bcda897ad9fc4a2f2c1f7a17ee8a4689c217",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
