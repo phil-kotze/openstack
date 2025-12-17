@@ -69,6 +69,23 @@
       "parentUuid": "e4ffd1ad_83cfd5ed",
       "revId": "b17bbff149c5bd32c55b9d21d7b40d9a8b1301bf",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "72760ecc_a4ed9d04",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-12-17T16:18:28Z",
+      "side": 1,
+      "message": "https://review.opendev.org/c/openstack/watcher/+/967331 is now passing so upgrading to +2",
+      "revId": "b17bbff149c5bd32c55b9d21d7b40d9a8b1301bf",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
