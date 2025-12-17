@@ -80,6 +80,30 @@
       },
       "revId": "391e54c7223bf1cacfc6235ce15544d7a857777c",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a401f7ed_c5ff188d",
+        "filename": "lib/cinder_backups/ceph",
+        "patchSetId": 2
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2025-12-17T16:41:16Z",
+      "side": 1,
+      "message": "ya not sure either $STACK_USE might be defeined somewhere but my guess is\nthis failed the chow but that is not cause  ahard error and i tus happend to work because zuul or the stack user in ci just happend to be the owner of the file.",
+      "parentUuid": "a5fec8ad_b7c983f0",
+      "range": {
+        "startLine": 37,
+        "startChar": 20,
+        "endLine": 37,
+        "endChar": 29
+      },
+      "revId": "391e54c7223bf1cacfc6235ce15544d7a857777c",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
