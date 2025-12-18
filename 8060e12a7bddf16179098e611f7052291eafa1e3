@@ -16,6 +16,23 @@
       "message": "yes... even rhel/centos 9 support is questionable at this point given it requires you to run with a alternitive python verson then the dsitor default so droping supprot for 8 is long overdue",
       "revId": "8060e12a7bddf16179098e611f7052291eafa1e3",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "75f99012_004aa0c5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 9816
+      },
+      "writtenOn": "2025-12-18T06:30:00Z",
+      "side": 1,
+      "message": "recheck",
+      "revId": "8060e12a7bddf16179098e611f7052291eafa1e3",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
