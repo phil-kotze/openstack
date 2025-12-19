@@ -188,6 +188,23 @@
       "message": "+1 based on results in: https://review.opendev.org/c/openstack/watcher/+/967331\nnote that this job in Watcher is running under experimental pipeline only, not in check/gate",
       "revId": "b17bbff149c5bd32c55b9d21d7b40d9a8b1301bf",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4f2547a7_15806f2f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13252
+      },
+      "writtenOn": "2025-12-19T13:15:24Z",
+      "side": 1,
+      "message": "I\u0027m not sure that we should continue hosting seldomly used nodeset definitions in devstack. I would suggest you place the nodeset definition into watcher instead.",
+      "revId": "b17bbff149c5bd32c55b9d21d7b40d9a8b1301bf",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
