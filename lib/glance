@@ -41,6 +41,10 @@ else
     GLANCE_BIN_DIR=$(get_python_exec_prefix)
 fi
 
+# Authentication type for Glance service
+# Set to v3applicationcredential to use application credentials instead of password
+GLANCE_AUTH_TYPE=${GLANCE_AUTH_TYPE:-password}
+
 #S3 for Glance
 GLANCE_USE_S3=$(trueorfalse False GLANCE_USE_S3)
 GLANCE_S3_DEFAULT_BACKEND=${GLANCE_S3_DEFAULT_BACKEND:-s3_fast}
@@ -327,14 +331,32 @@ function configure_glance_quotas {
     iniset $GLANCE_API_CONF DEFAULT use_keystone_limits True
 
     # Configure oslo_limit so it can talk to keystone
-    iniset $GLANCE_API_CONF oslo_limit user_domain_name $SERVICE_DOMAIN_NAME
-    iniset $GLANCE_API_CONF oslo_limit password $SERVICE_PASSWORD
-    iniset $GLANCE_API_CONF oslo_limit username glance
-    iniset $GLANCE_API_CONF oslo_limit auth_type password
-    iniset $GLANCE_API_CONF oslo_limit auth_url $KEYSTONE_SERVICE_URI
-    iniset $GLANCE_API_CONF oslo_limit system_scope all
-    iniset $GLANCE_API_CONF oslo_limit endpoint_id \
-           $(openstack --os-cloud devstack-system-admin endpoint list --service glance -f value -c ID)
+    # Note: oslo_limit can work with application credentials when using:
+    # - system_scope = unscoped (not "all") - aligns with unscoped application credentials
+    # - endpoint_id = Keystone endpoint ID (for proper quota enforcement)
+    if [[ "$GLANCE_AUTH_TYPE" == "v3applicationcredential" ]]; then
+        # Use application credentials with system_scope = unscoped
+        # GLANCE_AC_ID and GLANCE_AC_SECRET are set by create_glance_application_credential()
+        iniset $GLANCE_API_CONF oslo_limit auth_type v3applicationcredential
+        iniset $GLANCE_API_CONF oslo_limit application_credential_id $GLANCE_AC_ID
+        iniset $GLANCE_API_CONF oslo_limit application_credential_secret $GLANCE_AC_SECRET
+        iniset $GLANCE_API_CONF oslo_limit auth_url $KEYSTONE_SERVICE_URI
+        iniset $GLANCE_API_CONF oslo_limit user_domain_name $SERVICE_DOMAIN_NAME
+        iniset $GLANCE_API_CONF oslo_limit system_scope unscoped
+        # Use Glance endpoint ID (matches original pattern - oslo_limit uses service catalog for discovery)
+        iniset $GLANCE_API_CONF oslo_limit endpoint_id \
+               $(openstack --os-cloud devstack-system-admin endpoint list --service glance -f value -c ID | head -1)
+    else
+        # Use password authentication (default)
+        iniset $GLANCE_API_CONF oslo_limit user_domain_name $SERVICE_DOMAIN_NAME
+        iniset $GLANCE_API_CONF oslo_limit password $SERVICE_PASSWORD
+        iniset $GLANCE_API_CONF oslo_limit username glance
+        iniset $GLANCE_API_CONF oslo_limit auth_type password
+        iniset $GLANCE_API_CONF oslo_limit auth_url $KEYSTONE_SERVICE_URI
+        iniset $GLANCE_API_CONF oslo_limit system_scope all
+        iniset $GLANCE_API_CONF oslo_limit endpoint_id \
+               $(openstack --os-cloud devstack-system-admin endpoint list --service glance -f value -c ID)
+    fi
 
     # Allow the glance service user to read quotas
     openstack --os-cloud devstack-system-admin role add --user glance \
@@ -498,6 +520,22 @@ function create_glance_accounts {
             "image" \
             "$REGION_NAME" \
             "$GLANCE_URL"
+
+        # Create application credential for Glance if GLANCE_AUTH_TYPE is set
+        # This is done here after glance user is created and openstack command is available
+        if [[ "$GLANCE_AUTH_TYPE" == "v3applicationcredential" ]]; then
+            create_glance_application_credential glance
+            if [[ $? -ne 0 ]]; then
+                die $LINENO "Failed to create application credential for Glance"
+            fi
+            # Re-configure keystone_authtoken middleware with application credentials
+            configure_keystone_authtoken_middleware $GLANCE_API_CONF glance
+            # Also update Cinder's glance section if Cinder is enabled
+            # Cinder config is in /etc/cinder/cinder.conf
+            if is_service_enabled cinder; then
+                configure_keystone_authtoken_middleware /etc/cinder/cinder.conf glance glance
+            fi
+        fi
 
         # Note(frickler): Crude workaround for https://bugs.launchpad.net/glance-store/+bug/1620999
         service_domain_id=$(get_or_create_domain $SERVICE_DOMAIN_NAME)

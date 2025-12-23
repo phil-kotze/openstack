@@ -118,7 +118,30 @@ function _upload_image {
         useimport="--import"
     fi
 
-    openstack --os-cloud=devstack-admin --os-region-name="$REGION_NAME" image create "$image_name" --public --container-format "$container" --disk-format "$disk" $useimport $properties --file $(readlink -f "${image}")
+    # When GLANCE_AUTH_TYPE is set, use explicit password auth for image upload
+    # operations. The devstack-admin cloud config is created early in stack.sh
+    # before application credentials exist, so we bypass the cloud config and
+    # use explicit authentication parameters here.
+    if [[ "$GLANCE_AUTH_TYPE" == "v3applicationcredential" ]]; then
+        local image_path=$(readlink -f "${image}")
+        # Use a simpler approach: build command parts and use eval carefully
+        # This handles the case where $properties contains multiple space-separated arguments
+        local base_cmd="openstack --os-region-name=\"$REGION_NAME\" --os-auth-url=\"$KEYSTONE_SERVICE_URI\" --os-username=admin --os-password=\"$ADMIN_PASSWORD\" --os-project-name=admin --os-project-domain-name=\"${SERVICE_DOMAIN_NAME:-Default}\" --os-user-domain-name=\"${SERVICE_DOMAIN_NAME:-Default}\" --os-auth-type=password"
+        if [[ -n "$SSL_BUNDLE_FILE" && -f "$SSL_BUNDLE_FILE" ]]; then
+            base_cmd="$base_cmd --os-cacert=\"$SSL_BUNDLE_FILE\""
+        fi
+        base_cmd="$base_cmd image create \"$image_name\" --public --container-format \"$container\" --disk-format \"$disk\""
+        if [[ -n "$useimport" ]]; then
+            base_cmd="$base_cmd $useimport"
+        fi
+        if [[ -n "$properties" ]]; then
+            base_cmd="$base_cmd $properties"
+        fi
+        base_cmd="$base_cmd --file \"$image_path\""
+        eval $base_cmd
+    else
+        openstack --os-cloud=devstack-admin --os-region-name="$REGION_NAME" image create "$image_name" --public --container-format "$container" --disk-format "$disk" $useimport $properties --file $(readlink -f "${image}")
+    fi
 }
 
 # Retrieve an image from a URL and upload into Glance.
@@ -426,10 +449,36 @@ function upload_image {
         # kernel for use when uploading the root filesystem.
         local kernel_id="" ramdisk_id="";
         if [ -n "$kernel" ]; then
-            kernel_id=$(openstack --os-cloud=devstack-admin --os-region-name="$REGION_NAME" image create "$image_name-kernel" $(_image_properties_to_arg $img_property) --public --container-format aki --disk-format aki --file $(readlink -f "$kernel") -f value -c id)
+            if [[ "$GLANCE_AUTH_TYPE" == "v3applicationcredential" ]]; then
+                kernel_id=$(openstack --os-region-name="$REGION_NAME" \
+                    --os-auth-url="$KEYSTONE_SERVICE_URI" \
+                    --os-username=admin \
+                    --os-password="$ADMIN_PASSWORD" \
+                    --os-project-name=admin \
+                    --os-project-domain-name=Default \
+                    --os-user-domain-name=Default \
+                    --os-auth-type=password \
+                    --os-cacert="$SSL_BUNDLE_FILE" \
+                    image create "$image_name-kernel" $(_image_properties_to_arg $img_property) --public --container-format aki --disk-format aki --file $(readlink -f "$kernel") -f value -c id)
+            else
+                kernel_id=$(openstack --os-cloud=devstack-admin --os-region-name="$REGION_NAME" image create "$image_name-kernel" $(_image_properties_to_arg $img_property) --public --container-format aki --disk-format aki --file $(readlink -f "$kernel") -f value -c id)
+            fi
         fi
         if [ -n "$ramdisk" ]; then
-            ramdisk_id=$(openstack --os-cloud=devstack-admin --os-region-name="$REGION_NAME" image create "$image_name-ramdisk" $(_image_properties_to_arg $img_property) --public --container-format ari --disk-format ari --file $(readlink -f "$ramdisk") -f value -c id)
+            if [[ "$GLANCE_AUTH_TYPE" == "v3applicationcredential" ]]; then
+                ramdisk_id=$(openstack --os-region-name="$REGION_NAME" \
+                    --os-auth-url="$KEYSTONE_SERVICE_URI" \
+                    --os-username=admin \
+                    --os-password="$ADMIN_PASSWORD" \
+                    --os-project-name=admin \
+                    --os-project-domain-name=Default \
+                    --os-user-domain-name=Default \
+                    --os-auth-type=password \
+                    --os-cacert="$SSL_BUNDLE_FILE" \
+                    image create "$image_name-ramdisk" $(_image_properties_to_arg $img_property) --public --container-format ari --disk-format ari --file $(readlink -f "$ramdisk") -f value -c id)
+            else
+                ramdisk_id=$(openstack --os-cloud=devstack-admin --os-region-name="$REGION_NAME" image create "$image_name-ramdisk" $(_image_properties_to_arg $img_property) --public --container-format ari --disk-format ari --file $(readlink -f "$ramdisk") -f value -c id)
+            fi
         fi
         _upload_image "${image_name%.img}" ami ami "$image" ${kernel_id:+ kernel_id=$kernel_id} ${ramdisk_id:+ ramdisk_id=$ramdisk_id} $img_property
     fi
