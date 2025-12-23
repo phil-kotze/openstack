@@ -425,6 +425,111 @@ function create_service_user {
     fi
 }
 
+# create_glance_application_credential() - Create application credential for Glance
+function create_glance_application_credential {
+    local username=$1
+    local cred_name="${username}_service_cred"
+    local cred_output
+    local retries=5
+    local retry_delay=2
+
+    if ! command -v openstack &> /dev/null; then
+        echo "WARNING: openstack command not found, skipping application credential creation"
+        return 1
+    fi
+
+    # Wait for Keystone to be ready by checking if we can authenticate
+    local auth_check
+    for i in $(seq 1 $retries); do
+        auth_check=$(openstack token issue \
+            --os-username $username \
+            --os-password $SERVICE_PASSWORD \
+            --os-project-name $SERVICE_PROJECT_NAME \
+            --os-user-domain-name $SERVICE_DOMAIN_NAME \
+            --os-project-domain-name $SERVICE_DOMAIN_NAME \
+            --os-auth-url $KEYSTONE_SERVICE_URI \
+            -f value -c id 2>&1)
+        if [[ $? -eq 0 ]]; then
+            break
+        fi
+        if [[ $i -lt $retries ]]; then
+            echo "Waiting for Keystone to be ready (attempt $i/$retries)..."
+            sleep $retry_delay
+        else
+            echo "ERROR: Keystone is not ready after $retries attempts"
+            return 1
+        fi
+    done
+
+    # Check if credential already exists
+    local existing_cred
+    existing_cred=$(openstack application credential show $cred_name \
+        --os-username $username \
+        --os-password $SERVICE_PASSWORD \
+        --os-project-name $SERVICE_PROJECT_NAME \
+        --os-user-domain-name $SERVICE_DOMAIN_NAME \
+        --os-project-domain-name $SERVICE_DOMAIN_NAME \
+        --os-auth-url $KEYSTONE_SERVICE_URI \
+        -f value -c id 2>/dev/null)
+
+    if [[ -n "$existing_cred" ]]; then
+        echo "Application credential $cred_name already exists, using existing one"
+        # Get the secret - note: we can't retrieve the secret after creation,
+        # so we'll need to delete and recreate if we need the secret
+        # For now, delete and recreate to get the secret
+        openstack application credential delete $cred_name \
+            --os-username $username \
+            --os-password $SERVICE_PASSWORD \
+            --os-project-name $SERVICE_PROJECT_NAME \
+            --os-user-domain-name $SERVICE_DOMAIN_NAME \
+            --os-project-domain-name $SERVICE_DOMAIN_NAME \
+            --os-auth-url $KEYSTONE_SERVICE_URI \
+            2>/dev/null
+    fi
+
+    # Note: We MUST parse the output from 'create' command because the 'secret'
+    # field is only available during creation and cannot be retrieved later.
+    # This is a security feature - application credential secrets are shown
+    # only once and cannot be retrieved again.
+    #
+    # Use table format with -c ID -c Secret for simple parsing with grep/awk
+    cred_output=$(timeout 30 openstack application credential create \
+        --os-username $username \
+        --os-password $SERVICE_PASSWORD \
+        --os-project-name $SERVICE_PROJECT_NAME \
+        --os-user-domain-name $SERVICE_DOMAIN_NAME \
+        --os-project-domain-name $SERVICE_DOMAIN_NAME \
+        --os-auth-url $KEYSTONE_SERVICE_URI \
+        --unrestricted \
+        -f table \
+        -c ID -c Secret \
+        $cred_name 2>&1)
+
+    if [[ $? -ne 0 ]]; then
+        echo "ERROR: Failed to create application credential for $username"
+        echo "$cred_output"
+        return 1
+    fi
+
+    # Extract ID and Secret from table format using grep and awk
+    # Table format: | ID     | <value> |
+    # awk splits by whitespace: $1=|, $2=ID, $3=|, $4=<value>
+    local cred_id cred_secret
+    cred_id=$(echo "$cred_output" | grep '^| ID' | awk '{print $4}')
+    cred_secret=$(echo "$cred_output" | grep '^| Secret' | awk '{print $4}')
+
+    if [[ -z "$cred_id" || -z "$cred_secret" ]]; then
+        echo "ERROR: Failed to extract application credential ID or secret"
+        echo "Output was: $cred_output"
+        return 1
+    fi
+
+    export GLANCE_AC_ID=$cred_id
+    export GLANCE_AC_SECRET=$cred_secret
+
+    return 0
+}
+
 # Configure a service to use the auth token middleware.
 #
 # configure_keystone_authtoken_middleware conf_file admin_user IGNORED [section]
@@ -438,14 +543,41 @@ function configure_keystone_authtoken_middleware {
     local section=${3:-keystone_authtoken}
     local service_type=$4
 
-    iniset $conf_file $section auth_type password
-    iniset $conf_file $section interface public
-    iniset $conf_file $section auth_url $KEYSTONE_SERVICE_URI
-    iniset $conf_file $section username $admin_user
-    iniset $conf_file $section password $SERVICE_PASSWORD
-    iniset $conf_file $section user_domain_name "$SERVICE_DOMAIN_NAME"
-    iniset $conf_file $section project_name $SERVICE_PROJECT_NAME
-    iniset $conf_file $section project_domain_name "$SERVICE_DOMAIN_NAME"
+    # Check if this is for Glance authentication (either Glance's own config or
+    # other services like Cinder communicating with Glance via [glance] section)
+    # and if GLANCE_AUTH_TYPE is set to v3applicationcredential
+    if [[ ("$admin_user" == "glance" || "$section" == "glance") && "$GLANCE_AUTH_TYPE" == "v3applicationcredential" ]]; then
+        # Application credentials should exist at this point (created in create_glance_accounts)
+        # IMPORTANT: Application credentials are unscoped and cannot request project/system scopes
+        # So we must NOT set project_name, project_domain_name, or system_scope
+        iniset $conf_file $section auth_type v3applicationcredential
+        iniset $conf_file $section interface public
+        iniset $conf_file $section auth_url $KEYSTONE_SERVICE_URI
+        iniset $conf_file $section application_credential_id $GLANCE_AC_ID
+        iniset $conf_file $section application_credential_secret $GLANCE_AC_SECRET
+        iniset $conf_file $section user_domain_name "$SERVICE_DOMAIN_NAME"
+        # Remove any project/system scope settings that might have been set earlier
+        iniuncomment $conf_file $section project_name
+        inidelete $conf_file $section project_name
+        iniuncomment $conf_file $section project_domain_name
+        inidelete $conf_file $section project_domain_name
+        iniuncomment $conf_file $section system_scope
+        inidelete $conf_file $section system_scope
+        # Remove username and password when using application credentials
+        iniuncomment $conf_file $section username
+        inidelete $conf_file $section username
+        iniuncomment $conf_file $section password
+        inidelete $conf_file $section password
+    else
+        iniset $conf_file $section auth_type password
+        iniset $conf_file $section interface public
+        iniset $conf_file $section auth_url $KEYSTONE_SERVICE_URI
+        iniset $conf_file $section username $admin_user
+        iniset $conf_file $section password $SERVICE_PASSWORD
+        iniset $conf_file $section user_domain_name "$SERVICE_DOMAIN_NAME"
+        iniset $conf_file $section project_name $SERVICE_PROJECT_NAME
+        iniset $conf_file $section project_domain_name "$SERVICE_DOMAIN_NAME"
+    fi
 
     iniset $conf_file $section cafile $SSL_BUNDLE_FILE
     iniset $conf_file $section memcached_servers $MEMCACHE_SERVERS
