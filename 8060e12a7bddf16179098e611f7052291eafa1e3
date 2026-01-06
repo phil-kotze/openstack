@@ -33,6 +33,46 @@
       "message": "recheck",
       "revId": "8060e12a7bddf16179098e611f7052291eafa1e3",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1edead17_ad90d497",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 29244
+      },
+      "writtenOn": "2026-01-06T07:55:58Z",
+      "side": 1,
+      "message": "This patch breaks centos 10.\nI think the logic is reversed: rhel9/10 provide xorriso",
+      "revId": "8060e12a7bddf16179098e611f7052291eafa1e3",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "67a6f3f2_e1b71850",
+        "filename": "files/rpms/nova",
+        "patchSetId": 1
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 29244
+      },
+      "writtenOn": "2026-01-06T07:55:58Z",
+      "side": 1,
+      "message": "I think it\u0027s a mistake, it breaks centos 10 deployment, I proposed a fix in https://review.opendev.org/c/openstack/devstack/+/972260",
+      "range": {
+        "startLine": 4,
+        "startChar": 0,
+        "endLine": 4,
+        "endChar": 11
+      },
+      "revId": "8060e12a7bddf16179098e611f7052291eafa1e3",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ],
   "submitRequirementResults": [
