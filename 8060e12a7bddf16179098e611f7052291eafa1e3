@@ -73,6 +73,30 @@
       },
       "revId": "8060e12a7bddf16179098e611f7052291eafa1e3",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "80b7a99b_e299543e",
+        "filename": "files/rpms/nova",
+        "patchSetId": 1
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 10459
+      },
+      "writtenOn": "2026-01-07T09:13:40Z",
+      "side": 1,
+      "message": "So did the error exist before? I may be misuderstood that\n\n\ngenisoimage # not:rhel9,rhel10",
+      "parentUuid": "67a6f3f2_e1b71850",
+      "range": {
+        "startLine": 4,
+        "startChar": 0,
+        "endLine": 4,
+        "endChar": 11
+      },
+      "revId": "8060e12a7bddf16179098e611f7052291eafa1e3",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ],
   "submitRequirementResults": [
