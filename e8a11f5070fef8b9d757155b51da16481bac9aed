@@ -16,6 +16,23 @@
       "message": "oh yep lib/oslo was removed a year ago.",
       "revId": "e8a11f5070fef8b9d757155b51da16481bac9aed",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b85bf545_70367e8e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13252
+      },
+      "writtenOn": "2026-01-07T07:05:28Z",
+      "side": 1,
+      "message": "recheck nova-ceph-multistore",
+      "revId": "e8a11f5070fef8b9d757155b51da16481bac9aed",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
