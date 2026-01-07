@@ -97,6 +97,30 @@
       },
       "revId": "8060e12a7bddf16179098e611f7052291eafa1e3",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fbc93191_c7c5072d",
+        "filename": "files/rpms/nova",
+        "patchSetId": 1
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 29244
+      },
+      "writtenOn": "2026-01-07T10:27:44Z",
+      "side": 1,
+      "message": "before the patch, rhel10 (and 9) had a dep on xorriso (the genisoimage replacement), after the patch, the dep is on genisoimage (which no longer exists)\n\nthe centos 10 stream jobs fail with\n\n```\nError: Unable to find a match: genisoimage\n```",
+      "parentUuid": "80b7a99b_e299543e",
+      "range": {
+        "startLine": 4,
+        "startChar": 0,
+        "endLine": 4,
+        "endChar": 11
+      },
+      "revId": "8060e12a7bddf16179098e611f7052291eafa1e3",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ],
   "submitRequirementResults": [
