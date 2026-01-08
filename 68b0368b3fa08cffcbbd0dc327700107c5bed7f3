@@ -58,6 +58,30 @@
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e3ffb5a7_b4d0d098",
+        "filename": "lib/neutron",
+        "patchSetId": 1
+      },
+      "lineNbr": 230,
+      "author": {
+        "id": 1131
+      },
+      "writtenOn": "2026-01-08T20:21:38Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "43f5563f_5aaf3eb6",
+      "range": {
+        "startLine": 210,
+        "startChar": 0,
+        "endLine": 230,
+        "endChar": 40
+      },
+      "revId": "68b0368b3fa08cffcbbd0dc327700107c5bed7f3",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4216e447_66bfdae3",
@@ -71,6 +95,30 @@
       "writtenOn": "2026-01-08T17:52:48Z",
       "side": 1,
       "message": "updating this i think is fine but i woudl keep \n\nQ_ML2_TENANT_NETWORK_TYPE until we are ready to update all the other devstack vars to use PROJECT instead of TENANT\n\nso +1 to using the non deprecated neturon value in config  and -1 to channg the Q_ML2_TENANT_NETWORK_TYPE to Q_ML2_PROJECT_NETWORK_TYPE while all the rest of the flags are using PROJECT.",
+      "range": {
+        "startLine": 23,
+        "startChar": 40,
+        "endLine": 23,
+        "endChar": 60
+      },
+      "revId": "68b0368b3fa08cffcbbd0dc327700107c5bed7f3",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d24076a2_b0918f07",
+        "filename": "lib/neutron_plugins/openvswitch",
+        "patchSetId": 1
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1131
+      },
+      "writtenOn": "2026-01-08T20:21:38Z",
+      "side": 1,
+      "message": "Yeah, I\u0027ll update to leave the variable alone for now.",
+      "parentUuid": "4216e447_66bfdae3",
       "range": {
         "startLine": 23,
         "startChar": 40,
