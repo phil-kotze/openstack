@@ -1,5 +1,23 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "59f550ff_b211ac15",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2026-01-09T17:53:34Z",
+      "side": 1,
+      "message": "I think it make sense to define it on watcher side as it is only needed there for now. If it is needed by other also then we can think of moving it in devstack.",
+      "revId": "ae70029ee765eb93cd3ca3750c768144dd31bb55",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
