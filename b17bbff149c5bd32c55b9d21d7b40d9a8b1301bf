@@ -241,6 +241,24 @@
       "parentUuid": "2058aa8c_0332421c",
       "revId": "b17bbff149c5bd32c55b9d21d7b40d9a8b1301bf",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ac2b89a4_9f603e57",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2026-01-09T12:48:39Z",
+      "side": 1,
+      "message": "if that your prefence then sure i have no issue with having it in watcher.\n@dsanzmor@redhat.com can you factor this into the patch that consumes it and abandon this.",
+      "parentUuid": "90ca595f_8efa28cc",
+      "revId": "b17bbff149c5bd32c55b9d21d7b40d9a8b1301bf",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
