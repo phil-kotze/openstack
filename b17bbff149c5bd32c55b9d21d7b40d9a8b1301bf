@@ -205,6 +205,24 @@
       "message": "I\u0027m not sure that we should continue hosting seldomly used nodeset definitions in devstack. I would suggest you place the nodeset definition into watcher instead.",
       "revId": "b17bbff149c5bd32c55b9d21d7b40d9a8b1301bf",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2058aa8c_0332421c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 28647
+      },
+      "writtenOn": "2026-01-09T09:28:14Z",
+      "side": 1,
+      "message": "on this file, they are already created nodeset for theee nodes, but using old ubuntu versions, this review is just to add the same nodeset that we already have, but with the last ubuntu version, ubuntu-noble",
+      "parentUuid": "4f2547a7_15806f2f",
+      "revId": "b17bbff149c5bd32c55b9d21d7b40d9a8b1301bf",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
