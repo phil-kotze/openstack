@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c7c799af_46f343b4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13861
+      },
+      "writtenOn": "2026-01-12T07:12:12Z",
+      "side": 1,
+      "message": "thx, lgtm but one cleanup inline",
+      "revId": "dc51f6fbb35fec8adfb40b7f21cd319fc81ab928",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "192c12c7_82fed0ca",
+        "filename": "lib/neutron",
+        "patchSetId": 2
+      },
+      "lineNbr": 636,
+      "author": {
+        "id": 13861
+      },
+      "writtenOn": "2026-01-12T07:12:12Z",
+      "side": 1,
+      "message": "can just call _enable_ovn_maintenance which already does the check and enable part",
+      "revId": "dc51f6fbb35fec8adfb40b7f21cd319fc81ab928",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
