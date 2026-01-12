@@ -53,6 +53,24 @@
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a82853d9_5fffebf5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 16688
+      },
+      "writtenOn": "2026-01-12T12:09:10Z",
+      "side": 1,
+      "message": "We (Neutron) started that 8 years ago (more or less) and closed the unfinished work in [1]. So now we support both prefixes. But for the q-svc (for example), this is no longer used now.\n\nI think we can do this gradually, as long as we support both prefixes. We can change the current CI jobs and documents to use the `neutron-` one.\n\n[1]https://review.opendev.org/c/openstack/devstack/+/865014",
+      "parentUuid": "53ce181a_27f48f41",
+      "revId": "dc51f6fbb35fec8adfb40b7f21cd319fc81ab928",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "192c12c7_82fed0ca",
