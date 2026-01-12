@@ -18,6 +18,23 @@
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3db64cb0_e8b5eea9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 16688
+      },
+      "writtenOn": "2026-01-12T09:50:19Z",
+      "side": 1,
+      "message": "I need to admit that the neutron service naming is a mess (`q-`, `neutron-`). We (Neutron team) never finished the migration to `neutron-`.\n\nIn any case, I would propose new patches to:\n* Replace the no longer used `q-svc`. This is now `neutron-api` since we moved to WSGI.\n* Replace the `q-ovn-agent` and `q-ovn-metadata-agent` with the names `neutron-ovn-agent` and `neutron-ovn-metadata-agent`.\n* Also replace the other agents (L3, DHCP, SR-IOV and OVS) with the new prefix",
+      "revId": "dc51f6fbb35fec8adfb40b7f21cd319fc81ab928",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "192c12c7_82fed0ca",
@@ -31,6 +48,24 @@
       "writtenOn": "2026-01-12T07:12:12Z",
       "side": 1,
       "message": "can just call _enable_ovn_maintenance which already does the check and enable part",
+      "revId": "dc51f6fbb35fec8adfb40b7f21cd319fc81ab928",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "eac3899f_1056d231",
+        "filename": "lib/neutron",
+        "patchSetId": 2
+      },
+      "lineNbr": 636,
+      "author": {
+        "id": 16688
+      },
+      "writtenOn": "2026-01-12T09:50:19Z",
+      "side": 1,
+      "message": "+1",
+      "parentUuid": "192c12c7_82fed0ca",
       "revId": "dc51f6fbb35fec8adfb40b7f21cd319fc81ab928",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
