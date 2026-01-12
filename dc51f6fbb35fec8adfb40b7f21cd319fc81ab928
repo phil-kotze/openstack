@@ -35,6 +35,24 @@
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "53ce181a_27f48f41",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2026-01-12T11:45:31Z",
+      "side": 1,
+      "message": "i wasnt actully aware ye started it.\n\ni assume it was starteed as part of the eventlet removal?\nrenameing the sevice will break existing local.conf and ci jobs so we coudl do it but it woudl have been better to stick with the q- forever or move all of them in one go doing it peicemeal is not good DX.\n\nwe also shoudl conitnue to make the q- work for some peroid of time by having the new names default to the old.\n\nthe service names are part of the public api of destack and the muscel memory of developers. the second we change them we break all the existing trible knowladge and debuging experince i.e. `systemctl -f -u q-* | lnav -q` to monitor all of neutron.",
+      "parentUuid": "3db64cb0_e8b5eea9",
+      "revId": "dc51f6fbb35fec8adfb40b7f21cd319fc81ab928",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "192c12c7_82fed0ca",
@@ -66,6 +84,24 @@
       "side": 1,
       "message": "+1",
       "parentUuid": "192c12c7_82fed0ca",
+      "revId": "dc51f6fbb35fec8adfb40b7f21cd319fc81ab928",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7f443cd5_c3d9dd18",
+        "filename": "lib/neutron",
+        "patchSetId": 2
+      },
+      "lineNbr": 636,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2026-01-12T11:45:31Z",
+      "side": 1,
+      "message": "i guess i can but its only used in this function so it probaly better to just delete _enable_ovn_maintenance\n\nas an aside calling enable_service in devstack is actully kind of an anti pattern in general.  we are kind of workign around the fact that in general we shoudl not eb dynmiclly enabling serivces like this at all.",
+      "parentUuid": "eac3899f_1056d231",
       "revId": "dc51f6fbb35fec8adfb40b7f21cd319fc81ab928",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
