@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0aa45bc4_549ae6c8",
+        "filename": "lib/glance",
+        "patchSetId": 2
+      },
+      "lineNbr": 347,
+      "author": {
+        "id": 7973
+      },
+      "writtenOn": "2026-01-14T17:41:33Z",
+      "side": 1,
+      "message": "It would be easier to set the service name instead:\n\n    iniset $GLANCE_API_CONF oslo_limit service_name glance",
+      "range": {
+        "startLine": 347,
+        "startChar": 43,
+        "endLine": 347,
+        "endChar": 54
+      },
+      "revId": "214b6799747d2adce96cd82e4784acd17d812b01",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
