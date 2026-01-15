@@ -21,7 +21,6 @@ import argparse
 import datetime
 import fnmatch
 import io
-import os
 import shutil
 import subprocess
 import sys
@@ -117,8 +116,10 @@ def disk_space():
     # the df output
     _header("File System Summary")
 
-    dfraw = os.popen("df -Ph").read()
-    df = [s.split() for s in dfraw.splitlines()]
+    process = subprocess.Popen(['df', '-Ph'], stdout=subprocess.PIPE)
+    stdout, _ = process.communicate()
+    stdout = bytes.decode(stdout)
+    df = [s.split() for s in stdout.splitlines()]
     for fs in df:
         try:
             if int(fs[4][:-1]) > 95:
@@ -128,7 +129,7 @@ def disk_space():
             # if it doesn't look like an int, that's fine
             pass
 
-    print(dfraw)
+    print(stdout)
 
 
 def ebtables_dump():
