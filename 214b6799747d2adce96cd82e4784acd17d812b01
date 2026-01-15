@@ -63,6 +63,30 @@
       },
       "revId": "214b6799747d2adce96cd82e4784acd17d812b01",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e0ea1749_039ee7b8",
+        "filename": "lib/glance",
+        "patchSetId": 2
+      },
+      "lineNbr": 347,
+      "author": {
+        "id": 9303
+      },
+      "writtenOn": "2026-01-15T07:48:21Z",
+      "side": 1,
+      "message": "Jan 15 07:47:06 akekane-cinder-glance devstack@g-api.service[158600]: ERROR glance.common.wsgi     data \u003d get_endpoint_data(discover_versions\u003ddiscover_versions)\nJan 15 07:47:06 akekane-cinder-glance devstack@g-api.service[158600]: ERROR glance.common.wsgi   File \"/opt/stack/data/venv/lib/python3.10/site-packages/keystoneauth1/identity/base.py\", line 300, in get_endpoint_data\nJan 15 07:47:06 akekane-cinder-glance devstack@g-api.service[158600]: ERROR glance.common.wsgi     endpoint_data \u003d service_catalog.endpoint_data_for(\nJan 15 07:47:06 akekane-cinder-glance devstack@g-api.service[158600]: ERROR glance.common.wsgi   File \"/opt/stack/data/venv/lib/python3.10/site-packages/keystoneauth1/access/service_catalog.py\", line 532, in endpoint_data_for\nJan 15 07:47:06 akekane-cinder-glance devstack@g-api.service[158600]: ERROR glance.common.wsgi     raise exceptions.EndpointNotFound(msg)\nJan 15 07:47:06 akekane-cinder-glance devstack@g-api.service[158600]: ERROR glance.common.wsgi keystoneauth1.exceptions.catalog.EndpointNotFound: public endpoint for identity service named glance not found\nJan 15 07:47:06 akekane-cinder-glance devstack@g-api.service[158600]: ERROR glance.common.wsgi \nJan 15 07:47:06 akekane-cinder-glance devstack@g-api.service[158600]: [pid: 158600|app: 0|req: 1/3] 127.0.0.1 () {40 vars in 783 bytes} [Thu Jan 15 07:47:05 2026] POST /v2/images \u003d\u003e generated 228 bytes in 254 msecs (HTTP/1.1 500) 4 headers in 184 bytes (1 switches on core 0)\nJan 15 07:47:12 akekane-cinder-glance devstack@g-api.service[158599]: DEBUG dbcounter [-] [158599] Writing DB stats glance:INSERT\u003d4 {{(pid\u003d158599) stat_writer /opt/stack/data/venv/lib/python3.10/site-packages/dbcounter.py:115}}",
+      "parentUuid": "4f4e7ba3_ff6fd4fb",
+      "range": {
+        "startLine": 347,
+        "startChar": 43,
+        "endLine": 347,
+        "endChar": 54
+      },
+      "revId": "214b6799747d2adce96cd82e4784acd17d812b01",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
