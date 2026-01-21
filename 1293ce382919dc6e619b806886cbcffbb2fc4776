@@ -16,6 +16,24 @@
       "message": "Who is in charge of creating these bridges?",
       "revId": "1293ce382919dc6e619b806886cbcffbb2fc4776",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3be21575_6dcfab89",
+        "filename": "lib/neutron_plugins/ovn_agent",
+        "patchSetId": 8
+      },
+      "lineNbr": 698,
+      "author": {
+        "id": 31291
+      },
+      "writtenOn": "2026-01-21T11:54:17Z",
+      "side": 1,
+      "message": "this playbook:\nhttps://review.opendev.org/c/openstack/neutron/+/962188/45/playbooks/configure_bgp_networking.yaml#58",
+      "parentUuid": "98208bec_64dd7d1f",
+      "revId": "1293ce382919dc6e619b806886cbcffbb2fc4776",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
