@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "98208bec_64dd7d1f",
+        "filename": "lib/neutron_plugins/ovn_agent",
+        "patchSetId": 8
+      },
+      "lineNbr": 698,
+      "author": {
+        "id": 16688
+      },
+      "writtenOn": "2026-01-21T11:19:25Z",
+      "side": 1,
+      "message": "Who is in charge of creating these bridges?",
+      "revId": "1293ce382919dc6e619b806886cbcffbb2fc4776",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
