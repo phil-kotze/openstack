@@ -1,0 +1,11 @@
+Code-Review+2: Ghanshyam <gmaan@ghanshyammann.com>
+Code-Review+2: Balazs Gibizer <gibizer@gmail.com>
+Verified+2: Zuul
+Code-Review+1: Software Factory CI <softwarefactory-operations-team@redhat.com>
+Workflow+1: Ghanshyam <gmaan@ghanshyammann.com>
+Submitted-by: Zuul
+Submitted-at: Thu, 22 Jan 2026 22:59:17 +0000
+Reviewed-on: https://review.opendev.org/c/openstack/devstack/+/972984
+Comments-Total: 2
+Project: openstack/devstack
+Branch: refs/heads/master
