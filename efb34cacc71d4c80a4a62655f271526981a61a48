@@ -56,6 +56,30 @@
       },
       "revId": "efb34cacc71d4c80a4a62655f271526981a61a48",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f988f743_34440985",
+        "filename": "lib/neutron",
+        "patchSetId": 3
+      },
+      "lineNbr": 608,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2026-01-22T19:45:02Z",
+      "side": 1,
+      "message": "server is in this name jsut because the neutron-api and neutron-periodic-workesrs and neutron-rpc-server were part fo neutron-server binary in the past.\n\n\nthis is not all posible neutron services as it does not include the ovn agent or ml2 agents that run on the compute nodes jsut a collection of the neutron services that run on the contoler.\n\nif folks prefer a diffent name im fine with that but i avoid enable_neutron_services because i woudl expect that to enabel all relevnet neutron serices including the compute node ones and things liek the l3 or dhcp agenst when those are configured.",
+      "parentUuid": "3f97902d_0aa94213",
+      "range": {
+        "startLine": 608,
+        "startChar": 9,
+        "endLine": 608,
+        "endChar": 39
+      },
+      "revId": "efb34cacc71d4c80a4a62655f271526981a61a48",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
