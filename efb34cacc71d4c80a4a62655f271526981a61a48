@@ -35,6 +35,23 @@
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6bd2ec1c_e58bec5d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2026-01-22T19:47:16Z",
+      "side": 1,
+      "message": "recheck cephadm failed \n\n2026-01-22 15:15:55.768987 | controller | Non-zero exit code 95 from /usr/bin/podman run --rm --ipc\u003dhost --stop-signal\u003dSIGTERM --net\u003dhost --entrypoint /usr/bin/ceph --init -e CONTAINER_IMAGE\u003dquay.io/ceph/ceph:v20 -e NODE_NAME\u003dnp4cef510a42104 -v /var/log/ceph/fafa640e-4003-4007-b096-e2692470e30f:/var/log/ceph:z -v /tmp/ceph-tmpb4cvrz_v:/etc/ceph/ceph.client.admin.keyring:z -v /tmp/ceph-tmpgiq1hjcr:/etc/ceph/ceph.conf:z quay.io/ceph/ceph:v20 orch set backend cephadm",
+      "revId": "efb34cacc71d4c80a4a62655f271526981a61a48",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3f97902d_0aa94213",
