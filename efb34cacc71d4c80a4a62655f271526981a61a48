@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d3380b50_1bcb35e4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 9708
+      },
+      "writtenOn": "2026-01-22T15:52:14Z",
+      "side": 1,
+      "message": "just a naming nit I can live with",
+      "revId": "efb34cacc71d4c80a4a62655f271526981a61a48",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3f97902d_0aa94213",
+        "filename": "lib/neutron",
+        "patchSetId": 3
+      },
+      "lineNbr": 608,
+      "author": {
+        "id": 9708
+      },
+      "writtenOn": "2026-01-22T15:52:14Z",
+      "side": 1,
+      "message": "do we need the \"server\" word here?",
+      "range": {
+        "startLine": 608,
+        "startChar": 9,
+        "endLine": 608,
+        "endChar": 39
+      },
+      "revId": "efb34cacc71d4c80a4a62655f271526981a61a48",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
