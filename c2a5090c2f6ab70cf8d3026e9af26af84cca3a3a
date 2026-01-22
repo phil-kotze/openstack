@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6ecc7d16_792e258a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2026-01-22T19:06:19Z",
+      "side": 1,
+      "message": "lgtm",
+      "revId": "c2a5090c2f6ab70cf8d3026e9af26af84cca3a3a",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a458475e_8d9060ae",
@@ -37,6 +54,24 @@
       "writtenOn": "2025-11-24T19:23:35Z",
       "side": 1,
       "message": "... this removing the use of sed were the suggestion form gemini to minimize external deps\n\ni can eitehr drop this change or put it in a seperate commit if we prefer.\n\n\nwe used to use bash parameter expansion like this a lot in networking-ovs-dpdk but ill admin i completely forgto that was a thing until it mentione dit so im fine with using basename and sed to keep it simple as well.\n\ndo we have a gener prefence betwen using common tools like basename and sed that should always be present in a posix env vs using bash inbuilt behaviour?",
+      "revId": "c2a5090c2f6ab70cf8d3026e9af26af84cca3a3a",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c66e7800_3947a9e1",
+        "filename": "functions",
+        "patchSetId": 3
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2026-01-22T19:06:19Z",
+      "side": 1,
+      "message": "I think I am on using inbuilt things unless we really need to do soemthing with external tools.",
+      "parentUuid": "9f44af84_ba614d04",
       "revId": "c2a5090c2f6ab70cf8d3026e9af26af84cca3a3a",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
