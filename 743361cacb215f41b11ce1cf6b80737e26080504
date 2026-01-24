@@ -24,6 +24,30 @@
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1c43f3dc_4624648f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 9816
+      },
+      "writtenOn": "2026-01-24T16:26:27Z",
+      "side": 1,
+      "message": "Oops. Fixed it.",
+      "parentUuid": "11fd2854_17950e2f",
+      "range": {
+        "startLine": 7,
+        "startChar": 15,
+        "endLine": 7,
+        "endChar": 20
+      },
+      "revId": "743361cacb215f41b11ce1cf6b80737e26080504",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "bbd46074_ecd9f39d",
@@ -37,6 +61,24 @@
       "writtenOn": "2026-01-24T16:13:42Z",
       "side": 1,
       "message": "you need to keep the list ordered. also why exactly is this needed? the usual `which` command is provided by `debianutils`, can you explain why that isn\u0027t enough? or which could make the dependency on the explicit for the latter, but I\u0027ve never seen a system where this would be missing",
+      "revId": "743361cacb215f41b11ce1cf6b80737e26080504",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a328b3ca_95418432",
+        "filename": "files/debs/general",
+        "patchSetId": 1
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 9816
+      },
+      "writtenOn": "2026-01-24T16:26:27Z",
+      "side": 1,
+      "message": "I tried to maintain 1:1 map between debs file and rpms file but as you pointed out these are sorted so that intention does not align with the current lists. Dropped that part...",
+      "parentUuid": "bbd46074_ecd9f39d",
       "revId": "743361cacb215f41b11ce1cf6b80737e26080504",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
