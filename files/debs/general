@@ -33,5 +33,5 @@ tcpdump
 unzip
 uuid-runtime
 wget
-wget
+gnu-which
 zlib1g-dev
