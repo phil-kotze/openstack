@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "11fd2854_17950e2f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 13252
+      },
+      "writtenOn": "2026-01-24T16:13:42Z",
+      "side": 1,
+      "message": "`wget`",
+      "range": {
+        "startLine": 7,
+        "startChar": 15,
+        "endLine": 7,
+        "endChar": 20
+      },
+      "revId": "743361cacb215f41b11ce1cf6b80737e26080504",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bbd46074_ecd9f39d",
+        "filename": "files/debs/general",
+        "patchSetId": 1
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 13252
+      },
+      "writtenOn": "2026-01-24T16:13:42Z",
+      "side": 1,
+      "message": "you need to keep the list ordered. also why exactly is this needed? the usual `which` command is provided by `debianutils`, can you explain why that isn\u0027t enough? or which could make the dependency on the explicit for the latter, but I\u0027ve never seen a system where this would be missing",
+      "revId": "743361cacb215f41b11ce1cf6b80737e26080504",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
