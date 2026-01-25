@@ -16,6 +16,23 @@
       "message": "ok, easy fix, then, thx",
       "revId": "64dc60a11b2fba795a1f87a2a3a7e4d06c379074",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f5773fe3_da2237cc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 9816
+      },
+      "writtenOn": "2026-01-25T10:24:05Z",
+      "side": 1,
+      "message": "recheck  ... to see if the following failure appears consistently.\n\n```\nModule \u0027orchestrator\u0027 is not enabled/loaded (required by command \u0027orch set backend\u0027): use `ceph mgr module enable orchestrator` to enable it\n```",
+      "revId": "64dc60a11b2fba795a1f87a2a3a7e4d06c379074",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
