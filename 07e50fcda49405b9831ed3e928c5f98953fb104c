@@ -84,6 +84,23 @@
       "message": "recheck",
       "revId": "07e50fcda49405b9831ed3e928c5f98953fb104c",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dc908eb0_c3944bbc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1131
+      },
+      "writtenOn": "2026-01-27T20:29:27Z",
+      "side": 1,
+      "message": "recheck get new logs",
+      "revId": "07e50fcda49405b9831ed3e928c5f98953fb104c",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
