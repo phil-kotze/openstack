@@ -71,6 +71,41 @@
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "376e6995_d4c595e5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2026-01-27T20:24:09Z",
+      "side": 1,
+      "message": "recheck logs have roated\n\nif nova has not regesss and is only using its own credials then ill upgrade to +2w\ni belive it has not so just getting a new ci run to confirm",
+      "revId": "fe4d1e605935c61286d9bea14c2e432a079363d6",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4a280537_1d638286",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2026-01-27T20:24:09Z",
+      "side": 1,
+      "message": "as long as we do not regress https://bugs.launchpad.net/devstack/+bug/2123845 for service that are not affected im ok with fixing it in a follow up.",
+      "parentUuid": "5287e9f2_c05fa8ab",
+      "revId": "fe4d1e605935c61286d9bea14c2e432a079363d6",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "2cf61ef5_207d7489",
