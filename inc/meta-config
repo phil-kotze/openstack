@@ -105,7 +105,7 @@ function merge_config_file {
             section=$1
             next
         }
-        /^ *\#/ {
+        /^ *#/ {
             next
         }
         /^[^ \t]+/ {
