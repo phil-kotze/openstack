@@ -205,6 +205,24 @@
       "parentUuid": "2541e803_0afe0769",
       "revId": "e633d49a4bfe0b88362d76ce723e63fe3b877c5e",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8e99a164_4b7979ee",
+        "filename": "lib/nova",
+        "patchSetId": 1
+      },
+      "lineNbr": 836,
+      "author": {
+        "id": 4690
+      },
+      "writtenOn": "2026-01-29T19:46:37Z",
+      "side": 1,
+      "message": "Update: I think I see why `nova-next` is not failing and I think it\u0027s because we have a gap in our integration test coverage. The bug is in a part of the code that only runs if we encounter an _unset_ unified limit for a resource being requested. And currently all of the test coverage is setting all of the unified limits, so the branch for unset limits is not being reached.\n\nI will work on a Tempest patch to cover that gap and I will Depends-On this to verify the behavior.",
+      "parentUuid": "0306c2f3_3547e772",
+      "revId": "e633d49a4bfe0b88362d76ce723e63fe3b877c5e",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
