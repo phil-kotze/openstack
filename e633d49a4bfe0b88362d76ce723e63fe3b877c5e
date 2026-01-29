@@ -169,6 +169,24 @@
       "parentUuid": "21247fba_307f6286",
       "revId": "e633d49a4bfe0b88362d76ce723e63fe3b877c5e",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2541e803_0afe0769",
+        "filename": "lib/nova",
+        "patchSetId": 1
+      },
+      "lineNbr": 836,
+      "author": {
+        "id": 4690
+      },
+      "writtenOn": "2026-01-29T17:40:44Z",
+      "side": 1,
+      "message": "I don\u0027t think we need to defer, but we do need to hold off on removing endpoint_id until Nova is fixed for endpoint discovery. FYI the only CI job where Nova runs with unified limits enabled is `nova-next` so I think it would fail with this change.\n\nI will run the experimental pipeline to make sure.",
+      "parentUuid": "70d2d86b_0045461b",
+      "revId": "e633d49a4bfe0b88362d76ce723e63fe3b877c5e",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
