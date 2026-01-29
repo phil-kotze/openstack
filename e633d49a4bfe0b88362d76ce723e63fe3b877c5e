@@ -1,0 +1,84 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b9df2739_d9a8b56c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4690
+      },
+      "writtenOn": "2026-01-29T01:32:34Z",
+      "side": 1,
+      "message": "-1 for the wrong endpoint_service_type for Nova",
+      "revId": "e633d49a4bfe0b88362d76ce723e63fe3b877c5e",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8bf584d3_4f5513dc",
+        "filename": "lib/nova",
+        "patchSetId": 1
+      },
+      "lineNbr": 833,
+      "author": {
+        "id": 4690
+      },
+      "writtenOn": "2026-01-29T01:32:34Z",
+      "side": 1,
+      "message": "compute",
+      "range": {
+        "startLine": 833,
+        "startChar": 55,
+        "endLine": 833,
+        "endChar": 60
+      },
+      "revId": "e633d49a4bfe0b88362d76ce723e63fe3b877c5e",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9f814d4f_7f8cef3d",
+        "filename": "lib/nova",
+        "patchSetId": 1
+      },
+      "lineNbr": 834,
+      "author": {
+        "id": 4690
+      },
+      "writtenOn": "2026-01-29T01:32:34Z",
+      "side": 1,
+      "message": "internal",
+      "range": {
+        "startLine": 834,
+        "startChar": 52,
+        "endLine": 834,
+        "endChar": 58
+      },
+      "revId": "e633d49a4bfe0b88362d76ce723e63fe3b877c5e",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "21247fba_307f6286",
+        "filename": "lib/nova",
+        "patchSetId": 1
+      },
+      "lineNbr": 836,
+      "author": {
+        "id": 4690
+      },
+      "writtenOn": "2026-01-29T01:32:34Z",
+      "side": 1,
+      "message": "Sorry I didn\u0027t see your patch before I uploaded another that is very similar:\n\nhttps://review.opendev.org/c/openstack/devstack/+/974791\n\nUnfortunately we have a bug in Nova like the one you fixed in oslo.limit about the openstacksdk generators, so we will have to fix that before we can change Devstack:\n\nhttps://review.opendev.org/c/openstack/nova/+/975106",
+      "revId": "e633d49a4bfe0b88362d76ce723e63fe3b877c5e",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
