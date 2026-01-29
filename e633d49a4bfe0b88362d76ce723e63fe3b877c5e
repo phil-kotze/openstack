@@ -187,6 +187,24 @@
       "parentUuid": "70d2d86b_0045461b",
       "revId": "e633d49a4bfe0b88362d76ce723e63fe3b877c5e",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0306c2f3_3547e772",
+        "filename": "lib/nova",
+        "patchSetId": 1
+      },
+      "lineNbr": 836,
+      "author": {
+        "id": 4690
+      },
+      "writtenOn": "2026-01-29T19:26:55Z",
+      "side": 1,
+      "message": "So ... `nova-next` _passed_ and I don\u0027t understand how, given that Nova is doing len(generator) in its code when endpoint_id is not configured for oslo_limit ... I will go through the job logs to see if I can figure out what\u0027s going on.",
+      "parentUuid": "2541e803_0afe0769",
+      "revId": "e633d49a4bfe0b88362d76ce723e63fe3b877c5e",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
