@@ -40,7 +40,7 @@ function setup_devstack_virtualenv {
         # Using system site packages to enable nova to use libguestfs.
         # This package is currently installed via the distro and not
         # available on pypi.
-        $PYTHON -m venv --system-site-packages "${DEVSTACK_VENV}"
+        $PYTHON -m venv --system-site-packages --prompt devstack "${DEVSTACK_VENV}"
         pip_install -U pip setuptools[core]
     fi
     if [[ ":$PATH:" != *":$DEVSTACK_VENV/bin:"* ]] ; then
