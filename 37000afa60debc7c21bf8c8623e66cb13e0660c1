@@ -16,6 +16,24 @@
       "message": "... so is this ready? Was it tested somewhere (maybe https://review.opendev.org/c/openstack/neutron/+/962188 ) ? Should it be marked as work in progress while the job is tested?",
       "revId": "37000afa60debc7c21bf8c8623e66cb13e0660c1",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3703a028_86fe4920",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 10
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31291
+      },
+      "writtenOn": "2026-02-03T17:16:01Z",
+      "side": 1,
+      "message": "Yes. I removed WIP from this patch because it was tested with https://review.opendev.org/c/openstack/neutron/+/962188 and the job passes (that patch needs one more dependency merged to remove WIP from it)",
+      "parentUuid": "6fa34ce0_a139fcc6",
+      "revId": "37000afa60debc7c21bf8c8623e66cb13e0660c1",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
