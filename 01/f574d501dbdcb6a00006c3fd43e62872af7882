@@ -1,0 +1,15 @@
+Workflow+1: Ghanshyam <gmaan@ghanshyammann.com>
+Code-Review+2: Luigi Toscano <ltoscano@redhat.com>
+Code-Review+1: Luan Utimura <luan.utimura@luizalabs.com>
+Review-Priority+1: Luigi Toscano <ltoscano@redhat.com>
+Code-Review+2: Ghanshyam <gmaan@ghanshyammann.com>
+Code-Review+1: Eric Harney <eharney@redhat.com>
+Code-Review+1: Francesco Pantano <fpantano@redhat.com>
+Verified+2: Zuul
+Code-Review+1: Software Factory CI <softwarefactory-operations-team@redhat.com>
+Submitted-by: Zuul
+Submitted-at: Tue, 03 Feb 2026 21:01:23 +0000
+Reviewed-on: https://review.opendev.org/c/openstack/devstack/+/975247
+Comments-Total: 3
+Project: openstack/devstack
+Branch: refs/heads/master
