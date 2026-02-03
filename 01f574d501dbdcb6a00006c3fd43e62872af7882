@@ -33,6 +33,23 @@
       "message": "https://review.opendev.org/c/openstack/cinder-tempest-plugin/+/975429 showed that this fixes the cinder-tempest-plugin-cbak-s3 job.",
       "revId": "01f574d501dbdcb6a00006c3fd43e62872af7882",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d5d99c9c_58c8199a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2026-02-03T19:05:41Z",
+      "side": 1,
+      "message": "lgtm, swift user is created here https://github.com/openstack/devstack/blob/0a017c5bcf5403163fcf43a5388cf7a48cff1266/lib/swift#L458\n\nand i can see new config have it in filter:s3token section - https://zuul.opendev.org/t/openstack/build/5aac4bac48314435a2c0d9873a8597d7/log/controller/logs/etc/swift/proxy-server_conf.txt#775",
+      "revId": "01f574d501dbdcb6a00006c3fd43e62872af7882",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
