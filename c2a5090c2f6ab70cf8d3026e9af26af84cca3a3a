@@ -74,6 +74,24 @@
       "parentUuid": "9f44af84_ba614d04",
       "revId": "c2a5090c2f6ab70cf8d3026e9af26af84cca3a3a",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "aa2d4e0e_da89f8e3",
+        "filename": "functions",
+        "patchSetId": 3
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 10459
+      },
+      "writtenOn": "2026-02-03T16:43:30Z",
+      "side": 1,
+      "message": "I would argue basename is something that we can always rely on. As far as sed is concerned, the bash-native replacement is fine, I guess.\n\nBut let\u0027s move forward with this",
+      "parentUuid": "c66e7800_3947a9e1",
+      "revId": "c2a5090c2f6ab70cf8d3026e9af26af84cca3a3a",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
