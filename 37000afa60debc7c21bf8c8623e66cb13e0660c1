@@ -51,6 +51,23 @@
       "message": "recheck functional",
       "revId": "37000afa60debc7c21bf8c8623e66cb13e0660c1",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5e078ea4_d9d84b92",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 10
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 10459
+      },
+      "writtenOn": "2026-02-03T17:21:30Z",
+      "side": 1,
+      "message": "I see some zuul failures but they are probably unrelated to the patch, also because the patch does not change the default behavior of devstack. So +2",
+      "revId": "37000afa60debc7c21bf8c8623e66cb13e0660c1",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
