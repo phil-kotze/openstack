@@ -53,6 +53,23 @@
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "bc48f897_ee61ee8a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 10459
+      },
+      "writtenOn": "2026-02-03T16:37:17Z",
+      "side": 1,
+      "message": "ping gibi about the open comments",
+      "revId": "0e3004636c2d5526365deea2dbc6d043514cc844",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9ce02337_3f6478b1",
