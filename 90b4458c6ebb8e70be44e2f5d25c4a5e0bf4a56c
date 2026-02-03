@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "adb94331_5ddf503a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 10459
+      },
+      "writtenOn": "2026-02-03T16:47:50Z",
+      "side": 1,
+      "message": "recheck\n\nI see a failure in ironic-tempest-bios-ipmi-direct but it seems other runs passed. Let\u0027s see with fresh logs",
+      "revId": "90b4458c6ebb8e70be44e2f5d25c4a5e0bf4a56c",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
