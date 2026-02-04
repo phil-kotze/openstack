@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "74adafe2_9ca5e37e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 17685
+      },
+      "writtenOn": "2026-02-04T11:15:49Z",
+      "side": 1,
+      "message": "recheck - openstacksdk-functional-devstack job failed with 3 test cases\n\n- test_create_incremental\n- test_create_metadata\n- test_get",
+      "revId": "0a508a1bacbbef7eac35029a8af2a03755e9d8d5",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
