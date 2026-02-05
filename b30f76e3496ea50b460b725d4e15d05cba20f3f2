@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "09d21298_c0d0a649",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13252
+      },
+      "writtenOn": "2026-02-05T18:33:19Z",
+      "side": 1,
+      "message": "thanks for submitting this change, we can test this approach, but we should also have enough control over the environment that the periodic job runs in that we could consider installing the required distro pkgs. anyway let\u0027s see how this works out, first. as commented in IRC, the simplest way to test this is to merge it and wait for the next run. since the current state is broken anyhow, I\u0027m single-approving",
+      "revId": "b30f76e3496ea50b460b725d4e15d05cba20f3f2",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
