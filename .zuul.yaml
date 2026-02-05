@@ -1113,6 +1113,7 @@
       jobs:
         - nova-multi-cell
         - nova-next
+        - propose-plugin-registry-content
         - devstack-plugin-ceph-tempest-py3:
             irrelevant-files: *common-irrelevant-files
         - neutron-ovs-tempest-dvr:
