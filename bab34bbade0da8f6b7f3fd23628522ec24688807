@@ -69,6 +69,23 @@
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f718ad4b_28a7e1c1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2026-02-05T01:46:23Z",
+      "side": 1,
+      "message": "lgtm, there is a new tempest test for this enw policy https://review.opendev.org/c/openstack/tempest/+/960813",
+      "revId": "bab34bbade0da8f6b7f3fd23628522ec24688807",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a11c88f5_17a120e6",
@@ -82,6 +99,24 @@
       "writtenOn": "2025-12-17T16:50:12Z",
       "side": 1,
       "message": "this feel like a hack.\nbut if actully valid then ok.\n\nyou effectivly just duplicating the db and avoidign building the ring again\n\nbefore merging this it would be nice to see this used in a tempest job\nis there one that demonstrates that this works ?",
+      "revId": "bab34bbade0da8f6b7f3fd23628522ec24688807",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5650d336_ea9fa289",
+        "filename": "lib/swift",
+        "patchSetId": 2
+      },
+      "lineNbr": 722,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2026-02-05T01:46:23Z",
+      "side": 1,
+      "message": "there is new test for this new policy (index 1) where this  object-1 ring is used in swift.\n- https://review.opendev.org/c/openstack/tempest/+/960813\n\n- https://zuul.opendev.org/t/openstack/build/e6d52e4ac999474c9ed9e279bfcb2f0e/log/controller/logs/etc/swift/swift_conf.txt#226",
+      "parentUuid": "a11c88f5_17a120e6",
       "revId": "bab34bbade0da8f6b7f3fd23628522ec24688807",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
