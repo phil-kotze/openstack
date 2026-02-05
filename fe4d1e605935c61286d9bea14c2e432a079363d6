@@ -106,6 +106,23 @@
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "0cad6b0c_5ec755b4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 9816
+      },
+      "writtenOn": "2026-02-05T12:41:14Z",
+      "side": 1,
+      "message": "recheck kernel panic in guest",
+      "revId": "fe4d1e605935c61286d9bea14c2e432a079363d6",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "2cf61ef5_207d7489",
