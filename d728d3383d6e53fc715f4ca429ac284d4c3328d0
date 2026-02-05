@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4427de21_76ef1b9c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 17685
+      },
+      "writtenOn": "2026-02-05T14:48:42Z",
+      "side": 1,
+      "message": "CI-only patch that eliminates zuul config error on an unmaintained branch. Fast-approving now that the gate is functional.",
+      "revId": "d728d3383d6e53fc715f4ca429ac284d4c3328d0",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
