@@ -33,6 +33,23 @@
       "message": "recheck - devstack-multinode\n\n\nERROR: Could not install packages due to an OSError: (\u0027Connection broken: IncompleteRead(83 bytes read, 1988 more expected)\u0027, IncompleteRead(83 bytes read, 1988 more expected))",
       "revId": "0a508a1bacbbef7eac35029a8af2a03755e9d8d5",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9a6645b3_6d82237d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 17685
+      },
+      "writtenOn": "2026-02-05T09:19:27Z",
+      "side": 1,
+      "message": "CI-only patch that eliminates zuul config error on an unmaintained branch. Fast-approving now that the gate is functional.",
+      "revId": "0a508a1bacbbef7eac35029a8af2a03755e9d8d5",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
