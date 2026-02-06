@@ -67,6 +67,23 @@
       "message": "recheck devstack-platform-ubuntu-jammy",
       "revId": "b30f76e3496ea50b460b725d4e15d05cba20f3f2",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3407f986_79cdcf89",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2026-02-06T17:51:34Z",
+      "side": 1,
+      "message": "recheck agree with the steps mentioned by frickler. timeout failure in jammy job which is not related to this change",
+      "revId": "b30f76e3496ea50b460b725d4e15d05cba20f3f2",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
