@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4208d1a3_a371b42f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 17685
+      },
+      "writtenOn": "2026-02-06T09:58:17Z",
+      "side": 1,
+      "message": "the last patch from the backport series. CI-only patch that eliminates zuul config error on an unmaintained branch. Fast-approving now that the gate is functional.",
+      "revId": "9ef812376fd5bf7a3f4e5152062c7916b371f8f9",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
