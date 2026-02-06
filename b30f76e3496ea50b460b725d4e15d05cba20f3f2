@@ -50,6 +50,23 @@
       "message": "recheck devstack-platform-debian-bookworm",
       "revId": "b30f76e3496ea50b460b725d4e15d05cba20f3f2",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c352401f_c024c7b3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 37924
+      },
+      "writtenOn": "2026-02-06T15:13:01Z",
+      "side": 1,
+      "message": "recheck devstack-platform-ubuntu-jammy",
+      "revId": "b30f76e3496ea50b460b725d4e15d05cba20f3f2",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
