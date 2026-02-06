@@ -16,6 +16,23 @@
       "message": "thanks for submitting this change, we can test this approach, but we should also have enough control over the environment that the periodic job runs in that we could consider installing the required distro pkgs. anyway let\u0027s see how this works out, first. as commented in IRC, the simplest way to test this is to merge it and wait for the next run. since the current state is broken anyhow, I\u0027m single-approving",
       "revId": "b30f76e3496ea50b460b725d4e15d05cba20f3f2",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "77fb6a2f_1904fb0c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 37924
+      },
+      "writtenOn": "2026-02-06T09:36:14Z",
+      "side": 1,
+      "message": "recheck openstack-tox-bashate",
+      "revId": "b30f76e3496ea50b460b725d4e15d05cba20f3f2",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
