@@ -33,6 +33,23 @@
       "message": "recheck 2024.2 landed",
       "revId": "84c7dd2354c51f1a72bd3e19633cc313638b87f1",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3ca5473b_d3c134c9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2026-02-09T16:17:56Z",
+      "side": 1,
+      "message": "lgtm, thanks for fixing",
+      "revId": "84c7dd2354c51f1a72bd3e19633cc313638b87f1",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
