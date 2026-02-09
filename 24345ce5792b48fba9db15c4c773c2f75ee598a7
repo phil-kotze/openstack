@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "370dce03_eecccc18",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 9708
+      },
+      "writtenOn": "2026-02-09T12:33:12Z",
+      "side": 1,
+      "message": "We need this to unblock the gate, fast approving",
+      "revId": "24345ce5792b48fba9db15c4c773c2f75ee598a7",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
