@@ -67,6 +67,23 @@
       "message": "tox-docs job fails due to pbr, too :/\n\n    Could not import extension openstackdocstheme (exception: No module named \u0027pkg_resources\u0027)\n\nwhich comes from this:\n\n    File \"/build-noble/.tox/docs/lib/python3.12/site-packages/openstackdocstheme/__init__.py\", line 15, in \u003cmodule\u003e\n      from . import ext\n    File \"/build-noble/.tox/docs/lib/python3.12/site-packages/openstackdocstheme/ext.py\", line 21, in \u003cmodule\u003e\n      from pbr import packaging\n    File \"/build-noble/.tox/docs/lib/python3.12/site-packages/pbr/packaging.py\", line 42, in \u003cmodule\u003e\n      import pkg_resources\n    ModuleNotFoundError: No module named \u0027pkg_resources\u0027",
       "revId": "84c7dd2354c51f1a72bd3e19633cc313638b87f1",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c2a109e2_f493ea91",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 9708
+      },
+      "writtenOn": "2026-02-09T20:31:03Z",
+      "side": 1,
+      "message": "grr there is another dep failing\n```\nExtension error:\nCould not import extension openstackdocstheme (exception: No module named \u0027pkg_resources\u0027)\n```",
+      "revId": "84c7dd2354c51f1a72bd3e19633cc313638b87f1",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
