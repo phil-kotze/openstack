@@ -67,6 +67,23 @@
       "message": "lgtm, we can re run test once 2025.1 fix is merged",
       "revId": "94e1ba49e924905363869511bbb93446a6cffff3",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f6ed0923_3d8a0c3b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 15334
+      },
+      "writtenOn": "2026-02-09T16:47:58Z",
+      "side": 1,
+      "message": "Actually, lets confirm this is still necessary now that the stable/2024.2 change has landed.",
+      "revId": "94e1ba49e924905363869511bbb93446a6cffff3",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
