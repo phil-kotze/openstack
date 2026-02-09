@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "14da1f65_ba58929a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 15334
+      },
+      "writtenOn": "2026-02-09T17:26:36Z",
+      "side": 1,
+      "message": "I want to see how this behaves on `stable/2025.1` first",
+      "revId": "85afd4a23e6e6159b6d0c638fad7bf0186ae8f3c",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
