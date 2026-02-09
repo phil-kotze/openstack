@@ -50,6 +50,23 @@
       "message": "- need to be merged in reverse order due to grenade jobs :S\n- furthermore, there\u0027s an issue with horizon on tempest jobs:\n\n      /opt/stack/devstack/lib/horizon: line 166: django-admin.py: command not found",
       "revId": "94e1ba49e924905363869511bbb93446a6cffff3",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c138d17f_b1252cf1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2026-02-09T16:18:25Z",
+      "side": 1,
+      "message": "lgtm, we can re run test once 2025.1 fix is merged",
+      "revId": "94e1ba49e924905363869511bbb93446a6cffff3",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
