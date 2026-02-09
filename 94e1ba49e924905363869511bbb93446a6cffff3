@@ -16,6 +16,23 @@
       "message": "thanks Stephen, this makes sense. (as far as i see pbr was using pkg_resources up till version \u003c7.0.2 and in stable/2025.2 pbr\u003d\u003d7.0.1 is the upper constraint. so this makes sense to pin setuptools here that still usable with pbr\u003c7.0.2)\nlet\u0027s see if zuul likes this patch",
       "revId": "94e1ba49e924905363869511bbb93446a6cffff3",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8ce5cef4_885dddab",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 9708
+      },
+      "writtenOn": "2026-02-09T12:32:38Z",
+      "side": 1,
+      "message": "We need this to unblock the gate, fast approving",
+      "revId": "94e1ba49e924905363869511bbb93446a6cffff3",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
