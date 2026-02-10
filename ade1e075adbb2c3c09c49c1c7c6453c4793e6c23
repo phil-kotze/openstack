@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "35763e6a_9469e0ba",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31245
+      },
+      "writtenOn": "2026-02-10T11:33:15Z",
+      "side": 1,
+      "message": "Looks good to me.\n\nThis patch correctly fixes the failure caused by the missing `django-admin` command. With recent versions of `setuptools`, the `django-admin` script is no longer generated, so relying on Horizon’s built-in `manage.py` is the right approach here.",
+      "revId": "ade1e075adbb2c3c09c49c1c7c6453c4793e6c23",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
