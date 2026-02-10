@@ -16,6 +16,23 @@
       "message": "doc job also hitting similar issue in the patch so that still need to be handled",
       "revId": "7c450d5990d97e14a20159e9e2df9fd7b2e9c2d1",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3fe56bfe_5aa5182f",
+        "filename": "tox.ini",
+        "patchSetId": 1
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 17685
+      },
+      "writtenOn": "2026-02-10T10:43:11Z",
+      "side": 1,
+      "message": "`setuptools\u003d\u003d81.0.0`\n\nI\u0027ve tried a couple of workarounds and this is that worked for me ^^^ adding `setuptools\u003d\u003d81.0.0` here in deps of docs target explicitly. :/\nadding it as [tox]requires does not help as with pbr we usually pull latest setuptools as well.\n\nother option would be to grant an exception this time and bump `pbr` version to the latest on stable branches as well in `openstack/requirements` repository.",
+      "revId": "7c450d5990d97e14a20159e9e2df9fd7b2e9c2d1",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
