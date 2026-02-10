@@ -16,6 +16,24 @@
       "message": "Looks good to me.\n\nThis patch correctly fixes the failure caused by the missing `django-admin` command. With recent versions of `setuptools`, the `django-admin` script is no longer generated, so relying on Horizon’s built-in `manage.py` is the right approach here.",
       "revId": "ade1e075adbb2c3c09c49c1c7c6453c4793e6c23",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ff4c3467_55413c4e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 15334
+      },
+      "writtenOn": "2026-02-10T15:18:21Z",
+      "side": 1,
+      "message": "I suspect because this shouldn\u0027t be necessary and is only masking another issue. `django-admin` is [provided by django, not horizon](https://docs.djangoproject.com/en/6.0/ref/django-admin/). The ultimate issue here is the `pkg_resources` issue.",
+      "parentUuid": "35763e6a_9469e0ba",
+      "revId": "ade1e075adbb2c3c09c49c1c7c6453c4793e6c23",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
