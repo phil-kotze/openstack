@@ -84,6 +84,23 @@
       "message": "grr there is another dep failing\n```\nExtension error:\nCould not import extension openstackdocstheme (exception: No module named \u0027pkg_resources\u0027)\n```",
       "revId": "84c7dd2354c51f1a72bd3e19633cc313638b87f1",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c1aa675d_e2db5f34",
+        "filename": "tox.ini",
+        "patchSetId": 1
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 17685
+      },
+      "writtenOn": "2026-02-10T11:14:30Z",
+      "side": 1,
+      "message": "`setuptools\u003d\u003d81.0.0`\n\nI\u0027ve tried a couple of workarounds and this is that worked for me ^^^ adding `setuptools\u003d\u003d81.0.0` here in deps of docs target explicitly. :/\nadding it as [tox]requires does not help as with pbr we usually pull latest setuptools as well.\n\nother option would be to grant an exception this time and bump `pbr` version to the latest on stable branches as well in `openstack/requirements` repository.\n\nhere is my patch for that:\n\nhttps://review.opendev.org/c/openstack/requirements/+/976227",
+      "revId": "84c7dd2354c51f1a72bd3e19633cc313638b87f1",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
