@@ -101,6 +101,24 @@
       "message": "`setuptools\u003d\u003d81.0.0`\n\nI\u0027ve tried a couple of workarounds and this is that worked for me ^^^ adding `setuptools\u003d\u003d81.0.0` here in deps of docs target explicitly. :/\nadding it as [tox]requires does not help as with pbr we usually pull latest setuptools as well.\n\nother option would be to grant an exception this time and bump `pbr` version to the latest on stable branches as well in `openstack/requirements` repository.\n\nhere is my patch for that:\n\nhttps://review.opendev.org/c/openstack/requirements/+/976227",
       "revId": "84c7dd2354c51f1a72bd3e19633cc313638b87f1",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "129aab5a_77f21bde",
+        "filename": "tox.ini",
+        "patchSetId": 1
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2026-02-10T15:10:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c1aa675d_e2db5f34",
+      "revId": "84c7dd2354c51f1a72bd3e19633cc313638b87f1",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
