@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d32c3910_fe8fcc69",
+        "filename": "tox.ini",
+        "patchSetId": 5
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2026-02-10T15:11:20Z",
+      "side": 1,
+      "message": "setuptools\u003c82.0.0\n\nbut this will also work",
+      "revId": "014ff26116a2b080691340aa0f0023152657cc6c",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
