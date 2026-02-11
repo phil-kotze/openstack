@@ -34,6 +34,23 @@
       "parentUuid": "35763e6a_9469e0ba",
       "revId": "ade1e075adbb2c3c09c49c1c7c6453c4793e6c23",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "054f2749_f7c29801",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31245
+      },
+      "writtenOn": "2026-02-11T11:07:02Z",
+      "side": 1,
+      "message": "I agree that `django-admin` is provided by Django and there may be a packaging issue behind this.\n\nThat said, devstack does not really need to depend on a console script being present on PATH. Using `$PYTHON $HORIZON_DIR/manage.py` keeps us in the correct venv and makes the execution path more robust and explicit.",
+      "revId": "ade1e075adbb2c3c09c49c1c7c6453c4793e6c23",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
