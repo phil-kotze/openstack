@@ -77,7 +77,8 @@ if ! isset ENABLED_SERVICES ; then
     # Neutron
     ENABLED_SERVICES+=,q-svc,q-ovn-agent
     # Dashboard
-    ENABLED_SERVICES+=,horizon
+    # TODO(frickler): enable again once setuptools issue is fixed
+    # ENABLED_SERVICES+=,horizon
     # Additional services
     ENABLED_SERVICES+=,rabbit,tempest,mysql,etcd3,dstat
 fi
