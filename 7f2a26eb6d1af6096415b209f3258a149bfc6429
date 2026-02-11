@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9c0d949e_efc276c7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 9816
+      },
+      "writtenOn": "2026-02-11T14:24:33Z",
+      "side": 1,
+      "message": "I\u0027ve removed the reference to the bug because this does not resolve the problem actually, but seeing manage.py is already used I think this is still a valid simplification.",
+      "revId": "7f2a26eb6d1af6096415b209f3258a149bfc6429",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
