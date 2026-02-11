@@ -53,6 +53,23 @@
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "546ec5ec_c810972f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 15334
+      },
+      "writtenOn": "2026-02-11T16:56:03Z",
+      "side": 1,
+      "message": "I have fixes for the horizon issue that are working there way through the gate now. Given the questions on how much this will help and the potential impact, I suggest we hold off doing this until we have no other choice.\n\nhttps://review.opendev.org/q/topic:%22remove-pkg_resources%22+project:%22%5Eopenstack/xstatic-.*%22",
+      "revId": "dc03d3dab92c2d0dee3306dc86debd428ec8174d",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "5f6200de_1f5a67c6",
