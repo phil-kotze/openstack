@@ -35,6 +35,24 @@
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9ffa4351_5fc7efa9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2026-02-11T16:26:10Z",
+      "side": 1,
+      "message": "its disabled in the base job already as i noted on irc we need to disable it in tempest-full-py3 in the tempest repo.\n\nhttps://github.com/openstack/tempest/blob/master/zuul.d/integrated-gate.yaml#L104\n\nthen we can proceed with this chagne for local useage if we desire.\n\nonce the tempest job is updated our plathform jobs which inherit form it shoudl starte passing",
+      "parentUuid": "1818f3c7_36344af8",
+      "revId": "dc03d3dab92c2d0dee3306dc86debd428ec8174d",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "5f6200de_1f5a67c6",
