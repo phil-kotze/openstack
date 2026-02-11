@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5f6200de_1f5a67c6",
+        "filename": "stackrc",
+        "patchSetId": 1
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 15334
+      },
+      "writtenOn": "2026-02-11T12:18:27Z",
+      "side": 1,
+      "message": "@smooney@redhat.com noted on IRC that this is disabled by default in the zuul jobs so I don\u0027t know how much this will help\n\nhttps://github.com/openstack/devstack/blob/6090462a38396c12379eefeec711f2140ac700a5/.zuul.yaml#L723",
+      "revId": "dc03d3dab92c2d0dee3306dc86debd428ec8174d",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
