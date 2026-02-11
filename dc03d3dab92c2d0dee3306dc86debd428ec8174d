@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "70b0f06a_4721f1a1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2026-02-11T12:23:21Z",
+      "side": 1,
+      "message": "im not entirly sure this is requried but im ok with is untile horizon figure out the xstatic mess.",
+      "revId": "dc03d3dab92c2d0dee3306dc86debd428ec8174d",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "5f6200de_1f5a67c6",
@@ -14,6 +31,24 @@
       "writtenOn": "2026-02-11T12:18:27Z",
       "side": 1,
       "message": "@smooney@redhat.com noted on IRC that this is disabled by default in the zuul jobs so I don\u0027t know how much this will help\n\nhttps://github.com/openstack/devstack/blob/6090462a38396c12379eefeec711f2140ac700a5/.zuul.yaml#L723",
+      "revId": "dc03d3dab92c2d0dee3306dc86debd428ec8174d",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a070ef78_8d116ea6",
+        "filename": "stackrc",
+        "patchSetId": 1
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2026-02-11T12:23:21Z",
+      "side": 1,
+      "message": "ya it will help with local development but you can just disbale it locally too in local.conf\n\ni think this is ok to proceed with as a temporary solution\nfor anyoen deploying locally to just improve the ux.",
+      "parentUuid": "5f6200de_1f5a67c6",
       "revId": "dc03d3dab92c2d0dee3306dc86debd428ec8174d",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
