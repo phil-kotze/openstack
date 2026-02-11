@@ -34,6 +34,23 @@
       "parentUuid": "9c0d949e_efc276c7",
       "revId": "7f2a26eb6d1af6096415b209f3258a149bfc6429",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "beeed076_b0874ad1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13252
+      },
+      "writtenOn": "2026-02-11T15:45:54Z",
+      "side": 1,
+      "message": "```\n+ lib/horizon:init_horizon:158             :   /opt/stack/data/venv/bin/python3 /opt/stack/horizon/manage.py collectstatic --noinput\nTraceback (most recent call last):\n  File \"/opt/stack/horizon/manage.py\", line 18, in \u003cmodule\u003e\n    from django.core.management import execute_from_command_line\nModuleNotFoundError: No module named \u0027django\u0027\n```",
+      "revId": "7f2a26eb6d1af6096415b209f3258a149bfc6429",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
