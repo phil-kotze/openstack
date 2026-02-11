@@ -51,6 +51,24 @@
       "message": "```\n+ lib/horizon:init_horizon:158             :   /opt/stack/data/venv/bin/python3 /opt/stack/horizon/manage.py collectstatic --noinput\nTraceback (most recent call last):\n  File \"/opt/stack/horizon/manage.py\", line 18, in \u003cmodule\u003e\n    from django.core.management import execute_from_command_line\nModuleNotFoundError: No module named \u0027django\u0027\n```",
       "revId": "7f2a26eb6d1af6096415b209f3258a149bfc6429",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c3aaf55e_6df09814",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 9816
+      },
+      "writtenOn": "2026-02-11T16:04:22Z",
+      "side": 1,
+      "message": "This is still broken now until the xstatic packages are fixed. Interestingly the failure during installation of horizon is not caught and devstack reaches this point and crashes here due to django not installed.",
+      "parentUuid": "beeed076_b0874ad1",
+      "revId": "7f2a26eb6d1af6096415b209f3258a149bfc6429",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
