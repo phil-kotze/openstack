@@ -18,6 +18,23 @@
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1818f3c7_36344af8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 9816
+      },
+      "writtenOn": "2026-02-11T16:05:42Z",
+      "side": 1,
+      "message": "I guess we should update the base job definition, rather than that stackrc, because the enabled services are defined there.",
+      "revId": "dc03d3dab92c2d0dee3306dc86debd428ec8174d",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "5f6200de_1f5a67c6",
