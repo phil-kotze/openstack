@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "26ac5147_263d9522",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2026-02-12T19:32:14Z",
+      "side": 1,
+      "message": "recheck the jammy failures are unrelated\nthe bookworm job passed https://78a56d3383964b9a61ff-8075c89a724b2b68e4da309a54349f49.ssl.cf1.rackcdn.com/openstack/ad7162cc6f24405e866165a98cfa25e3/testr_results.html\n\nqemu and libivrt also used backports so the patch is working \n\nhttps://zuul.opendev.org/t/openstack/build/ad7162cc6f24405e866165a98cfa25e3/log/controller/logs/dpkg-l.txt#665\n\nhttps://zuul.opendev.org/t/openstack/build/ad7162cc6f24405e866165a98cfa25e3/log/controller/logs/dpkg-l.txt#495\n\nhttps://zuul.opendev.org/t/openstack/build/ad7162cc6f24405e866165a98cfa25e3/log/controller/logs/devstacklog.txt#7486-7654",
+      "revId": "c0f6cb5eb27ed3ab0d4d882f62a3ea5283bd71a0",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
