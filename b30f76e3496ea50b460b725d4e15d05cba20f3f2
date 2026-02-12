@@ -101,6 +101,23 @@
       "message": "openstacksdk-functional-devstack is broken due to neutron API change",
       "revId": "b30f76e3496ea50b460b725d4e15d05cba20f3f2",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3cef0331_5606330c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2026-02-12T03:53:31Z",
+      "side": 1,
+      "message": "recheck tempest job is green now https://review.opendev.org/c/openstack/tempest/+/976501",
+      "revId": "b30f76e3496ea50b460b725d4e15d05cba20f3f2",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
