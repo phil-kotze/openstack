@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "af17d2d6_9cff5f00",
+        "filename": "lib/nova_plugins/functions-libvirt",
+        "patchSetId": 3
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2026-02-12T15:55:00Z",
+      "side": 1,
+      "message": "this is non local logic i tshoudl work but it better if i just do sudo apt-get update here",
+      "revId": "47f415552aaba8e073c00b7c45119fc7f396a29f",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
