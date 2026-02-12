@@ -118,6 +118,23 @@
       "message": "recheck tempest job is green now https://review.opendev.org/c/openstack/tempest/+/976501",
       "revId": "b30f76e3496ea50b460b725d4e15d05cba20f3f2",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "497cd36d_7f5df76a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2026-02-12T18:06:52Z",
+      "side": 1,
+      "message": "recheck test timeout in jammy job",
+      "revId": "b30f76e3496ea50b460b725d4e15d05cba20f3f2",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
