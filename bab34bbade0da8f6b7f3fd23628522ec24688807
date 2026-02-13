@@ -119,6 +119,24 @@
       "parentUuid": "a11c88f5_17a120e6",
       "revId": "bab34bbade0da8f6b7f3fd23628522ec24688807",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dec93206_d8bf00ca",
+        "filename": "lib/swift",
+        "patchSetId": 2
+      },
+      "lineNbr": 722,
+      "author": {
+        "id": 6968
+      },
+      "writtenOn": "2026-02-13T16:09:15Z",
+      "side": 1,
+      "message": "Yes, this is basically a hack - but given that the ring content would be exactly the same (except for the embedded name) using the same input device and random seed , this is fine to use.",
+      "parentUuid": "5650d336_ea9fa289",
+      "revId": "bab34bbade0da8f6b7f3fd23628522ec24688807",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
