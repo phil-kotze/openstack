@@ -104,6 +104,23 @@
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a09460b0_7f33c39a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13252
+      },
+      "writtenOn": "2026-02-13T07:19:05Z",
+      "side": 1,
+      "message": "recheck jammy failure seems unrelated\nI think I\u0027d like to proceed with this even when horizon gets fixed, with skyline being an alternative, I would say running horizon by default might no longer be appropriate. jobs that want to test horizon should better enable it explicitly",
+      "revId": "dc03d3dab92c2d0dee3306dc86debd428ec8174d",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "5f6200de_1f5a67c6",
