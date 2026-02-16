@@ -105,6 +105,24 @@
       "parentUuid": "9aea2ee9_26228f75",
       "revId": "58e156c2cd144283e8aea6432a9468cdaefc3972",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d897c2b2_60d6c82d",
+        "filename": "inc/python",
+        "patchSetId": 1
+      },
+      "lineNbr": 214,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2026-02-16T15:51:43Z",
+      "side": 1,
+      "message": "ceilometn depens on gnochi client rather then gnochi\n\ngnocchi its self was fixed in \n\nhttps://github.com/gnocchixyz/gnocchi/commit/7c90f348d7aba9155e50da4886f93c45c8d9f381\n\n\nwhich you could check the version of with \nimportlib.metadata.version(\u0027gnocchi\u0027)\nhowever that is not correct for cepimter to do as it cant assume gnoich is installed on teh same host\n\nwgucg us why i was suggesting you check only the clinet version since that is the only thing you can directly depend on.\n\nhttps://github.com/gnocchixyz/gnocchi/releases/tag/4.7.0 fixed setup tools comaptiably by removing the pkg_resouces dependcy \n\nthat was relest in august prior to the 2025.2 release but close enough that it make ssens that you may not have swapped testing ot usign it.",
+      "parentUuid": "d4847d25_81c3043f",
+      "revId": "58e156c2cd144283e8aea6432a9468cdaefc3972",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
