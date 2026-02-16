@@ -87,6 +87,24 @@
       "parentUuid": "9aea2ee9_26228f75",
       "revId": "58e156c2cd144283e8aea6432a9468cdaefc3972",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d4847d25_81c3043f",
+        "filename": "inc/python",
+        "patchSetId": 1
+      },
+      "lineNbr": 214,
+      "author": {
+        "id": 34975
+      },
+      "writtenOn": "2026-02-16T15:44:54Z",
+      "side": 1,
+      "message": "I think you\u0027re looking at the wrong repo. Gnocchi is here https://github.com/gnocchixyz/gnocchi and the newest I see is 4.7.0\n\nstable/2025.1 should use gnocchi stable/4.6 https://github.com/openstack/telemetry-tempest-plugin/blob/master/.zuul.yaml#L82",
+      "parentUuid": "9aea2ee9_26228f75",
+      "revId": "58e156c2cd144283e8aea6432a9468cdaefc3972",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
