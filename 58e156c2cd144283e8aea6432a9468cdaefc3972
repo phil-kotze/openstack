@@ -177,6 +177,24 @@
       "parentUuid": "9d1420a9_a7d6b0c7",
       "revId": "58e156c2cd144283e8aea6432a9468cdaefc3972",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3a024471_14730640",
+        "filename": "inc/python",
+        "patchSetId": 1
+      },
+      "lineNbr": 214,
+      "author": {
+        "id": 36393
+      },
+      "writtenOn": "2026-02-16T19:08:41Z",
+      "side": 1,
+      "message": "Ceilometer is hitting Gnocchi\u0027s REST API to get the server version. The value fgor the server version returned by `gnocchi_client.build.get()` is based on the package version, which in this case is `0.0.0` due to `--no-build-isolation` being used.",
+      "parentUuid": "9992276b_16a97b02",
+      "revId": "58e156c2cd144283e8aea6432a9468cdaefc3972",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
