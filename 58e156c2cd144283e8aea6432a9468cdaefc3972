@@ -35,6 +35,23 @@
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "de4ed38b_ba14b7e4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 34975
+      },
+      "writtenOn": "2026-02-16T22:10:28Z",
+      "side": 1,
+      "message": "Raising the review priority since this is blocking the telemetry gate and we\u0027re starting to have quite a few changes potentially ready to merge.",
+      "revId": "58e156c2cd144283e8aea6432a9468cdaefc3972",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "08b95e85_a5c368bc",
@@ -228,6 +245,24 @@
       "side": 1,
       "message": "yep but that shoudl not chagne so that a packaging bug in gnochii\nwe that said we can work aroudn it for now\n\nas noted above disabling build isolation is a temproy meesure until all our deps are update to not break with setuptool 82 or the pgk resouces issue is genreally fixed\n\ngnochii 4.6 still has a hard depency on pkg_resouces \n\nhttps://github.com/gnocchixyz/gnocchi/blob/stable/4.6/gnocchi/__init__.py#L18\nso it is not installbale with setuptools 82.\n\nso it woudl fail to install and build on stable if it was not being pinned\n\n\nbuild isolation unpins it but they seam to have goten lucky as its only a runtime dep not a built time dep or itfaile with build isolation enabled\n\nmost project either dpened on it at both runtime and build tiem or not at all.",
       "parentUuid": "3a024471_14730640",
+      "revId": "58e156c2cd144283e8aea6432a9468cdaefc3972",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3a61d762_6a43c11a",
+        "filename": "inc/python",
+        "patchSetId": 1
+      },
+      "lineNbr": 214,
+      "author": {
+        "id": 34975
+      },
+      "writtenOn": "2026-02-16T22:10:28Z",
+      "side": 1,
+      "message": "Thank you for taking a look at this so fast @smooney@redhat.com",
+      "parentUuid": "89a37c83_5a11de3f",
       "revId": "58e156c2cd144283e8aea6432a9468cdaefc3972",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
