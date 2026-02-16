@@ -69,6 +69,23 @@
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3d509210_eda76b59",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2026-02-16T11:36:56Z",
+      "side": 1,
+      "message": "once https://review.opendev.org/c/openstack/devstack/+/976893 land that will remove the failing jammy job and we can recheck this",
+      "revId": "4c1a4f49d71d55f5339d8ad9a36a98463ae7011f",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4c60bbaa_9c485c34",
