@@ -159,6 +159,24 @@
       "parentUuid": "3338eb89_1ca604c8",
       "revId": "58e156c2cd144283e8aea6432a9468cdaefc3972",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9992276b_16a97b02",
+        "filename": "inc/python",
+        "patchSetId": 1
+      },
+      "lineNbr": 214,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2026-02-16T17:02:16Z",
+      "side": 1,
+      "message": "this honestly sound like a ceilometer or gnocci bug to me but if other are ok with it we can proably proceed witht eh workaorund\n\n\nthe ceilometer code shoudl really be hittign ghooics rest api to get the version which shoudl not depend on the way the package is installed",
+      "parentUuid": "9d1420a9_a7d6b0c7",
+      "revId": "58e156c2cd144283e8aea6432a9468cdaefc3972",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
