@@ -33,6 +33,24 @@
       "message": "disablinbg build isoloation is intened to be temporay so maybe this is fine\nbut we want to reenable it once we have properly pinned setuptools or otherwise resolve the pkg_resouces problems.\n\nsince gnochi installation is not part of core devstack i was hopign we could avoid modifying devstack for it but perhaps we need to have a flag for this that you can set ot false in your jobs.",
       "revId": "58e156c2cd144283e8aea6432a9468cdaefc3972",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ccd3aa38_3f28cc8f",
+        "filename": "inc/python",
+        "patchSetId": 1
+      },
+      "lineNbr": 214,
+      "author": {
+        "id": 34975
+      },
+      "writtenOn": "2026-02-16T15:37:10Z",
+      "side": 1,
+      "message": "I didn\u0027t see a way to influence this from the devstack plugin except for maybe reimplementing the pip_install, which seems like an overkill. Which is why I added the condition.",
+      "parentUuid": "08b95e85_a5c368bc",
+      "revId": "58e156c2cd144283e8aea6432a9468cdaefc3972",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
