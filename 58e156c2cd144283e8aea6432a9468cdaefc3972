@@ -141,6 +141,24 @@
       "parentUuid": "d897c2b2_60d6c82d",
       "revId": "58e156c2cd144283e8aea6432a9468cdaefc3972",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9d1420a9_a7d6b0c7",
+        "filename": "inc/python",
+        "patchSetId": 1
+      },
+      "lineNbr": 214,
+      "author": {
+        "id": 34975
+      },
+      "writtenOn": "2026-02-16T16:33:03Z",
+      "side": 1,
+      "message": "btw, the same (version 0.0.0) happens if I try to install Gnocchi with `--no-build-isolation` from master",
+      "parentUuid": "3338eb89_1ca604c8",
+      "revId": "58e156c2cd144283e8aea6432a9468cdaefc3972",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
