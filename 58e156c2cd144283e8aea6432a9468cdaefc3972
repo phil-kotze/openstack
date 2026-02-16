@@ -123,6 +123,24 @@
       "parentUuid": "d4847d25_81c3043f",
       "revId": "58e156c2cd144283e8aea6432a9468cdaefc3972",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3338eb89_1ca604c8",
+        "filename": "inc/python",
+        "patchSetId": 1
+      },
+      "lineNbr": 214,
+      "author": {
+        "id": 34975
+      },
+      "writtenOn": "2026-02-16T16:14:26Z",
+      "side": 1,
+      "message": "The problem is not with pkg_resources.\n\nOur tempest tests are relying on gnocchi actually being deployed and working. So just satisfying a gnocchiclient dependency isn\u0027t enough for CI to pass.\n\nThe issue here is, as far as I see, if `-no-build-isolation` is used when installing gnocchi, it installs as version 0.0.0 for some reason (I honestly have no clue why). And this version is then visible in the gnocchi API responses.\n\nCeilometer actually checks the gnocchi version in its code and requires at least 4.2.0 (0.0.0 obviously doesn\u0027t pass that check).\n\nYou can see that ceilometer\u0027s grenade job was failing ever since the setuptools pin was merged https://zuul.opendev.org/t/openstack/builds?job_name\u003dgrenade-ceilometer\u0026project\u003dopenstack/ceilometer\n\nBut it passes when using Depends-On on this patch here: https://zuul.opendev.org/t/openstack/build/3c66b4240d3b467685e4fca6446d4b08",
+      "parentUuid": "d897c2b2_60d6c82d",
+      "revId": "58e156c2cd144283e8aea6432a9468cdaefc3972",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
