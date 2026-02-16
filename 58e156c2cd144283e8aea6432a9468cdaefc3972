@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1018cff6_3dfb98a5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2026-02-16T15:22:39Z",
+      "side": 1,
+      "message": "this shoudl really be done in the relevent plugin rather then in devstck.\nis there a reason you didnt do it in in \n\nhttps://github.com/openstack/ceilometer/blob/20756c9bd8ccb5e25c61e68769d04d4913725128/devstack/plugin.sh#L139-L146",
+      "revId": "58e156c2cd144283e8aea6432a9468cdaefc3972",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
