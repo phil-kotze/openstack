@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "37844d7e_3df64dbc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2026-02-16T20:26:42Z",
+      "side": 1,
+      "message": "recheck sdk job failing for server state transition and failure not related, lgtm",
+      "revId": "f7ed180fd6d46a47c813b3380e8e1c9cc7af8f93",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
