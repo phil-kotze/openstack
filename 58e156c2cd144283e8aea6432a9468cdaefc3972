@@ -51,6 +51,24 @@
       "parentUuid": "08b95e85_a5c368bc",
       "revId": "58e156c2cd144283e8aea6432a9468cdaefc3972",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9aea2ee9_26228f75",
+        "filename": "inc/python",
+        "patchSetId": 1
+      },
+      "lineNbr": 214,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2026-02-16T15:37:37Z",
+      "side": 1,
+      "message": "so in gnoicchi 7.2.0 they removed the usage of pkg_resocues and that was merged in 2024 \n\nhttps://github.com/gnocchixyz/python-gnocchiclient/commit/0f386b689fb0a116f9d8c2ed72983e9f01fbc5a5\n\nso we shoudl have been using that version in stable/2025.1\n\nbut the job looks liek its using a very old version \n\nhttps://zuul.opendev.org/t/openstack/build/f090761b56e14b07b1a3b230c5d94d26/log/job-output.txt#31130-31159\n4.2.0\n\nwhy is that?",
+      "parentUuid": "08b95e85_a5c368bc",
+      "revId": "58e156c2cd144283e8aea6432a9468cdaefc3972",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
