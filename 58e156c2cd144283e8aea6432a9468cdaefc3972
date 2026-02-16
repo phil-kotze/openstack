@@ -69,6 +69,24 @@
       "parentUuid": "08b95e85_a5c368bc",
       "revId": "58e156c2cd144283e8aea6432a9468cdaefc3972",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a04d7ad0_6e9d6d59",
+        "filename": "inc/python",
+        "patchSetId": 1
+      },
+      "lineNbr": 214,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2026-02-16T15:44:23Z",
+      "side": 1,
+      "message": "note \n2025.1 allowed 7.1.0\n2025.2 allows 7.2.0\n\nhttps://github.com/openstack/requirements/blob/stable/2025.1/upper-constraints.txt#L143\nhttps://github.com/openstack/requirements/blob/stable/2025.2/upper-constraints.txt#L139\n\nthe 4.2.0 is proably coming form here\n\nhttps://github.com/openstack/ceilometer/blob/master/ceilometer/gnocchi_client.py#L281\n\n\nbut i suspect the real fix woudl be to update \n\nhttps://github.com/openstack/ceilometer/blob/master/ceilometer/gnocchi_client.py#L287\n\nto use importlib.metadata.version(\u0027gnocchiclient\u0027) and backport that instead\nor \nhttps://github.com/gnocchixyz/python-gnocchiclient/blob/master/gnocchiclient/v1/client.py#L67\nhttps://github.com/gnocchixyz/python-gnocchiclient/blob/03a0e6ea052d8717b444e41dbbeca5e82b013fa3/gnocchiclient/v1/build.py#L19",
+      "parentUuid": "9aea2ee9_26228f75",
+      "revId": "58e156c2cd144283e8aea6432a9468cdaefc3972",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
