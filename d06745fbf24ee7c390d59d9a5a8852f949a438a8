@@ -33,6 +33,23 @@
       "message": "lgtm, will +w once stable/2024.2 change merge https://review.opendev.org/c/openstack/devstack/+/976989",
       "revId": "d06745fbf24ee7c390d59d9a5a8852f949a438a8",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "708377e9_afbeeaf1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2026-02-17T19:44:36Z",
+      "side": 1,
+      "message": "recheck stable/2024.2 fix is merged",
+      "revId": "d06745fbf24ee7c390d59d9a5a8852f949a438a8",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
