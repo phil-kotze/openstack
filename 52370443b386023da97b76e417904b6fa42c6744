@@ -20,6 +20,24 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "4857512f_db1e28f1",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 13252
+      },
+      "writtenOn": "2026-02-17T13:22:03Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "4b2aae72_7b674d16",
+      "revId": "52370443b386023da97b76e417904b6fa42c6744",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "07ac4514_e59901f7",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 1
@@ -72,6 +90,30 @@
       "side": 1,
       "message": "this i think shoudl alos be before the -c \nbut yes either `\u003c82.0.0`  \nas in the orginal fix https://review.opendev.org/c/openstack/devstack/+/976106/3/tox.ini#41\nhttps://review.opendev.org/c/openstack/devstack/+/976105/6/tox.ini#41\nor `\u003c\u003d81` or be exipclit and set it to `81.0.0`\nwe noticed the off by 1 error in the pat ches after the 2024.2 version merged \nhttps://review.opendev.org/c/openstack/devstack/+/976107\nwith that said if this passes ci then i think this is fine",
       "parentUuid": "e7dd780a_4a4ed0fc",
+      "range": {
+        "startLine": 40,
+        "startChar": 12,
+        "endLine": 40,
+        "endChar": 15
+      },
+      "revId": "52370443b386023da97b76e417904b6fa42c6744",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3b5c1e26_a0111755",
+        "filename": "tox.ini",
+        "patchSetId": 1
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 13252
+      },
+      "writtenOn": "2026-02-17T13:22:03Z",
+      "side": 1,
+      "message": "we have \u003c81 in https://opendev.org/openstack/devstack/commit/24345ce5792b48fba9db15c4c773c2f75ee598a7 so I opted to be consistent with that",
+      "parentUuid": "7e7bcbf6_992fb9e2",
       "range": {
         "startLine": 40,
         "startChar": 12,
