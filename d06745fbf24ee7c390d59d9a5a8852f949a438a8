@@ -67,6 +67,24 @@
       "message": "ah, yes, too bad zuul always only lists the first issue, not all of them. I\u0027ll go cherry-picking https://review.opendev.org/c/openstack/devstack/+/976989",
       "revId": "d06745fbf24ee7c390d59d9a5a8852f949a438a8",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a34afbc8_6487b45a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2026-02-17T19:53:38Z",
+      "side": 1,
+      "message": "yeah. I think it is in 2025.2 also",
+      "parentUuid": "534e7e91_bef11804",
+      "revId": "d06745fbf24ee7c390d59d9a5a8852f949a438a8",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
