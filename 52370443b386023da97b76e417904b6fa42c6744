@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "07ac4514_e59901f7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2026-02-17T12:48:14Z",
+      "side": 1,
+      "message": "+1 for now let see if ci is ok with this",
+      "revId": "52370443b386023da97b76e417904b6fa42c6744",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e7dd780a_4a4ed0fc",
@@ -14,6 +31,30 @@
       "writtenOn": "2026-02-17T12:11:40Z",
       "side": 1,
       "message": "\u003c82 may be?",
+      "range": {
+        "startLine": 40,
+        "startChar": 12,
+        "endLine": 40,
+        "endChar": 15
+      },
+      "revId": "52370443b386023da97b76e417904b6fa42c6744",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7e7bcbf6_992fb9e2",
+        "filename": "tox.ini",
+        "patchSetId": 1
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2026-02-17T12:48:14Z",
+      "side": 1,
+      "message": "this i think shoudl alos be before the -c \nbut yes either `\u003c82.0.0`  \nas in the orginal fix https://review.opendev.org/c/openstack/devstack/+/976106/3/tox.ini#41\nhttps://review.opendev.org/c/openstack/devstack/+/976105/6/tox.ini#41\nor `\u003c\u003d81` or be exipclit and set it to `81.0.0`\nwe noticed the off by 1 error in the pat ches after the 2024.2 version merged \nhttps://review.opendev.org/c/openstack/devstack/+/976107\nwith that said if this passes ci then i think this is fine",
+      "parentUuid": "e7dd780a_4a4ed0fc",
       "range": {
         "startLine": 40,
         "startChar": 12,
