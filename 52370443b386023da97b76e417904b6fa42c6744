@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "4b2aae72_7b674d16",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2026-02-17T12:49:39Z",
+      "side": 1,
+      "message": "because of grende i think we had to merge these in reverse order and i belive we merge the 2024.2 version before the review comment on 2025.2 were adressed.\nthat partly why this was missed",
+      "revId": "52370443b386023da97b76e417904b6fa42c6744",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "07ac4514_e59901f7",
