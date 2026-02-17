@@ -1,0 +1,12 @@
+Verified+2: Zuul
+Code-Review-1: Software Factory CI <softwarefactory-operations-team@redhat.com>
+Workflow+1: Ghanshyam Maan <gmaan.os14@gmail.com>
+Code-Review+2: sean mooney <smooney@redhat.com>
+Review-Priority+1: Ghanshyam Maan <gmaan.os14@gmail.com>
+Code-Review+2: Ghanshyam Maan <gmaan.os14@gmail.com>
+Submitted-by: Zuul
+Submitted-at: Tue, 17 Feb 2026 19:43:18 +0000
+Reviewed-on: https://review.opendev.org/c/openstack/devstack/+/976989
+Comments-Total: 5
+Project: openstack/devstack
+Branch: refs/heads/stable/2024.2
