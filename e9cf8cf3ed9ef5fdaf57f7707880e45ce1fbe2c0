@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9c9018ee_7f42fafd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13252
+      },
+      "writtenOn": "2026-02-18T09:03:42Z",
+      "side": 1,
+      "message": "all changes look sane to me, thanks @abhishekbongale@outlook.com for fixing the proposal job",
+      "revId": "e9cf8cf3ed9ef5fdaf57f7707880e45ce1fbe2c0",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8c3a961c_ba456a70",
+        "filename": "doc/source/plugin-registry.rst",
+        "patchSetId": 2
+      },
+      "lineNbr": 112,
+      "author": {
+        "id": 13252
+      },
+      "writtenOn": "2026-02-18T09:03:42Z",
+      "side": 1,
+      "message": "I have no idea what changed since https://review.opendev.org/c/openstack/devstack/+/951221 deleted this, the repo hasn\u0027t been updated in many years. anyway, re-adding seems fine",
+      "revId": "e9cf8cf3ed9ef5fdaf57f7707880e45ce1fbe2c0",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}

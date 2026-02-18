@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2b311be5_fea86592",
+        "filename": "doc/source/plugin-registry.rst",
+        "patchSetId": 2
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 13252
+      },
+      "writtenOn": "2026-02-18T09:03:42Z",
+      "side": 0,
+      "message": "repo was retired",
+      "revId": "cc82266a57c97910ef26305f92ea51d358eb015c",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "12912d14_31cb1b2b",
+        "filename": "doc/source/plugin-registry.rst",
+        "patchSetId": 2
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 13252
+      },
+      "writtenOn": "2026-02-18T09:03:42Z",
+      "side": 0,
+      "message": "project was retired",
+      "revId": "cc82266a57c97910ef26305f92ea51d358eb015c",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a62a1743_1cde4016",
+        "filename": "doc/source/plugin-registry.rst",
+        "patchSetId": 2
+      },
+      "lineNbr": 87,
+      "author": {
+        "id": 13252
+      },
+      "writtenOn": "2026-02-18T09:03:42Z",
+      "side": 0,
+      "message": "repo was retired",
+      "revId": "cc82266a57c97910ef26305f92ea51d358eb015c",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
