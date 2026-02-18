@@ -123,6 +123,23 @@
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b62029c8_5499fb6e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2026-02-18T14:36:08Z",
+      "side": 1,
+      "message": "https://storage.gra.cloud.ovh.net/v1/AUTH_dcaab5e32b234d56b626f72581e3644c/zuul_opendev_logs_896/openstack/896c51e03bc9428fad7abc620a761a3d/controller/logs/etc/nova/nova-cpu_conf.txt\n\nnova looks fine so lets proceed with this",
+      "revId": "fe4d1e605935c61286d9bea14c2e432a079363d6",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "2cf61ef5_207d7489",
