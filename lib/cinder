@@ -412,7 +412,7 @@ function configure_cinder {
     fi
 
     # Set glance credentials (used for location APIs)
-    configure_keystone_authtoken_middleware $CINDER_CONF glance glance
+    configure_keystoneauth $CINDER_CONF glance glance
 
     # Set nova credentials (used for os-assisted-snapshots)
     configure_keystoneauth $CINDER_CONF nova nova
