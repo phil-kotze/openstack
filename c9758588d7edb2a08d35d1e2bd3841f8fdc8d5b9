@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0b038cd3_6f903237",
+        "filename": "lib/nova_plugins/hypervisor-ironic",
+        "patchSetId": 3
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2026-02-18T14:38:40Z",
+      "side": 1,
+      "message": "this should be nova in both cases IMO but we could adress this in a followup\n\nit was using admin in this case before which is incorrect but you are not intoducing a regression in this change.",
+      "revId": "c9758588d7edb2a08d35d1e2bd3841f8fdc8d5b9",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
