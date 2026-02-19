@@ -33,6 +33,23 @@
       "message": "lgtm",
       "revId": "ffe1a5ad074d6e034404fd195908df9f1a680b3e",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bfc7eb62_10107c8c",
+        "filename": "inc/python",
+        "patchSetId": 3
+      },
+      "lineNbr": 216,
+      "author": {
+        "id": 13861
+      },
+      "writtenOn": "2026-02-19T15:33:07Z",
+      "side": 1,
+      "message": "not working for centos/rocky, pushed https://review.opendev.org/c/openstack/devstack/+/977325 which works fine now",
+      "revId": "ffe1a5ad074d6e034404fd195908df9f1a680b3e",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ],
   "submitRequirementResults": [
