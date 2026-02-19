@@ -33,6 +33,23 @@
       "message": "recheck jammy is not gone",
       "revId": "c0f6cb5eb27ed3ab0d4d882f62a3ea5283bd71a0",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b99aadc7_aa286a30",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2026-02-19T19:53:13Z",
+      "side": 1,
+      "message": "do we need still need as ceph jobs moved to trixie ?",
+      "revId": "c0f6cb5eb27ed3ab0d4d882f62a3ea5283bd71a0",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
