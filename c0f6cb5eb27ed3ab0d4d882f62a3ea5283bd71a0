@@ -67,6 +67,41 @@
       "message": "the move to trixie is fien for master but the same qemu issues are present on the stable branches as well.\n\nthe intent of this patch was to have something we can backport to stable branhces without changing the overall OS version so i think it is still useful to proceed with.",
       "revId": "c0f6cb5eb27ed3ab0d4d882f62a3ea5283bd71a0",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2d22b656_37bdf2da",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2026-02-20T20:07:59Z",
+      "side": 1,
+      "message": "i see. that make sense.",
+      "parentUuid": "56c50136_158c951c",
+      "revId": "c0f6cb5eb27ed3ab0d4d882f62a3ea5283bd71a0",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "aa3eb421_eba03454",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2026-02-20T20:07:59Z",
+      "side": 1,
+      "message": "lgtm",
+      "revId": "c0f6cb5eb27ed3ab0d4d882f62a3ea5283bd71a0",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
