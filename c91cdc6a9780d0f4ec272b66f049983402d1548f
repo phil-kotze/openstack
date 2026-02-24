@@ -20,6 +20,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "ba8a531a_2e4be6f5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 37598
+      },
+      "writtenOn": "2026-02-24T16:48:24Z",
+      "side": 1,
+      "message": "@dcu995@gmail.com hello, in RHEL 10 this problem still confirmed?",
+      "parentUuid": "f76d9156_dc4a6b4a",
+      "revId": "c91cdc6a9780d0f4ec272b66f049983402d1548f",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "d4e6b880_6fa2e0fa",
         "filename": "tools/fixup_stuff.sh",
         "patchSetId": 4
