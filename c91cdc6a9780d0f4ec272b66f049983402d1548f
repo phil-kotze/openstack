@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d4e6b880_6fa2e0fa",
+        "filename": "tools/fixup_stuff.sh",
+        "patchSetId": 4
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2026-02-24T16:30:23Z",
+      "side": 1,
+      "message": "this is incorrect.\n\nmemcache may or may not be installed on the hsot such as on compute nodes.\nits also not called anywhere in this change.",
+      "revId": "c91cdc6a9780d0f4ec272b66f049983402d1548f",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
