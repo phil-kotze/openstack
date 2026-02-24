@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f76d9156_dc4a6b4a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2026-02-24T16:33:26Z",
+      "side": 1,
+      "message": "memcahce is currently installed only on host runing keystoen and swift\nvia the files method \n\nhttps://github.com/search?q\u003drepo%3Aopenstack%2Fdevstack%20memcache\u0026type\u003dcode\n\nthe correct way to do this woudl be to mange memcahce isntalltaion properly iwth a new lib for it and enabel/start the memchad servicve peroperly liek we do for databses ectra",
+      "revId": "c91cdc6a9780d0f4ec272b66f049983402d1548f",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d4e6b880_6fa2e0fa",
