@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "45fe7b7b_5b40f108",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13252
+      },
+      "writtenOn": "2026-02-25T16:49:36Z",
+      "side": 1,
+      "message": "yes, based on git history, this seems to be very outdated. fast-approving to help gate stability. let\u0027s assume nobody actually depends on this unintended tox installation. nobody would do that, would they?",
+      "revId": "55c045539dd2e47ee34154cadd9f9e280f90d042",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
