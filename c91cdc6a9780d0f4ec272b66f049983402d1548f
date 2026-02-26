@@ -38,6 +38,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "039996d7_33e17d0c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 37632
+      },
+      "writtenOn": "2026-02-26T12:17:10Z",
+      "side": 1,
+      "message": "@smooney@redhat.com Hi, do you mean adding separate lib here for memcached? https://opendev.org/openstack/devstack/src/branch/master/lib",
+      "parentUuid": "ba8a531a_2e4be6f5",
+      "revId": "c91cdc6a9780d0f4ec272b66f049983402d1548f",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "d4e6b880_6fa2e0fa",
         "filename": "tools/fixup_stuff.sh",
         "patchSetId": 4
