@@ -121,7 +121,7 @@ function configure_horizon {
 
     local wsgi_venv_config=""
     if [[ "$GLOBAL_VENV" == "True" ]] ; then
-        wsgi_venv_config="WSGIPythonHome $DEVSTACK_VENV"
+        wsgi_venv_config="python-home=$DEVSTACK_VENV"
     fi
 
     # Configure apache to run horizon
