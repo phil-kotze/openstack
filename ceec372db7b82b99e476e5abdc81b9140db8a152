@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dede5c56_2f7f127e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 34975
+      },
+      "writtenOn": "2026-03-02T13:53:20Z",
+      "side": 1,
+      "message": "I forgot to cherry-pick the fix. We\u0027ll need this to run tests on the stable branches. Thanks Takashi.",
+      "revId": "ceec372db7b82b99e476e5abdc81b9140db8a152",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
