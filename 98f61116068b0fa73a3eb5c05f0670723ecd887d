@@ -16,6 +16,23 @@
       "message": "validated in https://review.opendev.org/c/openstack/neutron/+/978384",
       "revId": "98f61116068b0fa73a3eb5c05f0670723ecd887d",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "04eb0cf5_ee46ec51",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 10459
+      },
+      "writtenOn": "2026-03-02T14:13:25Z",
+      "side": 1,
+      "message": "uh, ok, makes totally sense",
+      "revId": "98f61116068b0fa73a3eb5c05f0670723ecd887d",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
