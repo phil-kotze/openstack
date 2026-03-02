@@ -33,6 +33,23 @@
       "message": "uh, ok, makes totally sense",
       "revId": "98f61116068b0fa73a3eb5c05f0670723ecd887d",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "34d0c914_383c1470",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2026-03-02T16:33:01Z",
+      "side": 1,
+      "message": "ok with this to control then python3 minor version",
+      "revId": "98f61116068b0fa73a3eb5c05f0670723ecd887d",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
