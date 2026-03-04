@@ -50,6 +50,23 @@
       "message": "Clean backport, already merged on 2025.2",
       "revId": "ceec372db7b82b99e476e5abdc81b9140db8a152",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2259d9e4_2774770b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13252
+      },
+      "writtenOn": "2026-03-04T19:04:23Z",
+      "side": 1,
+      "message": "recheck tempest.api.image.v2.test_images.ImportImagesTest.test_image_web_download_import timeout",
+      "revId": "ceec372db7b82b99e476e5abdc81b9140db8a152",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
