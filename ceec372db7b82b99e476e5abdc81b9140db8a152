@@ -33,6 +33,23 @@
       "message": "This is now blocking the gate on a fix to telemetry-tempest-plugin, which will be needed to unblock master for telemetry.",
       "revId": "ceec372db7b82b99e476e5abdc81b9140db8a152",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f031d238_8c4d745a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 10459
+      },
+      "writtenOn": "2026-03-04T15:46:16Z",
+      "side": 1,
+      "message": "Clean backport, already merged on 2025.2",
+      "revId": "ceec372db7b82b99e476e5abdc81b9140db8a152",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
