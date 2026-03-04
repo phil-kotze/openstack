@@ -33,6 +33,23 @@
       "message": "no i think this is ok as is\nyou previously address my feedback about doing this two parts so looks good to me",
       "revId": "03db96dc9e8c17e284e201d2350627a2ebfd4a1a",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3bf84d0d_d21e8e44",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2026-03-04T18:53:07Z",
+      "side": 1,
+      "message": "lgtm",
+      "revId": "03db96dc9e8c17e284e201d2350627a2ebfd4a1a",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
