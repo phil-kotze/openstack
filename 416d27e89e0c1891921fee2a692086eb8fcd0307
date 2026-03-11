@@ -16,6 +16,46 @@
       "message": "good catch, thx",
       "revId": "416d27e89e0c1891921fee2a692086eb8fcd0307",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f0178a4f_0d952e13",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2026-03-11T19:04:25Z",
+      "side": 1,
+      "message": "thanks for catching and fixing it",
+      "revId": "416d27e89e0c1891921fee2a692086eb8fcd0307",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3f60179e_1a3c51be",
+        "filename": "lib/nova",
+        "patchSetId": 1
+      },
+      "lineNbr": 647,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2026-03-11T19:04:25Z",
+      "side": 1,
+      "message": "I was wondering why it did not fail in original change where conf did not exist. In that case, [cinder] section in nova.conf is not filled with service user which only impact the periodic tasks and did not cause the failing tempest tests as such.\n\n[cinder] section in nova.conf before this fix:\n    [cinder]\n    cafile \u003d /opt/stack/data/ca-bundle.pem\n    os_region_name \u003d RegionOne\n\n[cinder] section in nova.conf after this fix:\n[cinder]\ncafile \u003d /opt/stack/data/ca-bundle.pem\nproject_domain_name \u003d Default\nproject_name \u003d service\nuser_domain_name \u003d Default\npassword \u003d secretservice\nusername \u003d nova\nauth_url \u003d https://10.209.33.237/identity\ninterface \u003d public\nauth_type \u003d password\nos_region_name \u003d RegionOne",
+      "range": {
+        "startLine": 647,
+        "startChar": 3,
+        "endLine": 647,
+        "endChar": 49
+      },
+      "revId": "416d27e89e0c1891921fee2a692086eb8fcd0307",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
