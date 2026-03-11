@@ -16,6 +16,23 @@
       "message": "lgtm",
       "revId": "21a925ace5b4a11b2ad95c5e227905adaa928f10",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3a6c0b9e_f265f803",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 13
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31291
+      },
+      "writtenOn": "2026-03-11T17:03:46Z",
+      "side": 1,
+      "message": "I have removed WIP from https://review.opendev.org/c/openstack/neutron/+/962188 so this devstack patch (which is a dependency for the new neutron bgp job) is ready for code review too.",
+      "revId": "21a925ace5b4a11b2ad95c5e227905adaa928f10",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
