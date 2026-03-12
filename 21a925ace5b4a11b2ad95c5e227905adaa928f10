@@ -33,6 +33,29 @@
       "message": "I have removed WIP from https://review.opendev.org/c/openstack/neutron/+/962188 so this devstack patch (which is a dependency for the new neutron bgp job) is ready for code review too.",
       "revId": "21a925ace5b4a11b2ad95c5e227905adaa928f10",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f1be0ac3_551eeff4",
+        "filename": "lib/neutron_plugins/services/l3",
+        "patchSetId": 13
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 16688
+      },
+      "writtenOn": "2026-03-12T16:19:21Z",
+      "side": 1,
+      "message": "Ok, now I see you are using it here: https://review.opendev.org/c/openstack/neutron/+/962188/75/zuul.d/tempest-multinode-bgp.yaml",
+      "range": {
+        "startLine": 97,
+        "startChar": 0,
+        "endLine": 97,
+        "endChar": 25
+      },
+      "revId": "21a925ace5b4a11b2ad95c5e227905adaa928f10",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
