@@ -37,6 +37,23 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "2d1f888a_782a12e6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 13
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 10459
+      },
+      "writtenOn": "2026-03-13T09:38:57Z",
+      "side": 1,
+      "message": "At a quick glance, it seems all the code added here is not enabled by default, so it does not change the default behavior. It should be safe to be added. As far as what the new code does, I admit I don\u0027t know that part well, but nothing looks out of order and other people with better knowledge of networking then myself have added their votes, so let\u0027s go.",
+      "revId": "21a925ace5b4a11b2ad95c5e227905adaa928f10",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "f1be0ac3_551eeff4",
         "filename": "lib/neutron_plugins/services/l3",
         "patchSetId": 13
