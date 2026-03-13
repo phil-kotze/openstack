@@ -136,6 +136,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "99f61e81_026b699d",
+        "filename": "lib/neutron",
+        "patchSetId": 13
+      },
+      "lineNbr": 430,
+      "author": {
+        "id": 16688
+      },
+      "writtenOn": "2026-03-13T21:55:44Z",
+      "side": 1,
+      "message": "That\u0027s a current issue we had now: we use both due to the partial and then reverted migration to the neutron v2 in devstack. We decided to go back to \"q-\" [1], as long as many CI jobs are still using \"q-\" prefix and we\u0027ll start migrating all services to this new naming convention.\n\n[1]https://meetings.opendev.org/meetings/neutron_drivers/2026/neutron_drivers.2026-01-16-14.01.log.html#l-14",
+      "parentUuid": "5be82d7e_8397d55d",
+      "range": {
+        "startLine": 430,
+        "startChar": 26,
+        "endLine": 430,
+        "endChar": 33
+      },
+      "revId": "21a925ace5b4a11b2ad95c5e227905adaa928f10",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "06b7db3d_765d09e6",
         "filename": "lib/neutron_plugins/ovn_agent",
         "patchSetId": 13
