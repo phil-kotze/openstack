@@ -94,6 +94,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "5be82d7e_8397d55d",
+        "filename": "lib/neutron",
+        "patchSetId": 13
+      },
+      "lineNbr": 430,
+      "author": {
+        "id": 8655
+      },
+      "writtenOn": "2026-03-13T12:06:30Z",
+      "side": 1,
+      "message": "Good point, I\u0027ll ask around - my personal preference would be the `neutron-` prefix but if we want to stick to `q-` then let\u0027s go with that.",
+      "parentUuid": "6a716c6f_d981af79",
+      "range": {
+        "startLine": 430,
+        "startChar": 26,
+        "endLine": 430,
+        "endChar": 33
+      },
+      "revId": "21a925ace5b4a11b2ad95c5e227905adaa928f10",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "06b7db3d_765d09e6",
         "filename": "lib/neutron_plugins/ovn_agent",
         "patchSetId": 13
@@ -105,6 +129,24 @@
       "writtenOn": "2026-03-13T11:52:51Z",
       "side": 1,
       "message": "why do you check this and not whether the service is enabled? can\u0027t this lead to inconsistent deployments?",
+      "revId": "21a925ace5b4a11b2ad95c5e227905adaa928f10",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "504a6cd7_198ebc32",
+        "filename": "lib/neutron_plugins/ovn_agent",
+        "patchSetId": 13
+      },
+      "lineNbr": 702,
+      "author": {
+        "id": 8655
+      },
+      "writtenOn": "2026-03-13T12:06:30Z",
+      "side": 1,
+      "message": "There are two \"drivers\" and both are named ovn-bgp - one is a service plugin for the Neutron Server side (neutron-periodic-workers service)  and one is an extension for the OVN agent (neutron-ovn-agent service). This check is for the extension and I do not think we have a function like is_service_enabled for this.",
+      "parentUuid": "06b7db3d_765d09e6",
       "revId": "21a925ace5b4a11b2ad95c5e227905adaa928f10",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     },
