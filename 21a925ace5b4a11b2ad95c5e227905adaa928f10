@@ -52,6 +52,63 @@
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     },
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "47e945c1_9fa179dd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 13
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13252
+      },
+      "writtenOn": "2026-03-13T11:52:51Z",
+      "side": 1,
+      "message": "-2 since we are in feature freeze, will unblock after branching.",
+      "revId": "21a925ace5b4a11b2ad95c5e227905adaa928f10",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6a716c6f_d981af79",
+        "filename": "lib/neutron",
+        "patchSetId": 13
+      },
+      "lineNbr": 430,
+      "author": {
+        "id": 13252
+      },
+      "writtenOn": "2026-03-13T11:52:51Z",
+      "side": 1,
+      "message": "can this be prefixed with either `neutron-` or `q-`? (or both?) (I\u0027m not sure which direction the neutron team is preferring, iirc there was some talk recently to stick to the `q-` option? but anyway it should be made clear that this is a sub-service for neutron",
+      "range": {
+        "startLine": 430,
+        "startChar": 26,
+        "endLine": 430,
+        "endChar": 33
+      },
+      "revId": "21a925ace5b4a11b2ad95c5e227905adaa928f10",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "06b7db3d_765d09e6",
+        "filename": "lib/neutron_plugins/ovn_agent",
+        "patchSetId": 13
+      },
+      "lineNbr": 702,
+      "author": {
+        "id": 13252
+      },
+      "writtenOn": "2026-03-13T11:52:51Z",
+      "side": 1,
+      "message": "why do you check this and not whether the service is enabled? can\u0027t this lead to inconsistent deployments?",
+      "revId": "21a925ace5b4a11b2ad95c5e227905adaa928f10",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "f1be0ac3_551eeff4",
