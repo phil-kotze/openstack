@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b1513eb4_9dfc260b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 15
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31291
+      },
+      "writtenOn": "2026-03-16T12:50:39Z",
+      "side": 1,
+      "message": "recheck tempest-full-py3",
+      "revId": "95b483aa827baab579ce62812f71fe1368f6a650",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
