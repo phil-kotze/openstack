@@ -442,6 +442,7 @@ function configure_keystoneauth {
     iniset $conf_file $section project_name $SERVICE_PROJECT_NAME
     iniset $conf_file $section project_domain_name "$SERVICE_DOMAIN_NAME"
     iniset $conf_file $section cafile $SSL_BUNDLE_FILE
+    iniset $conf_file $section region_name $REGION_NAME
 }
 
 # Configure a service to use the auth token middleware.
