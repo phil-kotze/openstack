@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ffe99773_f38a2c44",
+        "filename": "lib/databases/mysql",
+        "patchSetId": 1
+      },
+      "lineNbr": 143,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2026-03-19T17:50:39Z",
+      "side": 0,
+      "message": "It is same in master also, can you please check if you are facing issue with master devstack also and if so then fix it on master and then backport till 2025.2\n\nhttps://github.com/openstack/devstack/blob/master/lib/databases/mysql#L153",
+      "range": {
+        "startLine": 143,
+        "startChar": 33,
+        "endLine": 143,
+        "endChar": 53
+      },
+      "revId": "acb00279457e658c31664b7fea140d3b8a64d65f",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
