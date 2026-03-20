@@ -1,0 +1,11 @@
+Code-Review+1: Maksim Malchuk <maksim.malchuk@gmail.com>
+Review-Priority+2: Ghanshyam Maan <gmaan.os14@gmail.com>
+Code-Review+2: Ghanshyam Maan <gmaan.os14@gmail.com>
+Workflow+1: Ghanshyam Maan <gmaan.os14@gmail.com>
+Verified+2: Zuul
+Submitted-by: Zuul
+Submitted-at: Fri, 20 Mar 2026 20:58:38 +0000
+Reviewed-on: https://review.opendev.org/c/openstack/devstack/+/981541
+Comments-Total: 2
+Project: openstack/devstack
+Branch: refs/heads/stable/2026.1
