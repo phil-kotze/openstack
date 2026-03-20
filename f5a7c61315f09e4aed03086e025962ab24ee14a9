@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "79a8bba6_ee55a5f9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2026-03-20T16:43:10Z",
+      "side": 1,
+      "message": "merging it to bring the integration testing on stable/2026.1",
+      "revId": "f5a7c61315f09e4aed03086e025962ab24ee14a9",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
