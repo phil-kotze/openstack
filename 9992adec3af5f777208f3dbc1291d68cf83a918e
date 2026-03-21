@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ec6e0158_efb4d104",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2026-03-21T16:40:10Z",
+      "side": 1,
+      "message": "please add about the new default also.",
+      "range": {
+        "startLine": 12,
+        "startChar": 70,
+        "endLine": 12,
+        "endChar": 71
+      },
+      "revId": "9992adec3af5f777208f3dbc1291d68cf83a918e",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0b2c8891_dbae0224",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2026-03-21T16:40:10Z",
+      "side": 1,
+      "message": "this lgtm and way to define the timeout, please add about enw default in commit msg and rest all lgtm.",
+      "revId": "9992adec3af5f777208f3dbc1291d68cf83a918e",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
