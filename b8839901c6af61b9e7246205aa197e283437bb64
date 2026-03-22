@@ -33,6 +33,23 @@
       "message": "recheck ceph failure",
       "revId": "b8839901c6af61b9e7246205aa197e283437bb64",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1db56515_9f538cbd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 17685
+      },
+      "writtenOn": "2026-03-22T19:17:23Z",
+      "side": 1,
+      "message": "recheck - tempest-full-py3 failed with 1 test case, where it had guest kernel panic :S",
+      "revId": "b8839901c6af61b9e7246205aa197e283437bb64",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
