@@ -16,6 +16,23 @@
       "message": "recheck parent had a gate failure",
       "revId": "4a7b1487e1b7dd71f91a8a7654f8d743e72b8891",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "88ae78af_05527eb2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2026-03-22T21:29:38Z",
+      "side": 1,
+      "message": "recheck parent in gate",
+      "revId": "4a7b1487e1b7dd71f91a8a7654f8d743e72b8891",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
