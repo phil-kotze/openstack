@@ -16,6 +16,23 @@
       "message": "recheck couple of post failure in jobs",
       "revId": "b8839901c6af61b9e7246205aa197e283437bb64",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "370c650e_6e75e0fa",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2026-03-22T01:45:49Z",
+      "side": 1,
+      "message": "recheck ceph failure",
+      "revId": "b8839901c6af61b9e7246205aa197e283437bb64",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
