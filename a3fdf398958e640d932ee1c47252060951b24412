@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "40f1119a_3b7f2620",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2026-03-30T21:22:00Z",
+      "side": 1,
+      "message": "nit: so this isnt somuch capping the extensions as staticly definging the oens that were part of the release.\n\napi exstion sshoudl not be backported in anycase but the usage fo cap generally mean an upper bound on a number/veriosn rhater than a fixed value.\n\n`pin` might be a better term in this case and above?",
+      "range": {
+        "startLine": 9,
+        "startChar": 12,
+        "endLine": 9,
+        "endChar": 15
+      },
+      "revId": "a3fdf398958e640d932ee1c47252060951b24412",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
