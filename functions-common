@@ -610,7 +610,7 @@ function git_clone {
             git_timed clone $git_clone_flags $git_remote $git_dest
         fi
         cd $git_dest
-        git_timed fetch $git_remote $git_ref && git checkout FETCH_HEAD
+        git_timed fetch $git_clone_flags $git_remote $git_ref && git checkout FETCH_HEAD
     else
         # do a full clone only if the directory doesn't exist
         if [[ ! -d $git_dest ]]; then
@@ -628,7 +628,7 @@ function git_clone {
             cd $git_dest
             # set the url to pull from and fetch
             git remote set-url origin $git_remote
-            git_timed fetch origin
+            git_timed fetch $git_clone_flags origin
             # remove the existing ignored files (like pyc) as they cause breakage
             # (due to the py files having older timestamps than our pyc, so python
             # thinks the pyc files are correct using them)
@@ -661,7 +661,6 @@ function git_clone {
     sudo git config --system --add safe.directory ${git_dest}
 
     # print out the results so we know what change was used in the logs
-    cd $git_dest
     git show --oneline | head -1
     cd $orig_dir
 }
@@ -675,6 +674,10 @@ function git_clone_by_name {
     local dir=${GITDIR[$name]}
     local branch=${GITBRANCH[$name]}
     git_clone $repo $dir $branch
+    # Ensure at least one tag is available for version detection.
+    # Libraries use pbr which requires tags to determine version numbers.
+    cd ${dir}
+    git_deepen_for_tags
 }
 
 
@@ -740,6 +743,36 @@ function git_update_tag {
     # fetching given tag only
     git_timed fetch origin tag $git_tag
     git checkout -f $git_tag
+}
+
+# Deepen a shallow clone until at least one tag is available.
+# This is useful when GIT_DEPTH is set but we need tags for version detection.
+# The repository is deepened by GIT_DEPTH commits at a time until a tag is found.
+# git_deepen_for_tags
+function git_deepen_for_tags {
+    # Only relevant for shallow clones
+    if [[ ! "${GIT_DEPTH}" -gt 0 ]]; then
+        return
+    fi
+
+    # Check if this is a shallow clone
+    if [[ ! -f "$(git rev-parse --git-dir)/shallow" ]]; then
+        return
+    fi
+
+    # Keep deepening until we have at least one tag
+    while [[ -z "$(git tag -l)" ]]; do
+        echo "No tags found in shallow clone, deepening by ${GIT_DEPTH} commits..."
+        git_timed fetch --deepen=${GIT_DEPTH} origin
+        # Also fetch tags for the new commits
+        git_timed fetch --tags --depth=${GIT_DEPTH} origin 2>/dev/null || true
+
+        # Safety check: if we've unshallowed completely, stop
+        if [[ ! -f "$(git rev-parse --git-dir)/shallow" ]]; then
+            echo "Repository fully unshallowed, stopping deepen loop"
+            break
+        fi
+    done
 }
 
 
