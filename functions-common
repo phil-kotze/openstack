@@ -81,7 +81,7 @@ function write_clouds_yaml {
 
     CLOUDS_YAML=/etc/openstack/clouds.yaml
 
-    sudo mkdir -p $(dirname $CLOUDS_YAML)
+    sudo mkdir -p /etc/openstack
     sudo chown -R $STACK_USER /etc/openstack
 
     CA_CERT_ARG=''
