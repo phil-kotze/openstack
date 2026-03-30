@@ -431,6 +431,22 @@ repos in order to get the current branch from ``$GIT_BASE``.
 
   RECLONE=yes
 
+Limiting git clone depth
+------------------------
+
+By default ``stack.sh`` clones the full history of all project
+repositories.  Setting ``GIT_DEPTH`` to a positive integer creates
+shallow clones limited to that number of commits, which can
+significantly speed up the initial setup.
+
+::
+
+  GIT_DEPTH=1
+
+For library repositories, if the shallow clone does not contain any
+tags required by ``pbr`` for version detection, ``stack.sh`` will
+automatically deepen the clone until at least one tag is available.
+
 Upgrade packages installed by pip
 ---------------------------------
 
