@@ -1,5 +1,23 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b26edf0b_17954809",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 24434
+      },
+      "writtenOn": "2026-03-31T06:51:31Z",
+      "side": 1,
+      "message": "`download curl -f -O https://download.ceph.com/rpm-/el9/noarch/cephadm` returned 404.",
+      "revId": "8cdb36afd4280f93014ca4282e7bf8a98b12bfc4",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
