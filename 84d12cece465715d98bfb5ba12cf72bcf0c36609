@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "029eaffe_047463d2",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 13252
+      },
+      "writtenOn": "2026-03-31T09:12:03Z",
+      "side": 1,
+      "message": "it would be nicer to link to opendev.org instead of github, but I won\u0027t block this change just due to that\n\nnote the anchors would look different there, like https://opendev.org/openstack/nova/src/branch/master/nova/api/openstack/compute/rest_api_version_history.rst#microversion%202.103",
+      "revId": "84d12cece465715d98bfb5ba12cf72bcf0c36609",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b9c97682_f97d91ea",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 13252
+      },
+      "writtenOn": "2026-03-31T09:12:03Z",
+      "side": 1,
+      "message": "the correctly anchored link would be https://github.com/openstack/cinder/blob/master/cinder/api/openstack/rest_api_version_history.rst#371-maximum-in-20241-and-20242",
+      "revId": "84d12cece465715d98bfb5ba12cf72bcf0c36609",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "32b64a00_81caf610",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 13252
+      },
+      "writtenOn": "2026-03-31T09:12:03Z",
+      "side": 1,
+      "message": "https://github.com/openstack/placement/blob/master/placement/rest_api_version_history.rst#139---support-for-the-any-traits-syntax-in-the-required-parameter",
+      "revId": "84d12cece465715d98bfb5ba12cf72bcf0c36609",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
