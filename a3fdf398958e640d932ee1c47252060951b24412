@@ -22,6 +22,30 @@
       },
       "revId": "a3fdf398958e640d932ee1c47252060951b24412",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "33f67720_9363c550",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2026-03-31T01:36:37Z",
+      "side": 1,
+      "message": "yeah, pin suits better, will use that for future releases.",
+      "parentUuid": "40f1119a_3b7f2620",
+      "range": {
+        "startLine": 9,
+        "startChar": 12,
+        "endLine": 9,
+        "endChar": 15
+      },
+      "revId": "a3fdf398958e640d932ee1c47252060951b24412",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
