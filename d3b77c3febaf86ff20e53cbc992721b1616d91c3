@@ -24,6 +24,30 @@
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "471eade0_9c8c57da",
+        "filename": "lib/tempest",
+        "patchSetId": 1
+      },
+      "lineNbr": 486,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2026-03-31T01:36:11Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fca50949_e8c62724",
+      "range": {
+        "startLine": 486,
+        "startChar": 100,
+        "endLine": 486,
+        "endChar": 118
+      },
+      "revId": "d3b77c3febaf86ff20e53cbc992721b1616d91c3",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "427468c7_d763f3c7",
@@ -41,6 +65,24 @@
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "dd95bc11_61559320",
+        "filename": "lib/tempest",
+        "patchSetId": 1
+      },
+      "lineNbr": 608,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2026-03-31T01:36:11Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "427468c7_d763f3c7",
+      "revId": "d3b77c3febaf86ff20e53cbc992721b1616d91c3",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "336d12ff_06899039",
@@ -54,6 +96,30 @@
       "writtenOn": "2026-03-30T21:18:15Z",
       "side": 1,
       "message": "```suggestion\n    # Setting [None, 1.39] range of microversion which allow Tempest to run all microversions tests on stable/2026.1.\n```",
+      "range": {
+        "startLine": 663,
+        "startChar": 0,
+        "endLine": 663,
+        "endChar": 2
+      },
+      "revId": "d3b77c3febaf86ff20e53cbc992721b1616d91c3",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a3712d0c_f4bb4b07",
+        "filename": "lib/tempest",
+        "patchSetId": 1
+      },
+      "lineNbr": 663,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2026-03-31T01:36:11Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "336d12ff_06899039",
       "range": {
         "startLine": 663,
         "startChar": 0,
