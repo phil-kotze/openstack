@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8f29fb88_881673de",
+        "filename": "lib/tempest",
+        "patchSetId": 2
+      },
+      "lineNbr": 854,
+      "author": {
+        "id": 13252
+      },
+      "writtenOn": "2026-03-31T09:25:12Z",
+      "side": 1,
+      "message": "confirmed this is the only change compared to 2025.2",
+      "range": {
+        "startLine": 853,
+        "startChar": 4,
+        "endLine": 854,
+        "endChar": 81
+      },
+      "revId": "1fdcb5e43951a356415e5b8f42883bf4131c549f",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
