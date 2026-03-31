@@ -50,6 +50,23 @@
       "message": "https://github.com/openstack/placement/blob/master/placement/rest_api_version_history.rst#139---support-for-the-any-traits-syntax-in-the-required-parameter",
       "revId": "84d12cece465715d98bfb5ba12cf72bcf0c36609",
       "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6a427810_13be8337",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2026-03-31T11:50:37Z",
+      "side": 1,
+      "message": "ill add +w latere today just giving gman time to review frikler\u0027s nits in the commit",
+      "revId": "84d12cece465715d98bfb5ba12cf72bcf0c36609",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
     }
   ]
 }
