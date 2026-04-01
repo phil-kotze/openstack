@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d9c39fbf_f9dc9818",
+        "filename": "clean.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 105,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2026-04-01T11:55:45Z",
+      "side": 1,
+      "message": "if we are doing this we shoudl proably check that non of these are ever /, /etc/, ~ or .",
+      "range": {
+        "startLine": 105,
+        "startChar": 12,
+        "endLine": 105,
+        "endChar": 132
+      },
+      "revId": "3fa9211fbb36036b504ce472357a920eeff1ef1a",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cf95eae6_a6b8fb8d",
+        "filename": "functions-common",
+        "patchSetId": 1
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 11604
+      },
+      "writtenOn": "2026-04-01T11:55:45Z",
+      "side": 1,
+      "message": "i woudl prefer if you did \n```\nOPENSTACK_CONF_DIR\u003d/etc/openstack\nCLOUDS_YAML\u003d${OPENSTACK_CONF_DIR}/clouds.yaml\nsudo mkdir -p ${OPENSTACK_CONF_DIR}\nsudo chown -R ${STACK_USER} ${OPENSTACK_CONF_DIR}\n```\n\nif we are makign this change there is no reason to keep having to keep all 3 of these in sync manually.\n\nbut this also feels unrelated to the clanup change\nand its not refenced in the commit why this is needed",
+      "range": {
+        "startLine": 84,
+        "startChar": 2,
+        "endLine": 84,
+        "endChar": 32
+      },
+      "revId": "3fa9211fbb36036b504ce472357a920eeff1ef1a",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
