@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "24d60e06_bd68ec70",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 37924
+      },
+      "writtenOn": "2026-04-01T17:10:26Z",
+      "side": 1,
+      "message": "@gmaan.os14@gmail.com, \n\n\nFYI ironic-tempest-bios-ipmi-autodetect, job will be testing graphical-console. \n\nCurrently we\u0027re trying to enable it on ironic-tempest-plugin. https://review.opendev.org/c/openstack/ironic-tempest-plugin/+/982077",
+      "revId": "9c12fb4d1a95dda1581913af1d03466a5409290d",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
